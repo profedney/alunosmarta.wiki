@@ -10,3 +10,8 @@ Atividade 2 Pagina html Direitos humanos e tecnologia:
 # marcos Coutinho: 
 repositorio: https://github.com/coutinhoou/atividade-direitos-humanos-e-tecnologia
 att: file:///C:/Users/TEMP/Documents/index.html
+
+# Alisson Evangelista Damasceno :
+Repositório : https://github.com/AlissonED/Artigo_Direitos
+Site : https://alissoned.github.io/Artigo_Direitos/
+
