@@ -4,8 +4,9 @@
  [github.com/profedney](github.com/profedney)
 
 Atividade 2 Pagina html Direitos humanos e tecnologia:
-[https://profedney.github.io/tecdireitos/](https://profedney.github.io/tecdireitos/)
-[https://github.com/profedney/tecdireitos](https://github.com/profedney/tecdireitos)
+
+Site:[https://profedney.github.io/tecdireitos/](https://profedney.github.io/tecdireitos/)
+Reposirório:[https://github.com/profedney/tecdireitos](https://github.com/profedney/tecdireitos)
 
 # marcos Coutinho e Rafael Pavani: 
 
