@@ -17,3 +17,15 @@ Repositório : https://github.com/AlissonED/Artigo_Direitos
 
 Site : https://alissoned.github.io/Artigo_Direitos/
 
+
+# Repositório Felipe alexandre:
+ [[github.com/profedney](github.com/profedney)](https://github.com/Jamestyb/Direitos_humanos)
+
+Atividade 2 Pagina html Direitos humanos e tecnologia:
+
+https://jamestyb.github.io/Direitos_humanos/
+
+
+
+
+
