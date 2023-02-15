@@ -1,4 +1,4 @@
-# Lista de repositório dos alunos da Escola Marte Teresinha
+# Lista de repositório dos alunos da Escola Marta Teresinha
 
 ## Repositório Prof. Edney:
  [github.com/profedney](github.com/profedney)
