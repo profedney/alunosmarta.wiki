@@ -6,3 +6,6 @@
 Atividade 2 Pagina html Direitos humanos e tecnologia:
 [https://profedney.github.io/tecdireitos/](https://profedney.github.io/tecdireitos/)
 [https://github.com/profedney/tecdireitos](https://github.com/profedney/tecdireitos)
+marcos Coutinho: 
+repositorio: https://github.com/coutinhoou/atividade-direitos-humanos-e-tecnologia
+att: file:///C:/Users/TEMP/Documents/index.html
