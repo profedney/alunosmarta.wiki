@@ -8,7 +8,7 @@ Atividade 2 Pagina html Direitos humanos e tecnologia:
 [https://github.com/profedney/tecdireitos](https://github.com/profedney/tecdireitos)
 
 # marcos Coutinho: 
-https://github.com/coutinhoou/atividade-direitos-humanos-e-tecnologia
+
 
 ## file:///C:/Users/TEMP/Documents/index.html
 # Alisson Evangelista Damasceno :
