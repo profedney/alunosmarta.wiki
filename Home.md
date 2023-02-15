@@ -47,4 +47,4 @@ Site: https://gamerzinbr259.github.io/Direitos-Humanos-e-Tecnologia/
 
 # Rafael Pavani de souza Silva:
 ### Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
-### Site:
+### Site: https://zhunteer2.github.io/Direitos-Humanos-e-Tecnologicos/
