@@ -32,7 +32,7 @@ https://jamestyb.github.io/Direitos_humanos/
 Repositorio:https://github.com/notehg/direitos-autorais
 site:https://notehg.github.io/direitos-autorais/
 
-* Marcos André:
+#  Marcos André:
 Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
 Repositorio:https://github.com/maninhomarcos/direitos-humanos-e-a-tecnologia
 
