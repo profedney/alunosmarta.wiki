@@ -9,10 +9,10 @@ Site: [https://profedney.github.io/tecdireitos/](https://profedney.github.io/tec
 
 Reposirório: [https://github.com/profedney/tecdireitos](https://github.com/profedney/tecdireitos)
 
-# marcos Coutinho e Rafael Pavani: 
+# marcos Coutinho: 
 
 
-https://github.com/coutinhoou/Direitos-humanos-e-Tecnologia 
+https://github.com/coutinhoou/Direitos-humanos-e-Tecnologia
 
 # Alisson Evangelista Damasceno :
 Repositório : https://github.com/AlissonED/Artigo_Direitos
