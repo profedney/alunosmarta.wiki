@@ -37,7 +37,7 @@ site:https://notehg.github.io/direitos-autorais/
 Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
 Repositorio:https://github.com/maninhomarcos/direitos-humanos-e-a-tecnologia
 
-# Victor Baccon Vieira
+# Victor Baccon Vieira:
 Repositório: https://github.com/GamerzinBR259/Direitos-Humanos-e-Tecnologia
 
 Site: https://gamerzinbr259.github.io/Direitos-Humanos-e-Tecnologia/
