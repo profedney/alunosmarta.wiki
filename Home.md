@@ -25,6 +25,11 @@ Atividade 2 Pagina html Direitos humanos e tecnologia:
 
 https://jamestyb.github.io/Direitos_humanos/
 
+* Felipe Soares Silva:
+
+Repositorio:https://github.com/notehg/direitos-autorais
+site:https://notehg.github.io/direitos-autorais/
+
 
 
 
