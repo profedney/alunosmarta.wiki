@@ -11,7 +11,7 @@ Reposirório: [https://github.com/profedney/tecdireitos](https://github.com/prof
 
 # marcos Coutinho: 
 
-
+https://coutinhoou.github.io/Direitos-humanos-e-Tecnologia/
 https://github.com/coutinhoou/Direitos-humanos-e-Tecnologia
 
 # Alisson Evangelista Damasceno :
