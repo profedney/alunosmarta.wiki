@@ -19,7 +19,7 @@ Site : https://alissoned.github.io/Artigo_Direitos/
 
 
 # Felipe Alexandre:
- Repositorio: [[github.com/profedney](github.com/profedney)](https://github.com/Jamestyb/Direitos_humanos)
+ Repositorio: https://github.com/Jamestyb/Direitos_humanos
 
 Atividade 2 Pagina html Direitos humanos e tecnologia:
 
