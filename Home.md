@@ -11,9 +11,9 @@ Reposirório: [https://github.com/profedney/tecdireitos](https://github.com/prof
 
 # marcos Coutinho: 
 
-# https://coutinhoou.github.io/Direitos-humanos-e-Tecnologia/
-# https://github.com/coutinhoou/Direitos-humanos-e-Tecnologia
-# https://github.com/coutinhoou/sorteio
+## https://coutinhoou.github.io/Direitos-humanos-e-Tecnologia/
+## https://github.com/coutinhoou/Direitos-humanos-e-Tecnologia
+###  https://github.com/coutinhoou/sorteio
 
 # Alisson Evangelista Damasceno :
 Repositório : https://github.com/AlissonED/Artigo_Direitos
