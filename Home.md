@@ -43,7 +43,7 @@ Repositório: https://github.com/GamerzinBR259/Direitos-Humanos-e-Tecnologia
 
 Site: https://gamerzinbr259.github.io/Direitos-Humanos-e-Tecnologia/
 
-Sorteador JS:https://gamerzinbr259.github.io/Sorteador-JS/
+Sorteador JS: https://gamerzinbr259.github.io/Sorteador-JS/
 
 # Wendell nunes lopes
 ## site;  https://nuneszk.github.io/html2/
