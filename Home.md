@@ -44,6 +44,7 @@ sorteio:https://notehg.github.io/Sorteio.js/
 #  Marcos André:
 Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
 Repositorio:https://github.com/maninhomarcos/direitos-humanos-e-a-tecnologia
+sorteador https://maninhomarcos.github.io/sorteador/
 
 # Victor Baccon Vieira :
 Repositório: https://github.com/GamerzinBR259/Direitos-Humanos-e-Tecnologia
