@@ -14,7 +14,7 @@ Reposirório: [https://github.com/profedney/tecdireitos](https://github.com/prof
 * site: https://coutinhoou.github.io/Direitos-humanos-e-Tecnologia/
 *  repositório: https://github.com/coutinhoou/Direitos-humanos-e-Tecnologia
 *  repositório: https://github.com/coutinhoou/sorteio
-* site: https://coutinhoou.github.io/coutinhoou/
+* site:
 
 # Alisson Evangelista Damasceno :
 Repositório : https://github.com/AlissonED/Artigo_Direitos
