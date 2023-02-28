@@ -15,10 +15,17 @@ Reposirório: [https://github.com/profedney/tecdireitos](https://github.com/prof
 ## https://github.com/coutinhoou/Direitos-humanos-e-Tecnologia
 ###  https://github.com/coutinhoou/sorteio
 
-# Alisson Evangelista Damasceno :
+## Alisson Evangelista Damasceno :
 Repositório : https://github.com/AlissonED/Artigo_Direitos
 
 Site : https://alissoned.github.io/Artigo_Direitos/
+
+#Sorteio JS
+
+Repositório : https://github.com/AlissonED/sorteio_js
+
+Site : https://alissoned.github.io/sorteio_js/
+
 
 
 # Felipe Alexandre:
