@@ -54,6 +54,8 @@ Sorteador JS: https://gamerzinbr259.github.io/Sorteador-JS/
 
 # Wendell nunes lopes
 ## site;  https://nuneszk.github.io/html2/
+## atividade 5
+## site;https://nuneszk.github.io/5/
 
 # Rafael Pavani de souza Silva:
 ### Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
