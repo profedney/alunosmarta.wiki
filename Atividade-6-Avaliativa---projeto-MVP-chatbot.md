@@ -5,7 +5,7 @@
 * Matheus
 * Gerente Projeto: Rafael
 * Repositório GIT:https://github.com/Zhunteer2/ChatBot/settings
-* Aplicativo Demonstração:
+* Aplicativo Demonstração: https://zhunteer2.github.io/ChatBot/
 
 ## Grupo 2:
 
