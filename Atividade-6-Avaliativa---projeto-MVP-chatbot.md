@@ -47,8 +47,8 @@
 * Gabriela
 * Eduardo
 * Gerente Projeto: Felipe Soares
-* Repositório GIT:
-* Aplicativo Demonstração:
+* Repositório GIT:https://github.com/notehg/questionario
+* Aplicativo Demonstração:https://notehg.github.io/questionario/
 
 
 
