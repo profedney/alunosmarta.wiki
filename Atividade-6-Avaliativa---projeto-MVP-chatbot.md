@@ -31,7 +31,7 @@
 
 * Victor
 * Gerente Projeto: Alison
-* Repositório GIT:
+* Repositório GIT: https://github.com/AlissonED/Quetionario_js
 * Aplicativo Demonstração:
 
 ## Grupo 5:
