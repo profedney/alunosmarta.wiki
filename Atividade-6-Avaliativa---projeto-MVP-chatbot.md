@@ -24,7 +24,7 @@
 * Gabriel Martins
 * Cristian 
 * Gerente Projeto: Wendel
-* Repositório GIT:
+* Repositório GIT:https://github.com/nuneszk/gpt
 * Aplicativo Demonstração:
 
 ## Grupo 4:
