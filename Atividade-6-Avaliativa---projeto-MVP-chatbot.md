@@ -39,8 +39,8 @@
 * Fernando
 * Ruan
 * Gerente Projeto: Vinicius
-* Repositório GIT:
-* Aplicativo Demonstração:
+* Repositório GIT:https://github.com/viniciuscanat/genji
+* Aplicativo Demonstração:https://viniciuscanat.github.io/genji/
 
 ## Grupo 6:
 
