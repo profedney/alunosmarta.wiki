@@ -18,27 +18,39 @@
 
 ## Grupo 3:
 
+* Victoria
+* Kaique
+* João
+* Gabriel Martins
+* Cristian 
 * Gerente Projeto: Wendel
 * Repositório GIT:
 * Aplicativo Demonstração:
 
 ## Grupo 4:
 
+* Victor
 * Gerente Projeto: Alison
 * Repositório GIT:
 * Aplicativo Demonstração:
 
 ## Grupo 5:
 
+* Fernando
+* Ruan
 * Gerente Projeto: Vinicius
 * Repositório GIT:
 * Aplicativo Demonstração:
 
 ## Grupo 6:
 
+* Gabriela
+* Eduardo
 * Gerente Projeto: Felipe Soares
 * Repositório GIT:
 * Aplicativo Demonstração:
+
+
 
 
 
