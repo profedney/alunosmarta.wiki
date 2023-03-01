@@ -1,5 +1,3 @@
-# Atividade 6 Avaliativa - projeto MVP chatbot
-
 ## Grupos 1:
 
 * Tais
