@@ -1,5 +1,9 @@
 # Lista de repositório dos alunos da Escola Marta Teresinha
 
+Atividade 6 Avaliativa - Chatbot
+
+[https://github.com/profedney/alunosmarta/wiki/Atividade-6-Avaliativa---projeto-MVP-chatbot](https://github.com/profedney/alunosmarta/wiki/Atividade-6-Avaliativa---projeto-MVP-chatbot)
+
 ## Repositório Prof. Edney:
  [github.com/profedney](github.com/profedney)
 
