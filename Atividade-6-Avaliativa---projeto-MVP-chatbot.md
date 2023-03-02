@@ -52,6 +52,15 @@
 
 
 
+## Grupo 7:
+
+* Felipe Alexandre
+
+* Repositório: https://github.com/Jamestyb/Chatbot
+* ChatBot: https://jamestyb.github.io/Chatbot/
+
+
+
 
 
 
