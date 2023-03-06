@@ -60,6 +60,8 @@
 * Repositório: https://github.com/Jamestyb/Chatbot
 * ChatBot: https://jamestyb.github.io/Chatbot/
 
+* ChatBot atualizado: https://jamestyb.github.io/Chatbotp13/
+* Repositótrio: https://github.com/Jamestyb/Chatbotp13.git
 
 
 
