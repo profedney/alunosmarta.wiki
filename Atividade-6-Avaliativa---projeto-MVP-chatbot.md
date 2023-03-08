@@ -4,7 +4,7 @@
 * Marcos Coutinho
 * Lucas Cavalcante
 * Gerente Projeto: Rafael
-* Repositório GIT:
+* Repositório GIT:https://github.com/Zhunteer2/chat-bot-2.0
 * Aplicativo Demonstração: 
 
 ## Grupo 2:
