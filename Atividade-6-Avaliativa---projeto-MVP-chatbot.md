@@ -4,7 +4,7 @@
 * Marcos Coutinho
 * Lucas Cavalcante
 * Gerente Projeto: Rafael
-* Repositório GIT:https://github.com/Zhunteer2/ChatBot/settings
+* Repositório GIT:https://github.com/Zhunteer2/ChatBot/settings](https://github.com/Zhunteer2/chat-bot-2.0)](https://github.com/Zhunteer2/chat-bot-2.0)
 * Aplicativo Demonstração: https://zhunteer2.github.io/chat-bot-certo/
 
 ## Grupo 2:
