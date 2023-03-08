@@ -2,7 +2,6 @@
 
 * Tais
 * Marcos Coutinho
-* Matheus
 * Lucas Cavalcante
 * Gerente Projeto: Rafael
 * Repositório GIT:https://github.com/Zhunteer2/ChatBot/settings
