@@ -53,6 +53,7 @@
 
 * site:https://notehg.github.io/direitos-autorais/
 * sorteio:https://notehg.github.io/Sorteio.js/
+* novel:https://bakian.itch.io/floest
 
 ##  Marcos André:
 * Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
