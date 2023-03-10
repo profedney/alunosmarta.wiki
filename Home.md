@@ -46,6 +46,8 @@
 ## Sorteio js
 * Repositório: https://github.com/Jamestyb/sorteio-
 * Site: https://jamestyb.github.io/sorteio-/
+## Jogo 
+* Jogo : https://jelister.itch.io/lmpostos
 
 ##  Felipe Soares Silva:
 
