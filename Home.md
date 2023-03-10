@@ -13,14 +13,14 @@ Site: [https://profedney.github.io/tecdireitos/](https://profedney.github.io/tec
 
 Reposirório: [https://github.com/profedney/tecdireitos](https://github.com/profedney/tecdireitos)
 
-# marcos Coutinho: 
+## marcos Coutinho: 
 
 * site: https://coutinhoou.github.io/Direitos-humanos-e-Tecnologia/
 *  repositório: https://github.com/coutinhoou/Direitos-humanos-e-Tecnologia
 *  repositório: https://github.com/coutinhoou/sorteio
 * site:
 
-# Alisson Evangelista Damasceno :
+## Alisson Evangelista Damasceno :
 Repositório : https://github.com/AlissonED/Artigo_Direitos
 
 Site : https://alissoned.github.io/Artigo_Direitos/
@@ -31,7 +31,7 @@ Repositório : https://github.com/AlissonED/sorteio_js
 
 Site : https://alissoned.github.io/sorteio_js/
 
-# Felipe Alexandre:
+## Felipe Alexandre:
  Repositorio: https://github.com/Jamestyb/Direitos_humanos
 
 Atividade 2 Pagina html Direitos humanos e tecnologia:
@@ -42,45 +42,45 @@ https://jamestyb.github.io/Direitos_humanos/
 Repositório: https://github.com/Jamestyb/sorteio-
 Site: https://jamestyb.github.io/sorteio-/
 
-#  Felipe Soares Silva:
+##  Felipe Soares Silva:
 
 Repositorio:https://github.com/notehg/direitos-autorais
 
 site:https://notehg.github.io/direitos-autorais/
 sorteio:https://notehg.github.io/Sorteio.js/
 
-#  Marcos André:
+##  Marcos André:
 Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
 
 Repositorio:https://github.com/maninhomarcos/direitos-humanos-e-a-tecnologia
 
 sorteador: https://maninhomarcos.github.io/sorteador/
 
-# Victor Baccon Vieira :
+## Victor Baccon Vieira :
 Repositório: https://github.com/GamerzinBR259/Direitos-Humanos-e-Tecnologia
 
 Site: https://gamerzinbr259.github.io/Direitos-Humanos-e-Tecnologia/
 
 Sorteador JS: https://gamerzinbr259.github.io/Sorteador-JS/
 
-# Wendell nunes lopes
-## site;  https://nuneszk.github.io/html2/
-## atividade 5
-## site;https://nuneszk.github.io/5/
+## Wendell nunes lopes
+ site;  https://nuneszk.github.io/html2/
+ atividade 5
+ site;https://nuneszk.github.io/5/
 
-# Rafael Pavani de souza Silva:
-### Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
-### Site: https://zhunteer2.github.io/Direitos-Humanos-e-Tecnologicos/
+## Rafael Pavani de souza Silva:
+ Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
+ Site: https://zhunteer2.github.io/Direitos-Humanos-e-Tecnologicos/
 
-# Kaique dos Santos Pontes
-### Repositório:https://github.com/kaiqueee777/Trabalho
-### Site:https://kaiqueee777.github.io/Trabalho/
+## Kaique dos Santos Pontes
+ Repositório:https://github.com/kaiqueee777/Trabalho
+ Site:https://kaiqueee777.github.io/Trabalho/
 Atividade 5
 
 atividade 9
-### Repositório:https://github.com/kaiqueee777/atividade-9/settings
-### Site:https://kaiqueee777.github.io/atividade-9/
+ Repositório:https://github.com/kaiqueee777/atividade-9/settings
+ Site:https://kaiqueee777.github.io/atividade-9/
 
-# Ruan leite de sousa 
-### repositorio:https://github.com/sraneb/Sorteio
-### Site:https://sraneb.github.io/Sorteio/
+## Ruan leite de sousa 
+ repositorio:https://github.com/sraneb/Sorteio
+ Site:https://sraneb.github.io/Sorteio/
