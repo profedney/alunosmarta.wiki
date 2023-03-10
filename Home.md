@@ -31,6 +31,11 @@
 
 * Site : https://alissoned.github.io/sorteio_js/
 
+## Visual-Novel
+
+* Link Itch.io : https://alissoned.itch.io/o-futuro
+
+
 ## Felipe Alexandre:
 *  Repositorio: https://github.com/Jamestyb/Direitos_humanos
 
@@ -56,12 +61,23 @@
 
 * sorteador: https://maninhomarcos.github.io/sorteador/
 
+
+## Visual-Novel
+
+* Link Itch.io : https://alissoned.itch.io/o-futuro
+
+
 ## Victor Baccon Vieira :
 * Repositório: https://github.com/GamerzinBR259/Direitos-Humanos-e-Tecnologia
 
 * Site: https://gamerzinbr259.github.io/Direitos-Humanos-e-Tecnologia/
 
 * Sorteador JS: https://gamerzinbr259.github.io/Sorteador-JS/
+
+## Visual-Novel
+
+* Link Itch.io : https://alissoned.itch.io/o-futuro
+
 
 ## Wendell nunes lopes
 *  site;  https://nuneszk.github.io/html2/
@@ -84,3 +100,12 @@
 ## Ruan leite de sousa 
 *  repositorio:https://github.com/sraneb/Sorteio
 *  Site:https://sraneb.github.io/Sorteio/
+
+
+## Ramon ferreira dos santos 
+
+
+## Visual-Novel
+
+* Link Itch.io : https://alissoned.itch.io/o-futuro
+
