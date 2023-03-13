@@ -67,7 +67,7 @@
 
 ## Visual-Novel
 
-* Link Itch.io : https://alissoned.itch.io/o-futuro
+* Link Itch.io : https://alissoned.itch.io/o-futuro (Marcos Andre, Victor Baccon, Ramon, Alison)
 
 
 ## Victor Baccon Vieira :
