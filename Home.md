@@ -104,7 +104,7 @@
 ## Ruan leite de sousa 
 *  repositorio:https://github.com/sraneb/Sorteio
 *  Site:https://sraneb.github.io/Sorteio/
-* site do jogo:https://sraneb.itch.io/genji
+* site do jogo:https://sraneb.itch.io/genji (Ruan, Fernando, Vinicius)
 
 ## Ramon ferreira dos santos 
 
