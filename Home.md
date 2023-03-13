@@ -86,6 +86,7 @@
 *  site;  https://nuneszk.github.io/html2/
 *  atividade 5
 *  site;https://nuneszk.github.io/5/
+* visual novel https://nuneszk.itch.io/fire-valorant ( Wendel, Kaique)
 
 ## Rafael Pavani de souza Silva:
  * Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
