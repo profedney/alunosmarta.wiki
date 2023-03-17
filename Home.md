@@ -59,6 +59,9 @@
 * site:https://notehg.github.io/direitos-autorais/
 * sorteio:https://notehg.github.io/Sorteio.js/
 * novel:https://bakian.itch.io/floest
+* formulário php:
+-github:https://github.com/notehg/form-php-com-res
+-000webhost:https://bran-new-sevenths.000webhostapp.com/alunos/index.php
 
 ##  Marcos André:
 * Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
@@ -79,6 +82,10 @@
 * Site: https://gamerzinbr259.github.io/Direitos-Humanos-e-Tecnologia/
 
 * Sorteador JS: https://gamerzinbr259.github.io/Sorteador-JS/
+
+* formulário php:
+-github:https://github.com/notehg/form-php-com-res
+-000webhost:https://bran-new-sevenths.000webhostapp.com/alunos/index.php
 
 ## Visual-Novel
 
