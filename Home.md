@@ -69,12 +69,10 @@
 * Repositorio:https://github.com/maninhomarcos/direitos-humanos-e-a-tecnologia
 
 * sorteador: https://maninhomarcos.github.io/sorteador/
-
-
-## Visual-Novel
-
+* Visual-Novel:
 * Link Itch.io : https://alissoned.itch.io/o-futuro (Marcos Andre, Victor Baccon, Ramon, Alison)
-
+*-github:https://github.com/notehg/form-php-com-res
+-000webhost:https://bran-new-sevenths.000webhostapp.com/alunos/index.php
 
 ## Victor Baccon Vieira :
 * Repositório: https://github.com/GamerzinBR259/Direitos-Humanos-e-Tecnologia
