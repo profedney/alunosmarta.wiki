@@ -103,7 +103,8 @@
 *  atividade 5
 *  site;https://nuneszk.github.io/5/
 * visual novel https://nuneszk.itch.io/fire-valorant ( Wendel, Kaique)
-* Repositorio SQL: https://github.com/nuneszk/bancosql
+* Repositorio SQL: https://github.com/nuneszk/bancosql( Wendel, Kaique)
+* 000webhost: https://nuneszk.000webhostapp.com/phpDB/index.php( Wendel, Kaique)
 
 ## Rafael Pavani de souza Silva:
 * Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
