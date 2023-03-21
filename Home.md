@@ -106,9 +106,9 @@
 * Repositorio SQL: https://github.com/nuneszk/bancosql
 
 ## Rafael Pavani de souza Silva:
- * Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
-*  Site: https://zhunteer2.github.io/Direitos-Humanos-e-Tecnologicos/
-
+* Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
+* Site: https://zhunteer2.github.io/Direitos-Humanos-e-Tecnologicos/
+* jogo:https://coutinhogames.itch.io/coutinhoteste (rafael pavani, lucas cavalcante, marcos coutinho)
 ## Kaique dos Santos Pontes
 *  Repositório:https://github.com/kaiqueee777/Trabalho
 *  Site:https://kaiqueee777.github.io/Trabalho/
