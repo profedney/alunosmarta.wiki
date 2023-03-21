@@ -139,3 +139,7 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao
 
 * Link Itch.io : https://alissoned.itch.io/o-futuro
 
+## Taís Oliveira França 
+
+https://docs.google.com/document/d/1ju1n0K9fqEQiFm5pU1B51p36fj38uQjF0h_1Dil6MIM/edit?usp=sharing
+
