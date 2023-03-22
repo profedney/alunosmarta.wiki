@@ -78,6 +78,9 @@
 * formulário php:
 -github:https://github.com/notehg/form-php-com-res
 -000webhost:https://bran-new-sevenths.000webhostapp.com/alunos/index.php
+* formulário php-EXIB:
+000webhost:https://bran-new-sevenths.000webhostapp.com/Registros/index.php
+github:https://github.com/notehg/form_res
 
 ##  Marcos André:
 * Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
