@@ -106,6 +106,8 @@ github:https://github.com/notehg/form_res
 
 * Registro sql: https://gamerzinomelhor259.000webhostapp.com/registro_tabela/index.php
 
+* Informações dos registros: https://gamerzinomelhor259.000webhostapp.com/agenda_sql/index.php
+
 ## Visual-Novel
 
 * Link Itch.io : https://alissoned.itch.io/o-futuro
