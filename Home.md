@@ -122,6 +122,8 @@ github:https://github.com/notehg/form_res
 * visual novel https://nuneszk.itch.io/fire-valorant ( Wendel, Kaique)
 * Repositorio SQL: https://github.com/nuneszk/bancosql( Wendel, Kaique)
 * 000webhost: https://nuneszk.000webhostapp.com/phpDB/index.php( Wendel, Kaique)
+* Bdsql github: https://github.com/nuneszk/bancosql ( Wendel, Kaique)
+*Bdsql pagina:https://nuneszk.000webhostapp.com/phpDB/ ( Wendel, Kaique)
 
 ## Rafael Pavani de souza Silva:
 * Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
