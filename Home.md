@@ -14,7 +14,7 @@
 * Reposirório: [https://github.com/profedney/tecdireitos](https://github.com/profedney/tecdireitos)
 
 * Agenda Cadastro e visualização:
-* Repositório:
+* Repositório: https://github.com/profedney/phpselect
 * Site: https://profedney3.000webhostapp.com/agenda/
 
 ## marcos Coutinho: 
