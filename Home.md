@@ -145,6 +145,8 @@ github:https://github.com/notehg/form_res
 -000webhost:https://bran-new-sevenths.000webhostapp.com/alunos/index.php
 * TCC
 https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao_sp_gov_br/ERi3NK5i58tNml-XcWGUhEsBHR8aK7bxmJ9wLUMUJkWa-Q?e=gShvfK
+*link para registro:https://documentosruan.000webhostapp.com/ruan_registro/index.php
+*link registro:https://documentosruan.000webhostapp.com/registro_resultados/index.php
 ## Ramon ferreira dos santos 
 
 ## Vinicius canato bulhoes
