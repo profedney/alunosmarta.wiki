@@ -79,14 +79,21 @@
 * Repositorio:https://github.com/notehg/direitos-autorais
 
 * site:https://notehg.github.io/direitos-autorais/
+
 * sorteio:https://notehg.github.io/Sorteio.js/
+
 * novel:https://bakian.itch.io/floest
+
 * formulário php:
 -github:https://github.com/notehg/form-php-com-res
 -000webhost:https://bran-new-sevenths.000webhostapp.com/alunos/index.php
+
 * formulário php-EXIB:
 000webhost:https://bran-new-sevenths.000webhostapp.com/Registros/index.php
 github:https://github.com/notehg/form_res
+* login:https:
+github://github.com/notehg/login
+000webhost:https://bran-new-sevenths.000webhostapp.com/Registros/login.php
 
 ##  Marcos André:
 * Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
@@ -94,6 +101,7 @@ github:https://github.com/notehg/form_res
 * Repositorio:https://github.com/maninhomarcos/direitos-humanos-e-a-tecnologia
 
 * sorteador: https://maninhomarcos.github.io/sorteador/
+
 * Visual-Novel:
 * Link Itch.io : https://alissoned.itch.io/o-futuro (Marcos Andre, Victor Baccon, Ramon, Alison)
 * github:https://github.com/notehg/form-php-com-res
