@@ -110,12 +110,19 @@ github://github.com/notehg/login
 
 * Visual-Novel:
 * Link Itch.io : https://alissoned.itch.io/o-futuro (Marcos Andre, Victor Baccon, Ramon, Alison)
+
 * github:https://github.com/notehg/form-php-com-res
 -000webhost:https://bran-new-sevenths.000webhostapp.com/alunos/index.php
+
 * registro SQL : https://churrus.000webhostapp.com/registro/index.php
+
 * Lista de registro : https://churrus.000webhostapp.com/resultado/index.php 
+
 *login: https://github.com/maninhomarcos/login
+
 *login 000webhost: https://qkmjwgdmjhqwb.000webhostapp.com/marcos/index.php
+
+
 
 ## Victor Baccon Vieira :
 * Repositório: https://github.com/GamerzinBR259/Direitos-Humanos-e-Tecnologia
