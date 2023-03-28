@@ -139,6 +139,8 @@ github://github.com/notehg/login
 
 * Informações dos registros: https://gamerzinomelhor259.000webhostapp.com/agenda_sql/index.php
 
+* Novo Registro: https://gamerzinomelhor259.000webhostapp.com/login/login.php
+
 ## Visual-Novel
 
 * Link Itch.io : https://alissoned.itch.io/o-futuro
