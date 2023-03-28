@@ -114,6 +114,7 @@ github://github.com/notehg/login
 -000webhost:https://bran-new-sevenths.000webhostapp.com/alunos/index.php
 * registro SQL : https://churrus.000webhostapp.com/registro/index.php
 * Lista de registro : https://churrus.000webhostapp.com/resultado/index.php 
+*login: https://github.com/maninhomarcos/login
 
 ## Victor Baccon Vieira :
 * Repositório: https://github.com/GamerzinBR259/Direitos-Humanos-e-Tecnologia
