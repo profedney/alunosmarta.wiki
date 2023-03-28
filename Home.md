@@ -54,9 +54,9 @@
  
  Login
 
-*repositorio : https://github.com/AlissonED/webhost
+* repositorio : https://github.com/AlissonED/webhost
 
-*site : https://test124578.000webhostapp.com/Login/
+* site : https://test124578.000webhostapp.com/Login/
 
 ## Felipe Alexandre:
 *  Repositorio: https://github.com/Jamestyb/Direitos_humanos
