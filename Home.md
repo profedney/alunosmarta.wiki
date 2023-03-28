@@ -118,9 +118,9 @@ github://github.com/notehg/login
 
 * Lista de registro : https://churrus.000webhostapp.com/resultado/index.php 
 
-*login: https://github.com/maninhomarcos/login
+* login: https://github.com/maninhomarcos/login
 
-*login 000webhost: https://qkmjwgdmjhqwb.000webhostapp.com/marcos/index.php
+* login 000webhost: https://qkmjwgdmjhqwb.000webhostapp.com/marcos/index.php
 
 
 
