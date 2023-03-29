@@ -76,6 +76,10 @@
 * Site : https://projeto-db.000webhostapp.com/
 * Repositório : https://github.com/Jamestyb/PHP-AND-DB.git
 
+## Site Formulario e Registro:
+* Site : https://projeto-db.000webhostapp.com/
+* Repositório : https://github.com/Jamestyb/Formulario-php2.git
+
 
 ## Agenda/Form(Eduardo e Felipe alexandre)
 * Site: https://databaseproject-felipedudugaby.000webhostapp.com/
