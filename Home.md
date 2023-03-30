@@ -159,6 +159,9 @@ github:https://github.com/notehg/formphp-res
 * 000webhost: https://nuneszk.000webhostapp.com/phpDB/index.php( Wendel, Kaique)
 * Bdsql github: https://github.com/nuneszk/bancosql ( Wendel, Kaique)
 *Bdsql pagina:https://nuneszk.000webhostapp.com/phpDB/ ( Wendel, Kaique)
+* login com cadrasto
+*repositorio github:https://github.com/nuneszk/com
+*site 000webhost:
 
 ## Rafael Pavani de souza Silva:
 * Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
