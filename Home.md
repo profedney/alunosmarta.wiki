@@ -122,9 +122,7 @@ github:https:https://github.com/notehg/form_rest
 
 * Lista de registro : https://churrus.000webhostapp.com/resultado/index.php 
 
-* login: https://github.com/maninhomarcos/login-com-as-sem-nticas
-
-* login 000webhost:https://qkmjwgdmjhqwb.000webhostapp.com/marcos/index.php
+* login: https://github.com/maninhomarcos/registro-
 
 
 
