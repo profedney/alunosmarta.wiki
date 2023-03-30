@@ -101,8 +101,8 @@
 * formulário php-EXIB:
 000webhost:https://bran-new-sevenths.000webhostapp.com/Registros/index.php
 github:https://github.com/notehg/form_res
-* login:https:
-github:https://github.com/notehg/formphp-res
+* login:
+github:https:https://github.com/notehg/form_rest
 000webhost:https://bran-new-sevenths.000webhostapp.com/Registros/login.php
 
 ##  Marcos André:
