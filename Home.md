@@ -137,11 +137,11 @@ github:https:https://github.com/notehg/form_rest
 -github:https://github.com/notehg/form-php-com-res
 -000webhost:https://bran-new-sevenths.000webhostapp.com/alunos/index.php
 
-* Registro sql: https://gamerzinomelhor259.000webhostapp.com/registro_tabela/index.php
+* Registrar SQL: https://gameromelhor.000webhostapp.com/conectando/registrar.php
 
-* Informações dos registros: https://gamerzinomelhor259.000webhostapp.com/agenda_sql/index.php
+* Login SQL: https://gameromelhor.000webhostapp.com/conectando/log.php
 
-* Novo Registro: https://gamerzinomelhor259.000webhostapp.com/login/login.php
+* Tabela dos Registros SQL: https://gameromelhor.000webhostapp.com/conectando/index.php
 
 ## Visual-Novel
 
