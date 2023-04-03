@@ -58,6 +58,10 @@
 
 * site : https://test124578.000webhostapp.com/Login/
 
+ Slides
+
+* Link : https://docs.google.com/presentation/d/1dqOxqloz3ssFGKKDMXAPL3gtdF0uXrjJqk1WVlGA_Jc/edit?usp=sharing
+
 ## Felipe Alexandre:
 *  Repositorio: https://github.com/Jamestyb/Direitos_humanos
 
