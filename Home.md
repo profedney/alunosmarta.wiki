@@ -25,7 +25,7 @@
 * jogo:https://coutinhogames.itch.io/coutinhoteste (rafael pavani, lucas cavalcante, marcos coutinho)
 * formphp: https://github.com/coutinhoou/form-agenda (rafael pavani, lucas cavalcante, marcos coutinho)
 * link: https://coutinhor.000webhostapp.com/ (rafael pavani, lucas cavalcante, marcos coutinho)
-* link do Powerpoint apresentação: https://docs.google.com/presentation/d/1hJu4jSNNr_-NYAMkLLtqPEkIA8g7_ZBC/edit?usp=sharing&ouid=116351153321720912880&rtpof=true&sd=true
+* link do Powerpoint apresentação: https://docs.google.com/presentation/d/1hJu4jSNNr_-NYAMkLLtqPEkIA8g7_ZBC/edit?usp=sharing&ouid=116351153321720912880&rtpof=true&sd=true (Marcos roberto, Rafael pavani, lucas cavalcante, tais oliveira, kaique )
 
 
 ## Alisson Evangelista Damasceno :
