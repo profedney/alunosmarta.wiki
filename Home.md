@@ -216,8 +216,6 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao
 
 * Link Itch.io : https://alissoned.itch.io/o-futuro
 
-## Grupo: Taís, Mickael, Izabella, criação de loja 
-startup: https://seducsp-my.sharepoint.com/:w:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EX0esz4CBM5NjMsCY0nuokIBLLELr86YJ2vhoBcwMIpAAg?e=VxhmuN
 
 
 ## Taís Oliveira França 
