@@ -74,23 +74,23 @@
 
 * https://jamestyb.github.io/Direitos_humanos/
 
-## Sorteio js
+* Sorteio js
 * Repositório: https://github.com/Jamestyb/sorteio-
 * Site: https://jamestyb.github.io/sorteio-/
 
-## Jogo 
+* Jogo 
 * Jogo : https://jelister.itch.io/lmpostos
 
-## Site WebHost:
+* Site WebHost:
 * Site : https://projeto-db.000webhostapp.com/
 * Repositório : https://github.com/Jamestyb/PHP-AND-DB.git
 
-## Site Formulario e Registro:
+* Site Formulario e Registro:
 * Site : https://projeto-db.000webhostapp.com/
 * Repositório : https://github.com/Jamestyb/Formulario-php2.git
 
 
-## Agenda/Form(Eduardo e Felipe alexandre)
+* Agenda/Form(Eduardo e Felipe alexandre)
 * Site: https://databaseproject-felipedudugaby.000webhostapp.com/
 
 ##  Felipe Soares Silva:
