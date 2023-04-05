@@ -114,9 +114,6 @@ github:https://github.com/notehg/form_res
 github:https:https://github.com/notehg/form_rest
 000webhost:https://bran-new-sevenths.000webhostapp.com/Registros/login.php
 
-#  Grupo: Taís,Mickael, Izabella, criação de loja 
-site word: https://seducsp-my.sharepoint.com/:w:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EX0esz4CBM5NjMsCY0nuokIBLLELr86YJ2vhoBcwMIpAAg?e=VxhmuN
-
 
 *Grupo: Felipe Soares, Marcos André, Wendell Nunes, Victor Baccon.
 
@@ -218,6 +215,10 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao
 ## Visual-Novel
 
 * Link Itch.io : https://alissoned.itch.io/o-futuro
+
+## Grupo: Taís, Mickael, Izabella, criação de loja 
+startup: https://seducsp-my.sharepoint.com/:w:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EX0esz4CBM5NjMsCY0nuokIBLLELr86YJ2vhoBcwMIpAAg?e=VxhmuN
+
 
 ## Taís Oliveira França 
 
