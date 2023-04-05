@@ -114,6 +114,8 @@ github:https:https://github.com/notehg/form_rest
 
 *Apresentação:https://docs.google.com/presentation/d/1fu2SBi6m8GA0j9iSj-uBzpT-WnjIAatsyK7Q-aC5mu0/edit#slide=id.p
 
+* startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
+
 
 ##  Marcos André:
 * Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
@@ -134,6 +136,7 @@ github:https:https://github.com/notehg/form_rest
 
 * login: https://github.com/maninhomarcos/registro-
 
+* startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
 
 
 ## Victor Baccon Vieira :
@@ -157,6 +160,7 @@ github:https:https://github.com/notehg/form_rest
 
 * Link Itch.io : https://alissoned.itch.io/o-futuro
 
+* startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
 
 ## Wendell nunes lopes
 *  site;  https://nuneszk.github.io/html2/
@@ -170,6 +174,7 @@ github:https:https://github.com/notehg/form_rest
 * login com cadrasto
 * repositorio github: https://github.com/nuneszk/com
 * site 000webhost: https://nuneszk.000webhostapp.com/phpDB/
+* startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
 
 ## Rafael Pavani de souza Silva:
 * Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
