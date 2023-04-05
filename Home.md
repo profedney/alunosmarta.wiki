@@ -224,3 +224,10 @@ startup: https://seducsp-my.sharepoint.com/:w:/g/personal/00001126634360sp_aluno
 
 https://docs.google.com/document/d/1ju1n0K9fqEQiFm5pU1B51p36fj38uQjF0h_1Dil6MIM/edit?usp=sharing
 
+## Eduardo Marques da Silva
+
+* Plano de negócios - Eduardo, Gabriela e Felipe Alexandre
+https://seducsp-my.sharepoint.com/:w:/g/personal/00001096458214sp_aluno_educacao_sp_gov_br/EYBwzYFSB99GkJ0gKos8SUgBqHaH15OInHeodvztehPcCA?e=6bOque
+
+
+
