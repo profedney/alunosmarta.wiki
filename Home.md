@@ -205,6 +205,7 @@ github:https:https://github.com/notehg/form_rest
 https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao_sp_gov_br/ERi3NK5i58tNml-XcWGUhEsBHR8aK7bxmJ9wLUMUJkWa-Q?e=gShvfK
 * link para registro:https://documentosruan.000webhostapp.com/ruan_registro/index.php
 * link registro:https://documentosruan.000webhostapp.com/registro_resultados/index.php
+* link startup: https://seducsp-my.sharepoint.com/:w:/g/personal/00001086080890sp_aluno_educacao_sp_gov_br/EVloKIqNQwdLjJxtRc0j5Z0Bo51OllZM7C8P9yY6qzE4Jw?e=71bVN9
 ## Ramon ferreira dos santos 
 
 ## Vinicius canato bulhoes
