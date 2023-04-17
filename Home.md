@@ -65,7 +65,7 @@
 
  Informações da empresa : 
 
-* Link : https://docs.google.com/document/d/19gp-dx6su0zsOzLliWSCg_o1iqBDHBg-Lw-J3lUz_4I/edit?usp=sharing
+* Link : https://drive.google.com/drive/folders/1joHHHCwpSLQM9-g4_rcr3GcT4CjLvuZ5?usp=sharing
 
 ## Felipe Alexandre:
 *  Repositorio: https://github.com/Jamestyb/Direitos_humanos
