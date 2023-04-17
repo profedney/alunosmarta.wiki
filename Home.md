@@ -215,6 +215,7 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao
 ## Grupo taís,Mickael,Izabella
 
 startup: https://seducsp-my.sharepoint.com/:w:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EX0esz4CBM5NjMsCY0nuokIBLLELr86YJ2vhoBcwMIpAAg?e=VxhmuN
+* logotipo: https://www.canva.com/design/DAFgXCymdhw/hsi_G6cDLsxol5QYf8NzYA/view?utm_content=DAFgXCymdhw&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
 
 ## Visual-Novel
 
