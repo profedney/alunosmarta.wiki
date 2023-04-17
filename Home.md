@@ -120,7 +120,7 @@ github:https:https://github.com/notehg/form_rest
 *Apresentação:https://docs.google.com/presentation/d/1fu2SBi6m8GA0j9iSj-uBzpT-WnjIAatsyK7Q-aC5mu0/edit#slide=id.p
 
 * startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
-* https://drive.google.com/drive/folders/1hdV07QVbLDTT5Cwdp-4jditMr2BdjtKV?usp=share_link
+* startup atualizado: https://drive.google.com/drive/folders/1hdV07QVbLDTT5Cwdp-4jditMr2BdjtKV?usp=share_link
 
 ##  Marcos André:
 * Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
@@ -142,7 +142,7 @@ github:https:https://github.com/notehg/form_rest
 * login: https://github.com/maninhomarcos/registro-
 
 * startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
-* https://drive.google.com/drive/folders/1hdV07QVbLDTT5Cwdp-4jditMr2BdjtKV?usp=share_link
+* startup atualizado: https://drive.google.com/drive/folders/1hdV07QVbLDTT5Cwdp-4jditMr2BdjtKV?usp=share_link
 
 
 ## Victor Baccon Vieira :
