@@ -67,6 +67,10 @@
 
 * Link : https://drive.google.com/drive/folders/1joHHHCwpSLQM9-g4_rcr3GcT4CjLvuZ5?usp=sharing
 
+ Site TechAtlas : 
+
+* Link : https://techatlas6.wordpress.com/
+
 ## Felipe Alexandre:
 *  Repositorio: https://github.com/Jamestyb/Direitos_humanos
 
