@@ -174,6 +174,9 @@ github:https:https://github.com/notehg/form_rest
 
 * startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
 * https://docs.google.com/presentation/d/1Ey1ccvwg_XqETgHZq8KiuwPFNjGCvUk7/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
+* startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
+* startup atualizado: https://drive.google.com/drive/folders/1hdV07QVbLDTT5Cwdp-4jditMr2BdjtKV?usp=share_link
+* https://docs.google.com/presentation/d/1Ey1ccvwg_XqETgHZq8KiuwPFNjGCvUk7/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
 
 ## Wendell nunes lopes
 *  site;  https://nuneszk.github.io/html2/
@@ -188,6 +191,9 @@ github:https:https://github.com/notehg/form_rest
 * repositorio github: https://github.com/nuneszk/com
 * site 000webhost: https://nuneszk.000webhostapp.com/phpDB/
 * startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
+* https://docs.google.com/presentation/d/1Ey1ccvwg_XqETgHZq8KiuwPFNjGCvUk7/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
+* startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
+* startup atualizado: https://drive.google.com/drive/folders/1hdV07QVbLDTT5Cwdp-4jditMr2BdjtKV?usp=share_link
 * https://docs.google.com/presentation/d/1Ey1ccvwg_XqETgHZq8KiuwPFNjGCvUk7/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
 
 ## Rafael Pavani de souza Silva:
