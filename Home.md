@@ -70,6 +70,8 @@
  Site TechAtlas : 
 
 * Link : https://techatlas6.wordpress.com/
+* Link v2 : https://test124578.000webhostapp.com/wordpress/
+
 
 ## Felipe Alexandre:
 *  Repositorio: https://github.com/Jamestyb/Direitos_humanos
