@@ -177,6 +177,7 @@ github:https:https://github.com/notehg/form_rest
 * startup atualizado: https://drive.google.com/drive/folders/1hdV07QVbLDTT5Cwdp-4jditMr2BdjtKV?usp=share_link
 * https://docs.google.com/presentation/d/1Ey1ccvwg_XqETgHZq8KiuwPFNjGCvUk7/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
 
+* Tela Principal do Site: https://drive.google.com/file/d/1sByqklUoah92gfd6Ysnuh6hUHrv8r0Rg/view?usp=sharing
 
 ## Visual-Novel
 
