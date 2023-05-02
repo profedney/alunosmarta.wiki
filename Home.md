@@ -227,6 +227,7 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao
 * link para registro:https://documentosruan.000webhostapp.com/ruan_registro/index.php
 * link registro:https://documentosruan.000webhostapp.com/registro_resultados/index.php
 * link startup: https://seducsp-my.sharepoint.com/:w:/g/personal/00001086080890sp_aluno_educacao_sp_gov_br/EVloKIqNQwdLjJxtRc0j5Z0Bo51OllZM7C8P9yY6qzE4Jw?e=71bVN9
+* link base do site jovem tech: file:///C:/Users/RUANLEITEDESOUSA/desenho%20jovemtech.svg
 ## Ramon ferreira dos santos 
 
 ## Vinicius canato bulhoes
