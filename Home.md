@@ -207,13 +207,7 @@ github:https:https://github.com/notehg/form_rest
 * Site: https://zhunteer2.github.io/Direitos-Humanos-e-Tecnologicos/
 * jogo:https://coutinhogames.itch.io/coutinhoteste (rafael pavani, lucas cavalcante, marcos coutinho)
 ## Kaique dos Santos Pontes
-*  Repositório:https://github.com/kaiqueee777/Trabalho
-*  Site:https://kaiqueee777.github.io/Trabalho/
-* Atividade 5
 
-* atividade 9
-*  Repositório:https://github.com/kaiqueee777/atividade-9/settings
-*  Site:https://kaiqueee777.github.io/atividade-9/
 
 ## Ruan leite de sousa 
 *  repositorio:https://github.com/sraneb/Sorteio
