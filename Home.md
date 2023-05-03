@@ -103,7 +103,7 @@
 * Agenda/Form(Eduardo e Felipe alexandre)
 * Site: https://databaseproject-felipedudugaby.000webhostapp.com/
 
-* atividade 8 (Felipe Alexandre, Eduardo e Gabi)
+* atividade 8 SIVA (Felipe Alexandre, Eduardo e Gabi)
 * https://docs.google.com/document/d/1Ahk5O3jS_8z_IzFllmtWHUWX7hJ3jMQJq64YfRtQm7I/edit?usp=sharing
 
 ##  Felipe Soares Silva:
