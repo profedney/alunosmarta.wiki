@@ -229,6 +229,7 @@ github:https:https://github.com/notehg/form_rest
 * link: https://coutinhor.000webhostapp.com/ (rafael pavani, lucas cavalcante, marcos coutinho)
 * link do Powerpoint apresentação: https://docs.google.com/presentation/d/1hJu4jSNNr_-NYAMkLLtqPEkIA8g7_ZBC/edit?usp=sharing&ouid=116351153321720912880&rtpof=true&sd=true (Marcos roberto, Rafael pavani, lucas cavalcante, tais oliveira, kaique )
 * front-end: https://github.com/coutinhoou/front-end ( grupo militros )
+* wordpress: https://coutinhor.000webhostapp.com/wp/wordpress/
 
 ## Mickael
 
@@ -239,7 +240,7 @@ github:https:https://github.com/notehg/form_rest
 ## Rafael
 * Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
 * Site: https://zhunteer2.github.io/Direitos-Humanos-e-Tecnologicos/
-* jogo:https://coutinhogames.itch.io/coutinhoteste (rafael pavani, lucas cavalcante, marcos coutinho)
+* jogo:https://coutinhogames.itch.io/coutinhoteste (rafael pavani, lucas cavalcante, marcos coutinho) 
 
 
 
