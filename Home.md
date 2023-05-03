@@ -63,45 +63,7 @@ Repositório GITHUB:
 
 
 ## Felipe A
-## Felipe M
-## Felipe S
-## Fernando
-## Gabriel
-## Gabriela
-## Izabella
-## João
-## Kaique
-## Lucas
-## Marcos A
-## Marcos R
 
-* site: https://coutinhoou.github.io/Direitos-humanos-e-Tecnologia/
-*  repositório: https://github.com/coutinhoou/Direitos-humanos-e-Tecnologia
-*  repositório: https://github.com/coutinhoou/sorteio
-* jogo:https://coutinhogames.itch.io/coutinhoteste (rafael pavani, lucas cavalcante, marcos coutinho)
-* formphp: https://github.com/coutinhoou/form-agenda (rafael pavani, lucas cavalcante, marcos coutinho)
-* link: https://coutinhor.000webhostapp.com/ (rafael pavani, lucas cavalcante, marcos coutinho)
-* link do Powerpoint apresentação: https://docs.google.com/presentation/d/1hJu4jSNNr_-NYAMkLLtqPEkIA8g7_ZBC/edit?usp=sharing&ouid=116351153321720912880&rtpof=true&sd=true (Marcos roberto, Rafael pavani, lucas cavalcante, tais oliveira, kaique )
-* front-end: https://github.com/coutinhoou/front-end ( grupo militros )
-
-## Mickael
-## Rafael
-## Ramon
-## Ruan
-## Taís
-## Victor
-## Victória
-## Vinicius
-## Wendell
-
-## marcos Coutinho: 
-
-
-
-## Alisson Evangelista Damasceno :
-
-
-## Felipe Alexandre:
 *  Repositorio: https://github.com/Jamestyb/Direitos_humanos
 
 * Atividade 2 Pagina html Direitos humanos e tecnologia:
@@ -129,8 +91,8 @@ Repositório GITHUB:
 
 * atividade 8 SIVA (Felipe Alexandre, Eduardo e Gabi)
 * https://docs.google.com/document/d/1Ahk5O3jS_8z_IzFllmtWHUWX7hJ3jMQJq64YfRtQm7I/edit?usp=sharing
-
-##  Felipe Soares Silva:
+## Felipe M
+## Felipe S
 
 * Repositorio:https://github.com/notehg/direitos-autorais
 
@@ -188,6 +150,42 @@ github:https:https://github.com/notehg/form_rest
 * link da pg inicial: https://drive.google.com/file/d/1Anu0Q8-ZxJOqNvJL4Aog_oDPazL6OEOn/view?usp=sharing
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
 * siva:https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
+
+## Fernando
+## Gabriel
+## Gabriela
+## Izabella
+## João
+## Kaique
+## Lucas
+## Marcos A
+## Marcos R
+
+* site: https://coutinhoou.github.io/Direitos-humanos-e-Tecnologia/
+*  repositório: https://github.com/coutinhoou/Direitos-humanos-e-Tecnologia
+*  repositório: https://github.com/coutinhoou/sorteio
+* jogo:https://coutinhogames.itch.io/coutinhoteste (rafael pavani, lucas cavalcante, marcos coutinho)
+* formphp: https://github.com/coutinhoou/form-agenda (rafael pavani, lucas cavalcante, marcos coutinho)
+* link: https://coutinhor.000webhostapp.com/ (rafael pavani, lucas cavalcante, marcos coutinho)
+* link do Powerpoint apresentação: https://docs.google.com/presentation/d/1hJu4jSNNr_-NYAMkLLtqPEkIA8g7_ZBC/edit?usp=sharing&ouid=116351153321720912880&rtpof=true&sd=true (Marcos roberto, Rafael pavani, lucas cavalcante, tais oliveira, kaique )
+* front-end: https://github.com/coutinhoou/front-end ( grupo militros )
+
+## Mickael
+## Rafael
+## Ramon
+## Ruan
+## Taís
+## Victor
+## Victória
+## Vinicius
+## Wendell
+
+
+## Felipe Alexandre:
+
+
+##  Felipe Soares Silva:
+
 
 ## Victor Baccon Vieira :
 * Repositório: https://github.com/GamerzinBR259/Direitos-Humanos-e-Tecnologia
