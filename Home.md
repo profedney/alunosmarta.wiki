@@ -104,7 +104,7 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096458214sp_aluno_educacao
 * Agenda/Form(Eduardo e Felipe alexandre)
 * Site: https://databaseproject-felipedudugaby.000webhostapp.com/
 
-* atividade 8 SIVA (Felipe Alexandre, Eduardo e Gabi)
+* atividade 8 SIVA (Felipe Alexandre, Eduardo, Gabi e Ramon)
 * https://docs.google.com/document/d/1Ahk5O3jS_8z_IzFllmtWHUWX7hJ3jMQJq64YfRtQm7I/edit?usp=sharing
 
 
