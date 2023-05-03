@@ -106,7 +106,14 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096458214sp_aluno_educacao
 
 * atividade 8 SIVA (Felipe Alexandre, Eduardo e Gabi)
 * https://docs.google.com/document/d/1Ahk5O3jS_8z_IzFllmtWHUWX7hJ3jMQJq64YfRtQm7I/edit?usp=sharing
+
+
+
 ## Felipe M
+
+
+
+
 ## Felipe S
 
 * Repositorio:https://github.com/notehg/direitos-autorais
