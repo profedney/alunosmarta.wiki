@@ -151,31 +151,7 @@ github:https:https://github.com/notehg/form_rest
 
 
 
-##  Marcos André:
-* Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
 
-* Repositorio:https://github.com/maninhomarcos/direitos-humanos-e-a-tecnologia
-
-* sorteador: https://maninhomarcos.github.io/sorteador/
-
-* Visual-Novel:
-* Link Itch.io : https://alissoned.itch.io/o-futuro (Marcos Andre, Victor Baccon, Ramon, Alison)
-
-* github:https://github.com/notehg/form-php-com-res
--000webhost:https://bran-new-sevenths.000webhostapp.com/alunos/index.php
-
-* registro SQL : https://churrus.000webhostapp.com/registro/index.php
-
-* Lista de registro : https://churrus.000webhostapp.com/resultado/index.php 
-
-* login: https://github.com/maninhomarcos/registro-
-
-* startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
-* startup atualizado: https://drive.google.com/drive/folders/1hdV07QVbLDTT5Cwdp-4jditMr2BdjtKV?usp=share_link
-* https://docs.google.com/presentation/d/1Ey1ccvwg_XqETgHZq8KiuwPFNjGCvUk7/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
-* link da pg inicial: https://drive.google.com/file/d/1Anu0Q8-ZxJOqNvJL4Aog_oDPazL6OEOn/view?usp=sharing
-* https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
-* siva:https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
 
 ## Fernando
 
@@ -215,7 +191,30 @@ github:https:https://github.com/notehg/form_rest
 
 
 ## Marcos A
+* Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
 
+* Repositorio:https://github.com/maninhomarcos/direitos-humanos-e-a-tecnologia
+
+* sorteador: https://maninhomarcos.github.io/sorteador/
+
+* Visual-Novel:
+* Link Itch.io : https://alissoned.itch.io/o-futuro (Marcos Andre, Victor Baccon, Ramon, Alison)
+
+* github:https://github.com/notehg/form-php-com-res
+-000webhost:https://bran-new-sevenths.000webhostapp.com/alunos/index.php
+
+* registro SQL : https://churrus.000webhostapp.com/registro/index.php
+
+* Lista de registro : https://churrus.000webhostapp.com/resultado/index.php 
+
+* login: https://github.com/maninhomarcos/registro-
+
+* startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
+* startup atualizado: https://drive.google.com/drive/folders/1hdV07QVbLDTT5Cwdp-4jditMr2BdjtKV?usp=share_link
+* https://docs.google.com/presentation/d/1Ey1ccvwg_XqETgHZq8KiuwPFNjGCvUk7/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
+* link da pg inicial: https://drive.google.com/file/d/1Anu0Q8-ZxJOqNvJL4Aog_oDPazL6OEOn/view?usp=sharing
+* https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
+* siva:https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
 
 
 
