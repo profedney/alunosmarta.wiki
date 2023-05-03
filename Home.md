@@ -17,6 +17,31 @@
 * Repositório: https://github.com/profedney/phpselect
 * Site: https://profedney3.000webhostapp.com/agenda/
 
+* Alisson
+* Christyan
+* Eduardo
+* Felipe A
+* Felipe M
+* Felipe S
+* Fernando
+* Gabriel
+* Gabriela
+* Izabella
+* João
+* Kaique
+* Lucas
+* Marcos A
+* Marcos R
+* Mickael
+* Rafael
+* Ramon
+* Ruan
+* Taís
+* Victor
+* Victória
+* Vinicius
+* Wendell
+
 ## marcos Coutinho: 
 
 * site: https://coutinhoou.github.io/Direitos-humanos-e-Tecnologia/
