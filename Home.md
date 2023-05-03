@@ -65,6 +65,9 @@ Repositório GITHUB:
 
 
 ## Eduardo
+* Plano de negócios - Eduardo, Gabriela e Felipe Alexandre
+https://seducsp-my.sharepoint.com/:w:/g/personal/00001096458214sp_aluno_educacao_sp_gov_br/EYBwzYFSB99GkJ0gKos8SUgBqHaH15OInHeodvztehPcCA?e=6bOque
+
 
 
 
@@ -228,6 +231,9 @@ github:https:https://github.com/notehg/form_rest
 
 
 ## Rafael
+* Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
+* Site: https://zhunteer2.github.io/Direitos-Humanos-e-Tecnologicos/
+* jogo:https://coutinhogames.itch.io/coutinhoteste (rafael pavani, lucas cavalcante, marcos coutinho)
 
 
 
@@ -241,11 +247,35 @@ github:https:https://github.com/notehg/form_rest
 
 ## Ruan
 
+*  repositorio:https://github.com/sraneb/Sorteio
+*  Site:https://sraneb.github.io/Sorteio/
+* site do jogo:https://sraneb.itch.io/genji (Ruan, Fernando, Vinicius)
+* formulário php:
+-github:https://github.com/notehg/form-php-com-res
+-000webhost:https://bran-new-sevenths.000webhostapp.com/alunos/index.php
+* TCC
+https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao_sp_gov_br/ERi3NK5i58tNml-XcWGUhEsBHR8aK7bxmJ9wLUMUJkWa-Q?e=gShvfK
+* link para registro:https://documentosruan.000webhostapp.com/ruan_registro/index.php
+* link registro:https://documentosruan.000webhostapp.com/registro_resultados/index.php
+* link startup: https://seducsp-my.sharepoint.com/:w:/g/personal/00001086080890sp_aluno_educacao_sp_gov_br/EVloKIqNQwdLjJxtRc0j5Z0Bo51OllZM7C8P9yY6qzE4Jw?e=71bVN9
+* link base do site jovem tech: file:///C:/Users/RUANLEITEDESOUSA/desenho%20jovemtech.svg
+
 
 
 
 
 ## Taís
+* https://docs.google.com/document/d/1ju1n0K9fqEQiFm5pU1B51p36fj38uQjF0h_1Dil6MIM/edit?usp=sharing
+
+* Grupo taís,Mickael,Izabella
+
+* startup: https://seducsp-my.sharepoint.com/:w:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EX0esz4CBM5NjMsCY0nuokIBLLELr86YJ2vhoBcwMIpAAg?e=VxhmuN
+* logotipo: https://www.canva.com/design/DAFgXCymdhw/hsi_G6cDLsxol5QYf8NzYA/view?utm_content=DAFgXCymdhw&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
+* apresentação: https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EdeCPlC9fiBJj1_HmFoX8KUBW_dvXuvshpODg71GH8wX9A?e=O3itK4
+## Visual-Novel
+
+* Link Itch.io : https://alissoned.itch.io/o-futuro
+
 
 
 
@@ -294,6 +324,9 @@ github:https:https://github.com/notehg/form_rest
 
 
 ## Vinicius
+* tabela php:https://github.com/viniciuscanat/qualquer-coisa
+* site: https://viniciuscanat.github.io/qualquer-coisa/
+* interface:https://drive.google.com/drive/folders/135hL-EFc8T-o1AgmKtIp25ctAFNoTWpC?usp=share_link
 
 
 
@@ -319,51 +352,8 @@ github:https:https://github.com/notehg/form_rest
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
 * siva https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
 
-## Rafael Pavani de souza Silva:
-* Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
-* Site: https://zhunteer2.github.io/Direitos-Humanos-e-Tecnologicos/
-* jogo:https://coutinhogames.itch.io/coutinhoteste (rafael pavani, lucas cavalcante, marcos coutinho)
-## Kaique dos Santos Pontes
 
 
-## Ruan leite de sousa 
-*  repositorio:https://github.com/sraneb/Sorteio
-*  Site:https://sraneb.github.io/Sorteio/
-* site do jogo:https://sraneb.itch.io/genji (Ruan, Fernando, Vinicius)
-* formulário php:
--github:https://github.com/notehg/form-php-com-res
--000webhost:https://bran-new-sevenths.000webhostapp.com/alunos/index.php
-* TCC
-https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao_sp_gov_br/ERi3NK5i58tNml-XcWGUhEsBHR8aK7bxmJ9wLUMUJkWa-Q?e=gShvfK
-* link para registro:https://documentosruan.000webhostapp.com/ruan_registro/index.php
-* link registro:https://documentosruan.000webhostapp.com/registro_resultados/index.php
-* link startup: https://seducsp-my.sharepoint.com/:w:/g/personal/00001086080890sp_aluno_educacao_sp_gov_br/EVloKIqNQwdLjJxtRc0j5Z0Bo51OllZM7C8P9yY6qzE4Jw?e=71bVN9
-* link base do site jovem tech: file:///C:/Users/RUANLEITEDESOUSA/desenho%20jovemtech.svg
-## Ramon ferreira dos santos 
-
-## Vinicius canato bulhoes
-* tabela php:https://github.com/viniciuscanat/qualquer-coisa
-* site: https://viniciuscanat.github.io/qualquer-coisa/
-* interface:https://drive.google.com/drive/folders/135hL-EFc8T-o1AgmKtIp25ctAFNoTWpC?usp=share_link
-
-## Grupo taís,Mickael,Izabella
-
-* startup: https://seducsp-my.sharepoint.com/:w:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EX0esz4CBM5NjMsCY0nuokIBLLELr86YJ2vhoBcwMIpAAg?e=VxhmuN
-* logotipo: https://www.canva.com/design/DAFgXCymdhw/hsi_G6cDLsxol5QYf8NzYA/view?utm_content=DAFgXCymdhw&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
-* apresentação: https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EdeCPlC9fiBJj1_HmFoX8KUBW_dvXuvshpODg71GH8wX9A?e=O3itK4
-## Visual-Novel
-
-* Link Itch.io : https://alissoned.itch.io/o-futuro
-
-
-## Taís Oliveira França 
-
-* https://docs.google.com/document/d/1ju1n0K9fqEQiFm5pU1B51p36fj38uQjF0h_1Dil6MIM/edit?usp=sharing
-
-## Eduardo Marques da Silva
-
-* Plano de negócios - Eduardo, Gabriela e Felipe Alexandre
-https://seducsp-my.sharepoint.com/:w:/g/personal/00001096458214sp_aluno_educacao_sp_gov_br/EYBwzYFSB99GkJ0gKos8SUgBqHaH15OInHeodvztehPcCA?e=6bOque
 
 
 
