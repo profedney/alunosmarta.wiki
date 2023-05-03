@@ -272,7 +272,7 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao
 * startup: https://seducsp-my.sharepoint.com/:w:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EX0esz4CBM5NjMsCY0nuokIBLLELr86YJ2vhoBcwMIpAAg?e=VxhmuN
 * logotipo: https://www.canva.com/design/DAFgXCymdhw/hsi_G6cDLsxol5QYf8NzYA/view?utm_content=DAFgXCymdhw&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
 * apresentação: https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EdeCPlC9fiBJj1_HmFoX8KUBW_dvXuvshpODg71GH8wX9A?e=O3itK4
-## Visual-Novel
+* Visual-Novel
 
 * Link Itch.io : https://alissoned.itch.io/o-futuro
 
@@ -304,11 +304,8 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao
 * startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
 * startup atualizado: https://drive.google.com/drive/folders/1hdV07QVbLDTT5Cwdp-4jditMr2BdjtKV?usp=share_link
 * https://docs.google.com/presentation/d/1Ey1ccvwg_XqETgHZq8KiuwPFNjGCvUk7/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
-
 * Tela Principal do Site: https://drive.google.com/file/d/1sByqklUoah92gfd6Ysnuh6hUHrv8r0Rg/view?usp=sharing
-
-## Visual-Novel
-
+* Visual-Novel
 * Link Itch.io : https://alissoned.itch.io/o-futuro
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
 * siva: https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing* 
