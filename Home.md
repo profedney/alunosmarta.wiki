@@ -1,65 +1,12 @@
 # Lista de repositório dos alunos da Escola Marta Teresinha
 
-## Atividade 6 Avaliativa - Chatbot:
-
-* [https://github.com/profedney/alunosmarta/wiki/Atividade-6-Avaliativa---projeto-MVP-chatbot](https://github.com/profedney/alunosmarta/wiki/Atividade-6-Avaliativa---projeto-MVP-chatbot)
 
 ## Repositório Prof. Edney:
-*  [github.com/profedney](github.com/profedney)
-
-* Atividade 2 Pagina html Direitos humanos e tecnologia:
-
-* Site: [https://profedney.github.io/tecdireitos/](https://profedney.github.io/tecdireitos/)
-
-* Reposirório: [https://github.com/profedney/tecdireitos](https://github.com/profedney/tecdireitos)
-
-* Agenda Cadastro e visualização:
-* Repositório: https://github.com/profedney/phpselect
-* Site: https://profedney3.000webhostapp.com/agenda/
+* Repositório guthub:  [github.com/profedney](github.com/profedney)
 
 ## Alisson
 * Repositório GITHUB:
 
-
-## Christyan
-Repositório GITHUB:
-
-* Eduardo
-* Felipe A
-* Felipe M
-* Felipe S
-* Fernando
-* Gabriel
-* Gabriela
-* Izabella
-* João
-* Kaique
-* Lucas
-* Marcos A
-* Marcos R
-* Mickael
-* Rafael
-* Ramon
-* Ruan
-* Taís
-* Victor
-* Victória
-* Vinicius
-* Wendell
-
-## marcos Coutinho: 
-
-* site: https://coutinhoou.github.io/Direitos-humanos-e-Tecnologia/
-*  repositório: https://github.com/coutinhoou/Direitos-humanos-e-Tecnologia
-*  repositório: https://github.com/coutinhoou/sorteio
-* jogo:https://coutinhogames.itch.io/coutinhoteste (rafael pavani, lucas cavalcante, marcos coutinho)
-* formphp: https://github.com/coutinhoou/form-agenda (rafael pavani, lucas cavalcante, marcos coutinho)
-* link: https://coutinhor.000webhostapp.com/ (rafael pavani, lucas cavalcante, marcos coutinho)
-* link do Powerpoint apresentação: https://docs.google.com/presentation/d/1hJu4jSNNr_-NYAMkLLtqPEkIA8g7_ZBC/edit?usp=sharing&ouid=116351153321720912880&rtpof=true&sd=true (Marcos roberto, Rafael pavani, lucas cavalcante, tais oliveira, kaique )
-* front-end: https://github.com/coutinhoou/front-end ( grupo militros )
-
-
-## Alisson Evangelista Damasceno :
 * Repositório : https://github.com/AlissonED/Artigo_Direitos
 
 * Site : https://alissoned.github.io/Artigo_Direitos/
@@ -106,6 +53,52 @@ Repositório GITHUB:
  S.I.V.A.
 
 * Link: https://docs.google.com/document/d/1jpIQZOSKhQ-8AqW8SO8xiznChvqcjjMwOIaLv0xvQK0/edit?usp=sharing
+
+
+
+## Christyan
+Repositório GITHUB:
+
+## Eduardo
+
+
+## Felipe A
+## Felipe M
+## Felipe S
+## Fernando
+## Gabriel
+## Gabriela
+## Izabella
+## João
+## Kaique
+## Lucas
+## Marcos A
+## Marcos R
+
+* site: https://coutinhoou.github.io/Direitos-humanos-e-Tecnologia/
+*  repositório: https://github.com/coutinhoou/Direitos-humanos-e-Tecnologia
+*  repositório: https://github.com/coutinhoou/sorteio
+* jogo:https://coutinhogames.itch.io/coutinhoteste (rafael pavani, lucas cavalcante, marcos coutinho)
+* formphp: https://github.com/coutinhoou/form-agenda (rafael pavani, lucas cavalcante, marcos coutinho)
+* link: https://coutinhor.000webhostapp.com/ (rafael pavani, lucas cavalcante, marcos coutinho)
+* link do Powerpoint apresentação: https://docs.google.com/presentation/d/1hJu4jSNNr_-NYAMkLLtqPEkIA8g7_ZBC/edit?usp=sharing&ouid=116351153321720912880&rtpof=true&sd=true (Marcos roberto, Rafael pavani, lucas cavalcante, tais oliveira, kaique )
+* front-end: https://github.com/coutinhoou/front-end ( grupo militros )
+
+## Mickael
+## Rafael
+## Ramon
+## Ruan
+## Taís
+## Victor
+## Victória
+## Vinicius
+## Wendell
+
+## marcos Coutinho: 
+
+
+
+## Alisson Evangelista Damasceno :
 
 
 ## Felipe Alexandre:
