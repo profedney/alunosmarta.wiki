@@ -4,6 +4,8 @@
 ## Repositório Prof. Edney:
 * Repositório guthub:  [github.com/profedney](github.com/profedney)
 
+
+
 ## Alisson
 * Repositório GITHUB:
 
@@ -59,7 +61,17 @@
 ## Christyan
 Repositório GITHUB:
 
+
+
+
 ## Eduardo
+
+
+
+
+
+
+
 
 
 ## Felipe A
@@ -125,6 +137,10 @@ github:https:https://github.com/notehg/form_rest
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
 * siva: https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
 
+
+
+
+
 ##  Marcos André:
 * Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
 
@@ -152,13 +168,48 @@ github:https:https://github.com/notehg/form_rest
 * siva:https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
 
 ## Fernando
+
+
+
+
 ## Gabriel
+
+
+
+
 ## Gabriela
+
+
+
 ## Izabella
+
+
+
+
+
 ## João
+
+
+
+
 ## Kaique
+
+
+
+
+
 ## Lucas
+
+
+
+
+
 ## Marcos A
+
+
+
+
+
 ## Marcos R
 
 * site: https://coutinhoou.github.io/Direitos-humanos-e-Tecnologia/
@@ -171,23 +222,37 @@ github:https:https://github.com/notehg/form_rest
 * front-end: https://github.com/coutinhoou/front-end ( grupo militros )
 
 ## Mickael
+
+
+
+
+
 ## Rafael
+
+
+
+
+
 ## Ramon
+
+
+
+
+
 ## Ruan
+
+
+
+
+
 ## Taís
+
+
+
+
+
 ## Victor
-## Victória
-## Vinicius
-## Wendell
 
-
-## Felipe Alexandre:
-
-
-##  Felipe Soares Silva:
-
-
-## Victor Baccon Vieira :
 * Repositório: https://github.com/GamerzinBR259/Direitos-Humanos-e-Tecnologia
 
 * Site: https://gamerzinbr259.github.io/Direitos-Humanos-e-Tecnologia/
@@ -218,7 +283,22 @@ github:https:https://github.com/notehg/form_rest
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
 * siva: https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing* 
 
-## Wendell nunes lopes
+
+
+
+
+## Victória
+
+
+
+
+
+## Vinicius
+
+
+
+## Wendell
+
 *  site;  https://nuneszk.github.io/html2/
 *  atividade 5
 *  site;https://nuneszk.github.io/5/
