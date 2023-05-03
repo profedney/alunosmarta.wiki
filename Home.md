@@ -134,7 +134,8 @@ github:https:https://github.com/notehg/form_rest
 * startup atualizado: https://drive.google.com/drive/folders/1hdV07QVbLDTT5Cwdp-4jditMr2BdjtKV?usp=share_link
 * https://docs.google.com/presentation/d/1Ey1ccvwg_XqETgHZq8KiuwPFNjGCvUk7/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
-* https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
+* siva: https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
+
 ##  Marcos André:
 * Site:https://maninhomarcos.github.io/direitos-humanos-e-a-tecnologia/
 
@@ -159,7 +160,7 @@ github:https:https://github.com/notehg/form_rest
 * https://docs.google.com/presentation/d/1Ey1ccvwg_XqETgHZq8KiuwPFNjGCvUk7/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
 * link da pg inicial: https://drive.google.com/file/d/1Anu0Q8-ZxJOqNvJL4Aog_oDPazL6OEOn/view?usp=sharing
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
-* https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
+* siva:https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
 
 ## Victor Baccon Vieira :
 * Repositório: https://github.com/GamerzinBR259/Direitos-Humanos-e-Tecnologia
@@ -190,7 +191,7 @@ github:https:https://github.com/notehg/form_rest
 
 * Link Itch.io : https://alissoned.itch.io/o-futuro
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
-* https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing* 
+* siva: https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing* 
 
 ## Wendell nunes lopes
 *  site;  https://nuneszk.github.io/html2/
@@ -211,7 +212,7 @@ github:https:https://github.com/notehg/form_rest
 * https://docs.google.com/presentation/d/1Ey1ccvwg_XqETgHZq8KiuwPFNjGCvUk7/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
 * inkscape: https://github.com/nuneszk/inkscape
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
-* https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
+* siva https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
 
 ## Rafael Pavani de souza Silva:
 * Repositório: https://github.com/Zhunteer2/Direitos-Humanos-e-Tecnologicos
