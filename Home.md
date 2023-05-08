@@ -235,8 +235,8 @@ INFORMAÇÕES DA EMPRESA:https://docs.google.com/document/d/1gHzeA6wQ6I2JzC-k6YG
 * link do Powerpoint apresentação: https://docs.google.com/presentation/d/1hJu4jSNNr_-NYAMkLLtqPEkIA8g7_ZBC/edit?usp=sharing&ouid=116351153321720912880&rtpof=true&sd=true (Marcos roberto, Rafael pavani, lucas cavalcante, tais oliveira, kaique )
 * front-end: https://github.com/coutinhoou/front-end ( grupo militros )
 * wordpress: https://coutinhor.000webhostapp.com/wp/wordpress/
-* S.I.V.A: https://docs.google.com/document/d/1x6egjgcXx4PwLIYYoVcy6IW3jVQFoH_4m0pLNzL-CAw/edit?usp=sharing ( marcos R )
-
+* S.I.V.A: https://docs.google.com/document/d/1x6egjgcXx4PwLIYYoVcy6IW3jVQFoH_4m0pLNzL-CAw/edit?usp=sharing ( marcos WDAD 
+* PROJETO MARKETING https://drive.google.com/drive/folders/1T69yVQUXGGXKDzSzM06cZ4RzQrXskFrI?usp=sharing
 
 ## Mickael
 
