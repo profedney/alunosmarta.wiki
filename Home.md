@@ -146,7 +146,7 @@ github:https:https://github.com/notehg/form_rest
 * https://docs.google.com/presentation/d/1Ey1ccvwg_XqETgHZq8KiuwPFNjGCvUk7/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
 * siva: https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
-*trello:https://trello.com/b/yoJCxgag/word-tec
+* trello:https://trello.com/b/yoJCxgag/word-tec
 
 
 
@@ -216,6 +216,7 @@ TCC:https://docs.google.com/document/d/1RGfBipNwt56aUvP-VEqi9nuC0PGYJi7R982qvlYK
 * link da pg inicial: https://drive.google.com/file/d/1Anu0Q8-ZxJOqNvJL4Aog_oDPazL6OEOn/view?usp=sharing
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
 * siva:https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
+* trello:https://trello.com/b/yoJCxgag/word-tec
 
 
 
@@ -324,6 +325,7 @@ my.sharepoint.com/:w:/g/personal/00001086080890sp_aluno_educacao_sp_gov_br/EVloK
 * Link Itch.io : https://alissoned.itch.io/o-futuro
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
 * siva: https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing* 
+* trello:https://trello.com/b/yoJCxgag/word-tec
 
 
 
@@ -363,6 +365,7 @@ my.sharepoint.com/:w:/g/personal/00001086080890sp_aluno_educacao_sp_gov_br/EVloK
 * inkscape: https://github.com/nuneszk/inkscape
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
 * siva https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
+* trello:https://trello.com/b/yoJCxgag/word-tec
 
 
 
