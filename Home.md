@@ -146,6 +146,7 @@ github:https:https://github.com/notehg/form_rest
 * https://docs.google.com/presentation/d/1Ey1ccvwg_XqETgHZq8KiuwPFNjGCvUk7/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
 * https://marcoskhrbfkjqwh.000webhostapp.com/wordpress/
 * siva: https://docs.google.com/document/d/1D8PLj2OB_fHQkLBIEROi-Td_RAYmYCpIe5YEH2V-qfw/edit?usp=sharing
+*trello:https://trello.com/b/yoJCxgag/word-tec
 
 
 
