@@ -292,6 +292,7 @@ my.sharepoint.com/:w:/g/personal/00001086080890sp_aluno_educacao_sp_gov_br/EVloK
 * logotipo: https://www.canva.com/design/DAFgXCymdhw/hsi_G6cDLsxol5QYf8NzYA/view?utm_content=DAFgXCymdhw&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
 * apresentação: https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EdeCPlC9fiBJj1_HmFoX8KUBW_dvXuvshpODg71GH8wX9A?e=O3itK4
 * Visual-Novel
+* plano de negócio: https://docs.google.com/document/d/1uoyt_xlx-BPj9zWb5XolmZEqfB-tn5s5h_E0mwNIUOQ/edit?usp=sharing
 
 * Link Itch.io : https://alissoned.itch.io/o-futuro
 
