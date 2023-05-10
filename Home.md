@@ -293,6 +293,7 @@ my.sharepoint.com/:w:/g/personal/00001086080890sp_aluno_educacao_sp_gov_br/EVloK
 * apresentação: https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EdeCPlC9fiBJj1_HmFoX8KUBW_dvXuvshpODg71GH8wX9A?e=O3itK4
 * Visual-Novel
 * plano de negócio: https://docs.google.com/document/d/1uoyt_xlx-BPj9zWb5XolmZEqfB-tn5s5h_E0mwNIUOQ/edit?usp=sharing
+* Instagram de negócio tali_.gourmet 
 
 * Link Itch.io : https://alissoned.itch.io/o-futuro
 
