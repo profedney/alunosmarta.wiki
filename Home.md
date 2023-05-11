@@ -57,8 +57,12 @@
 * Link: https://docs.google.com/document/d/1jpIQZOSKhQ-8AqW8SO8xiznChvqcjjMwOIaLv0xvQK0/edit?usp=sharing
 
  Atividade 11 : 
+
  * Link : https://docs.google.com/document/d/1LuHztt32ny6J2S4MXRUSmZ_HxfDNWo7fP2j6bL1U6SY/edit?usp=sharing
 
+ KANBAN
+
+ * Link : https://trello.com/b/RzISrL2L/marketing-digital
 
 ## Christyan
 Repositório GITHUB:
