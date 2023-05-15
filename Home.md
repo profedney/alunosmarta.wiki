@@ -298,7 +298,7 @@ my.sharepoint.com/:w:/g/personal/00001086080890sp_aluno_educacao_sp_gov_br/EVloK
 * Visual-Novel
 * plano de negócio: https://docs.google.com/document/d/1uoyt_xlx-BPj9zWb5XolmZEqfB-tn5s5h_E0mwNIUOQ/edit?usp=sharing
 * Instagram de negócio tali_.gourmet 
-* Apresentação 12/05: https://docs.google.com/presentation/d/1kqALER98edqelHtaUdzH1LLQIHAUPWQe/edit?usp=share_link&ouid=117741622134198795204&rtpof=true&sd=true
+* Apresentação tali: https://docs.google.com/presentation/d/1kqALER98edqelHtaUdzH1LLQIHAUPWQe/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
 
 * Link Itch.io : https://alissoned.itch.io/o-futuro
 
