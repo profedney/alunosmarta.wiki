@@ -143,9 +143,9 @@ github:https:https://github.com/notehg/form_rest
 * Identidade visual:https://drive.google.com/drive/folders/122H7WaNYrLWp05ZyCMDkkL8njhBVpESw?usp=share_link
 
 
-*Grupo: Felipe Soares, Marcos André, Wendell Nunes, Victor Baccon.
+* Grupo: Felipe Soares, Marcos André, Wendell Nunes, Victor Baccon.
 
-*Apresentação:https://docs.google.com/presentation/d/1fu2SBi6m8GA0j9iSj-uBzpT-WnjIAatsyK7Q-aC5mu0/edit#slide=id.p
+* Apresentação:https://docs.google.com/presentation/d/1fu2SBi6m8GA0j9iSj-uBzpT-WnjIAatsyK7Q-aC5mu0/edit#slide=id.p
 
 * startup: https://docs.google.com/document/d/1fCQLZzZdV3isQlGMyXalIXjbZsZMV2AEnAPvaZSktEA/edit?usp=sharing
 * startup atualizado: https://drive.google.com/drive/folders/1hdV07QVbLDTT5Cwdp-4jditMr2BdjtKV?usp=share_link
@@ -186,8 +186,8 @@ github:https:https://github.com/notehg/form_rest
 
 
 ## Kaique
-TCC:https://docs.google.com/document/d/1RGfBipNwt56aUvP-VEqi9nuC0PGYJi7R982qvlYKvRo/edit#heading=h.gjdgxs
-INFORMAÇÕES DA EMPRESA:https://docs.google.com/document/d/1gHzeA6wQ6I2JzC-k6YG-x3JQPJFql2wYlR6Xsj6A640/edit
+* TCC:https://docs.google.com/document/d/1RGfBipNwt56aUvP-VEqi9nuC0PGYJi7R982qvlYKvRo/edit#heading=h.gjdgxs
+* INFORMAÇÕES DA EMPRESA:https://docs.google.com/document/d/1gHzeA6wQ6I2JzC-k6YG-x3JQPJFql2wYlR6Xsj6A640/edit
 
 
 
