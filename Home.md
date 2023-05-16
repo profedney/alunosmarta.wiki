@@ -45,7 +45,7 @@
 
 ### Felipe S
 
-* Ativ 1 - Projeto marketing enpresa, Slides:
+* Ativ 1 - Projeto marketing enpresa, Slides:  https://docs.google.com/presentation/d/1jxX1FVB6NIfmELuEXRrZcoxd3ekOLq_DP48jjUKPTjo/edit?usp=sharing
 * Ativ 2 - Cartão dias das mães:
 * Ativ 3 - O dilemas das redes questões:
 * Ativ 4 - Questões:
