@@ -120,21 +120,21 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 
 * Ativ 1 - Projeto marketing enpresa, Slides:
 * Ativ 2 - Cartão dias das mães:
-* Ativ 3 - O dilemas das redes questões:
+* Ativ 3 - O dilemas das redes questões: Participou do Debate
 * Ativ 4 - Questões:
 
 ### Rafael
 
 * Ativ 1 - Projeto marketing enpresa, Slides:
 * Ativ 2 - Cartão dias das mães:
-* Ativ 3 - O dilemas das redes questões:
+* Ativ 3 - O dilemas das redes questões: Participou do Debate
 * Ativ 4 - Questões:
 
 ### Ramon
 
 * Ativ 1 - Projeto marketing enpresa, Slides:
 * Ativ 2 - Cartão dias das mães:
-* Ativ 3 - O dilemas das redes questões:
+* Ativ 3 - O dilemas das redes questões: Participou do Debate
 * Ativ 4 - Questões:
 
 ### Ruan
