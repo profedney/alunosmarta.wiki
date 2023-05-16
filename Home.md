@@ -105,7 +105,7 @@
 https://docs.google.com/presentation/d/1jxX1FVB6NIfmELuEXRrZcoxd3ekOLq_DP48jjUKPTjo/edit?usp=sharing
 * Ativ 2 - Cartão dias das mães:
 https://maninhomarcos.github.io/maw/
-* Ativ 3 - O dilemas das redes questões:
+* Ativ 3 - O dilemas das redes questões: https://docs.google.com/document/d/1lTcwf35PqrW5tbsh7ZvsTBOk6eC0o0rMPCiXgSnl8Rw/edit?usp=drivesdk
 * Ativ 4 - Questões:
 https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/edit?usp=sharing
 
