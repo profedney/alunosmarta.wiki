@@ -111,8 +111,8 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 
 ### Marcos R
 
-* Ativ 1 - Projeto marketing enpresa, Slides:
-* Ativ 2 - Cartão dias das mães:
+* Ativ 1 - Projeto marketing enpresa, Slides: https://docs.google.com/presentation/d/1arhNNz7SjplyF82DtVvqDmYfDkBLklyY/edit?usp=sharing&ouid=116351153321720912880&rtpof=true&sd=true
+* Ativ 2 - Cartão dias das mães:https://github.com/coutinhoou/dia-das-maes
 * Ativ 3 - O dilemas das redes questões:
 * Ativ 4 - Questões:
 
