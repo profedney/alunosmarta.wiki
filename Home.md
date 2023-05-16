@@ -104,7 +104,7 @@
 * Ativ 1 - Projeto marketing enpresa, Slides:
 * Ativ 2 - Cartão dias das mães:
 * Ativ 3 - O dilemas das redes questões:
-* Ativ 4 - Questões:
+* Ativ 4 - Questões: https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/edit?usp=sharing
 
 ### Marcos R
 
