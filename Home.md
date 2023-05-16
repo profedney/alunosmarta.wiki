@@ -10,7 +10,7 @@
 
 ### Alisson
 
-* Ativ 1 - Projeto marketing enpresa, Slides:
+* Ativ 1 - Projeto marketing enpresa, Slides: https://docs.google.com/presentation/d/1_-GRv16Y6N6FfnTMuSwjFO_n4wOR6cIVuNcbUy6BJPQ/edit?usp=sharing
 * Ativ 2 - Cartão dias das mães:
 * Ativ 3 - O dilemas das redes questões:
 * Ativ 4 - Questões:
