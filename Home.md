@@ -170,7 +170,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 1 - Projeto marketing enpresa, Slides: 
 * Ativ 2 - Cartão dias das mães:https://viniciuscanat.github.io/MamaeEuTeamo/
 * Ativ 3 - O dilemas das redes questões:
-* Ativ 4 - Questões: https://viniciuscanat.github.io/atividade-4/
+* Ativ 4 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/00001092269058sp_aluno_educacao_sp_gov_br/EdDE_3FM7iVNgAWQqKXYokABg6JoYZ9_RpsVgjdFRhkxnw?e=0clJI6
 
 ### Wendell
 
