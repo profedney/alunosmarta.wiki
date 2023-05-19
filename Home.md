@@ -14,7 +14,7 @@
 * Ativ 2 - Cartão dias das mães: https://alissoned.github.io/Mae/
 * Ativ 3 - O dilemas das redes questões: https://docs.google.com/document/d/1l2c4mFU5h0bhUUl_rnqu6AS3Zp9FNuZtKM4MkOCv-fU/edit?usp=drivesdk
 * Ativ 4 - Questões: https://docs.google.com/document/d/1BtZzL4noy8aIEbjpvNd1ixChOfL-FmSTCNZuoIVImfA/edit?usp=sharing
-* Ativ 5 - 
+* Ativ 5 - Participou do debate
 * Ativ 6 - 
 * Ativ 7 - 
 
@@ -24,7 +24,7 @@
 * Ativ 2 - Cartão dias das mães:
 * Ativ 3 - O dilemas das redes questões:
 * Ativ 4 - Questões:
-* Ativ 5 - 
+* Ativ 5 - Participou do debate
 * Ativ 6 - 
 * Ativ 7 - 
 
@@ -35,7 +35,7 @@
 * Ativ 2 - Cartão dias das mães:
 * Ativ 3 - O dilemas das redes questões: Participou do Debate
 * Ativ 4 - Questões:
-* Ativ 5 - 
+* Ativ 5 - Participou do debate
 * Ativ 6 - 
 * Ativ 7 - 
 
