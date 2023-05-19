@@ -208,12 +208,12 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 ### Ruan
 
 * Ativ 1 - Projeto marketing enpresa, Slides:
-* Ativ 2 - Cartão dias das mães:
+* Ativ 2 - Cartão dias das mães:https://sraneb.github.io/mae2/
 * Ativ 3 - O dilemas das redes questões:
 * Ativ 4 - [Questões: https://docs.google.com/document/d/1DA-aZ1qH96XduzB30v90I3qfeXKnvA_bL99Mody2D4Q/edit?usp=sharing](https://docs.google.com/document/d/1DA-aZ1qH96XduzB30v90I3qfeXKnvA_bL99Mody2D4Q/edit?usp=sharing)
 * Ativ 5 - participou do debate
 * Ativ 6 - 
-* Ativ 7 - 
+* Ativ 7 - https://docs.google.com/document/d/1Ge2cBybMBCCBxe-p3pxXvznivxb3RiIA2Iz1tsCVPiI/edit?usp=sharing
 
 
 ### Taís
