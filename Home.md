@@ -179,7 +179,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 3 - O dilemas das redes questões: Participou do Debate
 * Ativ 4 - Questões:
 * Ativ 5 - participou do debate
-* Ativ 6 - 
+* Ativ 6 - https://trello.com/invite/b/xJQrW6fJ/ATTI76127981d1e0401a9b3e66f341048c67820ECDF2/18-05-23
 * Ativ 7 - https://docs.google.com/document/d/1z9wt7-U33XHRBajr9ohEAadOmKokvDSxnBIY-ZZlhcQ/edit?usp=sharing
 
 
