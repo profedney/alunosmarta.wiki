@@ -70,7 +70,7 @@
 * Ativ 4 - Questões:https://docs.google.com/document/d/1JUDV__9NtJAni5ep0raUeCFYvNusJRPZwC-n9asUBHM/edit?usp=sharing
 * Ativ 5 - Participou do debate
 * Ativ 6 - 
-* Ativ 7 - 
+* Ativ 7 - https://docs.google.com/document/d/10grYGoHdxiLHbN3tO30k5GBidpZdirt7-RnOH0O9rko/edit?usp=sharing
 
 
 ### Fernando
