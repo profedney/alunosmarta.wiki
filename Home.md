@@ -202,7 +202,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 4 - Questões:
 * Ativ 5 - 
 * Ativ 6 - 
-* Ativ 7 - 
+* Ativ 7 - https://docs.google.com/document/d/1-X1vZ6hVQWNSn7qTxu9yknnoU_FqRWf1SfkFSKNTt2Q/edit
 
 
 ### Ruan
