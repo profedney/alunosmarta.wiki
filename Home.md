@@ -134,7 +134,7 @@
 * Ativ 4 - Questões:https://docs.google.com/document/d/18Z5-7Se9TVYcGeZluH9RpNPYIiTo7KhM9h5rDAtKwUU/edit?usp=sharing
 * Ativ 5 - participou do debate
 * Ativ 6 - 
-* Ativ 7 - 
+* Ativ 7 - https://docs.google.com/document/d/1e4gGn2ZWpvtFYOQygCoaOLTANlk6sQpUm993MOiIWZ8/edit?usp=sharing
 
 ### Lucas
 
