@@ -264,7 +264,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 1 - Projeto marketing enpresa, Slides: grupo marcos
 * Ativ 2 - Cartão dias das mães: https://nuneszk.github.io/marcia/
 * Ativ 3 - O dilemas das redes questões: https://docs.google.com/document/d/1iEFvbBCiJszh16zNHsGdfFWliAy6Mq-DsboNCAOsFNs/edit?usp=sharing
-* Ativ 4 - Questões: 
+* Ativ 4 - Questões: https://docs.google.com/document/d/1DxK8Gn5tQqQmFdpG9u_eC2Pm5CUNOcFgRVLn0oLYqTU/edit?usp=sharing
 * Ativ 5 - 
 * Ativ 6 - 
 * Ativ 7 - 
