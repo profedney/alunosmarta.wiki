@@ -261,9 +261,9 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 
 ### Wendell
 
-* Ativ 1 - Projeto marketing enpresa, Slides:
-* Ativ 2 - Cartão dias das mães:
-* Ativ 3 - O dilemas das redes questões:
+* Ativ 1 - Projeto marketing enpresa, Slides: grupo marcos
+* Ativ 2 - Cartão dias das mães: 
+* Ativ 3 - O dilemas das redes questões: https://docs.google.com/document/d/1iEFvbBCiJszh16zNHsGdfFWliAy6Mq-DsboNCAOsFNs/edit?usp=sharing
 * Ativ 4 - Questões:
 * Ativ 5 - 
 * Ativ 6 - 
