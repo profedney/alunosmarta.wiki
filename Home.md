@@ -224,7 +224,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 4 - Questões:
 * Ativ 5 - participou do debate
 * Ativ 6 - 
-* Ativ 7 - 
+* Ativ 7 - https://docs.google.com/document/d/1ckGTn20vI5rjMkh3f0ed5N-ymtElfUapUUF7UktBP2o/edit?usp=sharing
 
 
 ### Victor
