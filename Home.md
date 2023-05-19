@@ -16,7 +16,7 @@
 * Ativ 4 - Questões: https://docs.google.com/document/d/1BtZzL4noy8aIEbjpvNd1ixChOfL-FmSTCNZuoIVImfA/edit?usp=sharing
 * Ativ 5 - Participou do debate
 * Ativ 6 - 
-* Ativ 7 - 
+* Ativ 7 - https://docs.google.com/document/d/1uSk8Yf3O_RTRXlTATsXEQuEaimYh-sKQf-gLLmxfyok/edit?usp=sharing
 
 ### Christyan
 
