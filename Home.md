@@ -43,13 +43,14 @@
 
 ### Felipe A
 
-* Ativ 1 - Projeto marketing enpresa, Slides:https://github.com/Dudunoxus/atividade-1-UI-UX
+* Ativ 1 - Projeto marketing empresa, Slides:https://github.com/Dudunoxus/atividade-1-UI-UX
 * Ativ 2 - Cartão dias das mães:
 * Ativ 3 - O dilemas das redes questões: Participou do Debate
 * Ativ 4 - Questões:
-* Ativ 5 - 
+* Ativ 5 - Entregue
 * Ativ 6 - 
 * Ativ 7 - 
+* Ativ 8 - https://drive.google.com/file/d/1veE_xe7YmfkBvERQcumlNfoTxtvpOnjY/view?usp=sharing
 
 
 ### Felipe M
