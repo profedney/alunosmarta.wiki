@@ -39,6 +39,8 @@
 * Ativ 5 - Participou do debate
 * Ativ 6 - 
 * Ativ 7 - 
+* Ativ 8 - Diagrama - https://drive.google.com/file/d/19ODYE4mOH82NGbC3U7-to2rfDROrMV5o/view?usp=sharing
+
 
 
 
@@ -51,7 +53,6 @@
 * Ativ 5 - Entregue
 * Ativ 6 - 
 * Ativ 7 - 
-* Ativ 8 - Diagrama - https://drive.google.com/file/d/19ODYE4mOH82NGbC3U7-to2rfDROrMV5o/view?usp=sharing
 
 
 ### Felipe M
