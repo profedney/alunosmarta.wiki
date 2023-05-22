@@ -17,6 +17,7 @@
 * Ativ 5 - Participou do debate
 * Ativ 6 - 
 * Ativ 7 - https://docs.google.com/document/d/1uSk8Yf3O_RTRXlTATsXEQuEaimYh-sKQf-gLLmxfyok/edit?usp=sharing
+* Ativ 8 - https://drive.google.com/file/d/1-P_LkEevdEvjzKiWca3zWwpUFoSrK1Ig/view?usp=sharing 
 
 ### Christyan
 
