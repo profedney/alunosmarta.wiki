@@ -41,6 +41,7 @@
 * Ativ 7 - 
 
 
+
 ### Felipe A
 
 * Ativ 1 - Projeto marketing empresa, Slides:https://github.com/Dudunoxus/atividade-1-UI-UX
@@ -50,7 +51,7 @@
 * Ativ 5 - Entregue
 * Ativ 6 - 
 * Ativ 7 - 
-* Ativ 8 - https://drive.google.com/file/d/1veE_xe7YmfkBvERQcumlNfoTxtvpOnjY/view?usp=sharing
+* Ativ 8 - Diagrama - https://drive.google.com/file/d/19ODYE4mOH82NGbC3U7-to2rfDROrMV5o/view?usp=sharing
 
 
 ### Felipe M
