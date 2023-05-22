@@ -138,6 +138,7 @@
 * Ativ 5 - participou do debate
 * Ativ 6 - 
 * Ativ 7 - https://docs.google.com/document/d/1e4gGn2ZWpvtFYOQygCoaOLTANlk6sQpUm993MOiIWZ8/edit?usp=sharing
+* Ativ  8 - https://drive.google.com/file/d/1d6riCDSGc2NDUGZM9H05P2-ttMfeiqz_/view?usp=sharing
 
 ### Lucas
 
