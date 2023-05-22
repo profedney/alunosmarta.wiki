@@ -173,7 +173,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 4 - Questões: https://docs.google.com/document/d/12pLmiQ648OJLuWCdy8VDQdTlEJ3GR366xAhyfkaFP88/edit?usp=sharing
 * Ativ 5 - participou do debate
 * Ativ 6 - https://trello.com/invite/b/8NEg6sn3/ATTI2c620ca94a45d8067af4036ce8312bf495AED671/tcc
-* Ativ 7 - 
+* Ativ 7 - https://drive.google.com/file/d/1p5mxpFa-pJ1KwlPsaZEiDt46UVK0C-tf/view?usp=sharing
 
 
 ### Mickael
