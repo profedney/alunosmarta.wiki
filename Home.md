@@ -216,7 +216,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 5 - participou do debate
 * Ativ 6 - 
 * Ativ 7 - https://docs.google.com/document/d/1Ge2cBybMBCCBxe-p3pxXvznivxb3RiIA2Iz1tsCVPiI/edit?usp=sharing
-
+* Ativ 8 - https://drive.google.com/file/d/1PWcQKsld_5a72vNVQC8KOS_V_M_CTZ01/view?usp=sharing
 
 ### Taís
 
