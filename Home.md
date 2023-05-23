@@ -284,6 +284,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 6 - grupo marcos
 * Ativ 7 - https://docs.google.com/document/d/1dRd4xxr2CaLM91AAdzk-miJyx4aslV9kbBSGiLjjUqc/edit?usp=sharing
 * Ativ 8 - https://drive.google.com/file/d/1Bi1bmLQUFg2GLWEte8bekXlPRm_OBO-3/view?usp=sharing
+* Ativ 9 - https://docs.google.com/document/d/1MO7FmcxayQoWZX0Ti0wc72FFJnoF2USuTgEApOkRvcw/edit?usp=sharing
 
 
 
