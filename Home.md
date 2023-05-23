@@ -265,7 +265,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 
 ### Vinicius
 
-* Ativ 1 - Projeto marketing enpresa, Slides: 
+* Ativ 1 - Projeto marketing enpresa, Slides: https://docs.google.com/presentation/d/1NqZyof5k0nPPrOhvVBeSCJFZ6iWN6ZvpWidMYNC3_Xw/edit?usp=sharing
 * Ativ 2 - Cartão dias das mães:https://viniciuscanat.github.io/MamaeEuTeamo/
 * Ativ 3 - O dilemas das redes questões:
 * Ativ 4 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/00001092269058sp_aluno_educacao_sp_gov_br/EdDE_3FM7iVNgAWQqKXYokABg6JoYZ9_RpsVgjdFRhkxnw?e=0clJI6
