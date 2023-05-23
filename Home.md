@@ -221,7 +221,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 6 - 
 * Ativ 7 - https://docs.google.com/document/d/1Ge2cBybMBCCBxe-p3pxXvznivxb3RiIA2Iz1tsCVPiI/edit?usp=sharing
 * Ativ 8 - https://drive.google.com/file/d/1PWcQKsld_5a72vNVQC8KOS_V_M_CTZ01/view?usp=sharing
-
+* Atuv 9 - https://docs.google.com/document/d/1WYVcDko2Lgextyw8DPGbsv6Hl45QS2B22zFHKu1Q_6k/edit?usp=sharing
 ### Taís
 
 * Ativ 1 - Projeto marketing enpresa, Slides:
