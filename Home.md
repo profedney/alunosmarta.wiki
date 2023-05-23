@@ -263,7 +263,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 4 - Questões: https://seducsp-my.sharepoint.com/:w:/g/personal/00001092269058sp_aluno_educacao_sp_gov_br/EdDE_3FM7iVNgAWQqKXYokABg6JoYZ9_RpsVgjdFRhkxnw?e=0clJI6
 * Ativ 5 - participou do debate
 * Ativ 6 - https://seducsp-my.sharepoint.com/:w:/g/personal/00001092269058sp_aluno_educacao_sp_gov_br/Ear_W84mad9Bh7nSH98eOhgBomw4jfnTQl-eePa_5a5pow?e=Agorss
-* Ativ 7 - 
+* Ativ 7 - https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G1igUOrrFcArKBxMZXbRbwUsAaDNr8gTC4
 
 
 ### Wendell
