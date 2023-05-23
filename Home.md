@@ -166,7 +166,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 5 - participou do debate
 * Ativ 6 - tcc marta trello
 * Ativ 7 - https://docs.google.com/document/d/1iZJKdsgAPY62as1gi-nkGMPpF-B75mHmeWLS0W4bKNY/edit?usp=sharing
-
+* Ativ 9 - https://docs.google.com/document/d/1lXv7GcI8pqtKizJbjcKJK_KdP-s8YHMOqtq3-AIXcDk/edit?usp=sharing
 
 ### Marcos R
 
