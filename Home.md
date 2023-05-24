@@ -185,7 +185,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 4 - Questões: https://docs.google.com/document/d/12pLmiQ648OJLuWCdy8VDQdTlEJ3GR366xAhyfkaFP88/edit?usp=sharing
 * Ativ 5 - participou do debate
 * Ativ 6 - https://trello.com/invite/b/8NEg6sn3/ATTI2c620ca94a45d8067af4036ce8312bf495AED671/tcc
-* Ativ 7 - https://drive.google.com/file/d/1p5mxpFa-pJ1KwlPsaZEiDt46UVK0C-tf/view?usp=sharing
+* Ativ 7 -https://docs.google.com/document/d/1c4jvcqb51odBFGG6rSYyWCsA5GhhzC8-qMtR-kF9rm4/edit?usp=sharing
 * ativ 9- https://docs.google.com/document/d/1tY9AXPd65UuiIVCkT7nL2NX0g5ZQ82us_8ZuuVrihMM/edit?usp=sharing
 * ativ 10- https://docs.google.com/document/d/1QUDog0W_zn0844C-XrRBgtI88Ok1TfFFaGo9ICbUkIA/edit?usp=sharing
 
