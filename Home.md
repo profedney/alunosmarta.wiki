@@ -251,7 +251,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 3 - O dilemas das redes questões: https://docs.google.com/document/d/12JrWamz1JfVWQE7Y_ojjmQn9bL1rkZycCfWqhYKUwDs/edit?usp=sharing
 * Ativ 4 - Questões: https://docs.google.com/document/d/1BscD1zL-9ipQddRqwL7WItwYDB-IwsYYJehIxhJvKJw/edit?usp=sharing
 * Ativ 5 - participou do debate
-* Ativ 6 - 
+* Ativ 6 - https://trello.com/invite/b/8NEg6sn3/ATTI2c620ca94a45d8067af4036ce8312bf495AED671/tcc
 * Ativ 7 - https://docs.google.com/document/d/19gEdJzyjBjikwVkuXf24tLI_EddEU1ceyPHSsj3UBh0/edit?usp=sharing
 * Ativ 8 - https://drive.google.com/file/d/1g5VuY2d0YimwMOTOaQus_I5SD4rLlLz7/view?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/15qy2RYGsLAAwHvEd042jUFGFYeX-KRR1dytTNktZ6tM/edit?usp=sharing
