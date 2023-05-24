@@ -246,7 +246,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 
 ### Victor
 
-* Ativ 1 - Projeto marketing enpresa, Slides:
+* Ativ 1 - Projeto marketing enpresa, Slides: https://docs.google.com/presentation/d/1jxX1FVB6NIfmELuEXRrZcoxd3ekOLq_DP48jjUKPTjo/edit?usp=sharing
 * Ativ 2 - Cartão dias das mães:
 * Ativ 3 - O dilemas das redes questões: https://docs.google.com/document/d/12JrWamz1JfVWQE7Y_ojjmQn9bL1rkZycCfWqhYKUwDs/edit?usp=sharing
 * Ativ 4 - Questões: https://docs.google.com/document/d/1BscD1zL-9ipQddRqwL7WItwYDB-IwsYYJehIxhJvKJw/edit?usp=sharing
