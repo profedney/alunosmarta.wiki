@@ -53,9 +53,11 @@
 * Ativ 3 - O dilemas das redes questões: Participou do Debate
 * Ativ 4 - Questões:
 * Ativ 5 - Entregue
-* Ativ 6 - 
+* Ativ 6 - Entregue
 * Ativ 7 - 
 * Ativ 8 - https://drive.google.com/file/d/1veE_xe7YmfkBvERQcumlNfoTxtvpOnjY/view?usp=sharing
+* Ativ 9 - 
+* Ativ 10 - https://docs.google.com/document/d/1HIeExBjome4AGr7DbiEwrLuDFSZbdoW1GWGCxC-3TDk/edit#heading=h.mckkidj4d2m8
 
 
 ### Felipe M
