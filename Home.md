@@ -41,7 +41,7 @@
 * Ativ 4 - Questões:
 * Ativ 5 - Participou do debate
 * Ativ 6 - 
-* Ativ 7 - 
+* Ativ 7 - Perguntas - https://docs.google.com/document/d/1prwB9y9MtfqyzzQKhTlgb_70ldnPOx-ChVjyiJfjwv0/edit?usp=sharing
 * Ativ 8 - Diagrama - https://drive.google.com/file/d/19ODYE4mOH82NGbC3U7-to2rfDROrMV5o/view?usp=sharing
 * Ativ 9 - Perguntas - https://docs.google.com/document/d/1KJqdnpFH0BxVFbRIch1ry21O62L5A9k_DRIDUiLrX-0/edit?usp=sharing
 
