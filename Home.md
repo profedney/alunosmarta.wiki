@@ -46,7 +46,6 @@
 
 
 
-
 ### Felipe A
 
 * Ativ 1 - Projeto marketing empresa, Slides:https://github.com/Dudunoxus/atividade-1-UI-UX
