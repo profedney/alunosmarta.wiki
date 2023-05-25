@@ -220,8 +220,8 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 2 - Cartão dias das mães:
 * Ativ 3 - O dilemas das redes questões: Participou do Debate
 * Ativ 4 - Questões:
-* Ativ 5 -  participou do debate
-* Ativ 6 - 
+* Ativ 5 - participou do debate
+* Ativ 6 - tcc marta trello
 * Ativ 7 - https://docs.google.com/document/d/1-X1vZ6hVQWNSn7qTxu9yknnoU_FqRWf1SfkFSKNTt2Q/edit
 * Ativ 8 - Diagrama - https://drive.google.com/file/d/19ODYE4mOH82NGbC3U7-to2rfDROrMV5o/view?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/1-uynbkLQc2eKYfIoyaO23uQbm1fJTGiesMTDIVDf_ts/edit
