@@ -40,7 +40,7 @@
 * Ativ 3 - O dilemas das redes questões: Participou do Debate
 * Ativ 4 - Questões:
 * Ativ 5 - Participou do debate
-* Ativ 6 - 
+* Ativ 6 - https://trello.com/invite/b/0b9UtgcY/ATTI4278677cd866375c793e9155df9f9645811DF860/tcc-umbrella
 * Ativ 7 - Perguntas - https://docs.google.com/document/d/1prwB9y9MtfqyzzQKhTlgb_70ldnPOx-ChVjyiJfjwv0/edit?usp=sharing
 * Ativ 8 - Diagrama - https://drive.google.com/file/d/19ODYE4mOH82NGbC3U7-to2rfDROrMV5o/view?usp=sharing
 * Ativ 9 - Perguntas - https://docs.google.com/document/d/1KJqdnpFH0BxVFbRIch1ry21O62L5A9k_DRIDUiLrX-0/edit?usp=sharing
