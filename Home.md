@@ -225,7 +225,7 @@ https://docs.google.com/document/d/1fSbyDCiPO4WyKbwWswdWWNq2kL6FVMTZU32dET1qUYo/
 * Ativ 7 - https://docs.google.com/document/d/1-X1vZ6hVQWNSn7qTxu9yknnoU_FqRWf1SfkFSKNTt2Q/edit
 * Ativ 8 - Diagrama - https://drive.google.com/file/d/19ODYE4mOH82NGbC3U7-to2rfDROrMV5o/view?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/1-uynbkLQc2eKYfIoyaO23uQbm1fJTGiesMTDIVDf_ts/edit
-* Ativ 10- https://docs.google.com/document/d/1n1tWdp1JABEh6AY3szVM6WguoptzH5llsW24W9shYAE/edit
+* Ativ 10- https://docs.google.com/document/d/1n1tWdp1JABEh6AY3szVM6WguoptzH5llsW24W9shYAE/edit?usp=sharing
 ### Ruan
 
 * Ativ 1 - Projeto marketing enpresa, Slides: https://docs.google.com/presentation/d/1NqZyof5k0nPPrOhvVBeSCJFZ6iWN6ZvpWidMYNC3_Xw/edit?usp=sharing
