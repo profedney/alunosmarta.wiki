@@ -108,7 +108,7 @@
 
 ### Rafael
 
-* Ativ 1 - 
+* Ativ 1 - https://zhunteer2.github.io/atividade-1---revis-o/
 * Ativ 2 - 
 
 
