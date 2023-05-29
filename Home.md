@@ -42,38 +42,21 @@
 
 ### Felipe S
 
-* Ativ 1 - Projeto marketing enpresa, Slides:  https://docs.google.com/presentation/d/1jxX1FVB6NIfmELuEXRrZcoxd3ekOLq_DP48jjUKPTjo/edit?usp=sharing
-* Ativ 2 - Cartão dias das mães:https://notehg.github.io/cartao-mae/
-* Ativ 3 - O dilemas das redes questões: Participou do Debate
-* Ativ 4 - Questões:https://docs.google.com/document/d/1JUDV__9NtJAni5ep0raUeCFYvNusJRPZwC-n9asUBHM/edit?usp=sharing
-* Ativ 5 - Participou do debate
-* Ativ 6 - 
-* Ativ 7 - https://docs.google.com/document/d/10grYGoHdxiLHbN3tO30k5GBidpZdirt7-RnOH0O9rko/edit?usp=sharing
-* Ativ 8 - https://drive.google.com/file/d/1gJruh4NMzh2sdu2UNETy1RIShf_Xw-Jb/view?usp=sharing
-* Ativ 9 - https://docs.google.com/document/d/1jkbmdWYux8tBCtf6tUCTZn4EnFWGbnEUXfK8Mx0sgkc/edit?usp=sharing
-* Ativ 10 - https://docs.google.com/document/d/1vwMoZhH0bcyGgBbd2xkLNb8aE6X6Q_RbsiEVUtdx9AU/edit?usp=sharing
+* Ativ 1 - 
+* Ativ 2 - 
 
 
 ### Fernando
 
-* Ativ 1 - Projeto marketing enpresa, Slides:
-* Ativ 2 - Cartão dias das mães:
-* Ativ 3 - O dilemas das redes questões:
-* Ativ 4 - Questões:
-* Ativ 5 - 
-* Ativ 6 - 
-* Ativ 7 - 
+* Ativ 1 - 
+* Ativ 2 - 
+
 
 
 ### Gabriel
 
-* Ativ 1 - Projeto marketing enpresa, Slides:
-* Ativ 2 - Cartão dias das mães:
-* Ativ 3 - O dilemas das redes questões:
-* Ativ 4 - Questões:
-* Ativ 5 - 
-* Ativ 6 - 
-* Ativ 7 - 
+* Ativ 1 - 
+* Ativ 2 - 
 
 ### Gabriela
 
