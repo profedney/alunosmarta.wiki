@@ -10,27 +10,14 @@
 
 ### Alisson
 
-* Ativ 1 - Projeto marketing empresa, Slides: https://docs.google.com/presentation/d/1_-GRv16Y6N6FfnTMuSwjFO_n4wOR6cIVuNcbUy6BJPQ/edit?usp=sharing
-* Ativ 2 - Cartão dias das mães: https://alissoned.github.io/Mae/
-* Ativ 3 - O dilemas das redes questões: https://docs.google.com/document/d/1l2c4mFU5h0bhUUl_rnqu6AS3Zp9FNuZtKM4MkOCv-fU/edit?usp=drivesdk
-* Ativ 4 - Questões: https://docs.google.com/document/d/1BtZzL4noy8aIEbjpvNd1ixChOfL-FmSTCNZuoIVImfA/edit?usp=sharing
-* Ativ 5 - Participou do debate
-* Ativ 6 - https://trello.com/invite/b/U6Sk9YIY/ATTI9e6f09fcdc7eeeb3c3275e532c041ddcC8A604B3/tcc
-* Ativ 7 - https://docs.google.com/document/d/1uSk8Yf3O_RTRXlTATsXEQuEaimYh-sKQf-gLLmxfyok/edit?usp=sharing
-* Ativ 8 - https://drive.google.com/file/d/1-P_LkEevdEvjzKiWca3zWwpUFoSrK1Ig/view?usp=sharing 
-* ATIV 9 - https://docs.google.com/document/d/1neqQz9bM3T9Kyh0FS0iyQecvwDCSBMu12NlbFAIYnUM/edit?usp=sharing
-* Ativ 10 - https://docs.google.com/document/d/1amw8KRzCbTz6-By-ukYaKw-h32yHjTCkZnFJhVpaOE8/edit?usp=sharing
-* Ativ 11 - https://trello.com/invite/b/U6Sk9YIY/ATTI9e6f09fcdc7eeeb3c3275e532c041ddcC8A604B3/tcc
+* Ativ 1 -
+* Ativ 2 - 
+
 
 ### Christyan
 
-* Ativ 1 - Projeto marketing enpresa, Slides:
-* Ativ 2 - Cartão dias das mães:
-* Ativ 3 - O dilemas das redes questões:
-* Ativ 4 - Questões:
-* Ativ 5 - Participou do debate
-* Ativ 6 - 
-* Ativ 7 - 
+* Ativ 1 - 
+* Ativ 2 - 
 
 
 ### Eduardo
