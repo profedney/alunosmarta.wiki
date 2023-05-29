@@ -141,17 +141,16 @@
 
 ### Kaique
 
-* Ativ 1 - Historia da internet-https://docs.google.com/document/d/1eRTMNEANR7qprqd7FHICQjEYHWF-Fhp7541M0KU75KQ/edit?usp=sharing   
-  link do github-https://github.com/kaiqueee777/Atividade-1 link do site-https://kaiqueee777.github.io/Atividade-1/ 
-* Ativ 2 - 
-* Ativ 3 -
-* Ativ 4 - 
-* Ativ 5 - 
+* Ativ 1 - Projeto marketing enpresa, Slides:
+* Ativ 2 - Cartão dias das mães:
+* Ativ 3 - O dilemas das redes questões: Participou do Debate
+* Ativ 4 - Questões:https://docs.google.com/document/d/18Z5-7Se9TVYcGeZluH9RpNPYIiTo7KhM9h5rDAtKwUU/edit?usp=sharing
+* Ativ 5 - participou do debate
 * Ativ 6 - 
-* Ativ 7 - 
-* Ativ 8 - 
-* Ativ 9 - 
-* Ativ 10 -
+* Ativ 7 - https://docs.google.com/document/d/1e4gGn2ZWpvtFYOQygCoaOLTANlk6sQpUm993MOiIWZ8/edit?usp=sharing
+* Ativ 8 - https://drive.google.com/file/d/1d6riCDSGc2NDUGZM9H05P2-ttMfeiqz_/view?usp=sharing
+* Ativ 9 - https://docs.google.com/document/d/1FZeHNXg4IlrZ7ZcT0vkffnXSMUrDpFdcxg4THhIj8jU/edit?usp=sharing
+* Ativ 10 -https://docs.google.com/document/d/1Dl8VVMtxtHwJHLv3A1vrwCjlVdRsO_LAjQcu4S6HHyQ/edit?usp=sharing
  
 ### Lucas
 
