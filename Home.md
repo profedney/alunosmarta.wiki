@@ -60,24 +60,16 @@
 
 ### Gabriela
 
-* Ativ 1 - Projeto marketing enpresa, Slides:https://github.com/Dudunoxus/atividade-1-UI-UX
-* Ativ 2 - Cartão dias das mães:
-* Ativ 3 - O dilemas das redes questões: Participou do Debate
-* Ativ 4 - Questões:
-* Ativ 5 - participou do debate
-* Ativ 6 - 
-* Ativ 7 - 
+* Ativ 1 - 
+* Ativ 2 - 
+
 
 
 ### Izabella
 
-* Ativ 1 - Projeto marketing enpresa, Slides:
-* Ativ 2 - Cartão dias das mães:
-* Ativ 3 - O dilemas das redes questões: Participou do Debate
-* Ativ 4 - Questões:
-* Ativ 5 - 
-* Ativ 6 - 
-* Ativ 7 - 
+* Ativ 1 - 
+* Ativ 2 - 
+
 
 ### João
 
