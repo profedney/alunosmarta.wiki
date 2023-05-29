@@ -2,7 +2,7 @@
 
 
 ## Repositório Prof. Edney:
-* Repositório guthub:  [github.com/profedney](github.com/profedney)
+* Repositório github:  [github.com/profedney](github.com/profedney)
 * Ativ 1 - Repo: https://github.com/profedney/histnet  Pagina: https://profedney.github.io/histnet/
 
 
