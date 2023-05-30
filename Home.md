@@ -142,7 +142,7 @@
 
 ### Vinicius
 
-* Ativ 1 - 
+* Ativ 1 - https://viniciuscanat.github.io/atividade1/
 * Ativ 2 - 
 
 
