@@ -31,7 +31,8 @@
 
 ### Felipe A
 
-* Ativ 1 - 
+* Ativ 1 - https://jamestyb.github.io/SiteOnlyhtml-css/
+* Github - https://github.com/Jamestyb/SiteOnlyhtml-css.git
 * Ativ 2 - 
 
 
