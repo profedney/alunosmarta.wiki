@@ -24,7 +24,7 @@
 ### Eduardo
 
 * Ativ 1 - https://dudunoxus.github.io/Genya/
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1VY_OYR2vB6-wz9Ty_TCTaTTBfLbblpgYZFUNCXYk3Gk/edit?usp=sharing
 
 
 
