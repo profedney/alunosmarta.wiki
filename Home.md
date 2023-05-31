@@ -116,7 +116,7 @@
 ### Ramon
 
 * Ativ 1 - https://ramonferreira12.github.io/historianet/
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1tl_-8H866m0Eb0EOR2ioP5anH73OmDA4iCE78JiaTN8/edit?usp=sharing
 
 ### Ruan
 
