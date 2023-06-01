@@ -63,7 +63,7 @@
 ### Gabriela
 
 * Ativ 1 - https://atiriasugar.github.io/GAB/
-* Ativ 2 - 
+* Ativ 2 - https://seducsp-my.sharepoint.com/:w:/g/personal/00001096458214sp_aluno_educacao_sp_gov_br/ETfw1QZAckRFknvcouO3U4sBojzfFGZVrJ3oiAEtxJiP2w?e=9aKvsa
 
 
 
