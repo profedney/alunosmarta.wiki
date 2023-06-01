@@ -95,7 +95,7 @@
 ### Marcos A
 
 * Ativ 1 - https://maninhomarcos.github.io/ativ_1_www/
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/12gAUWBQniyIG-ZTYDbazWwVPTt-lKhZfayCs2ZVlXYE/edit?usp=sharing
 
 ### Marcos R
 
