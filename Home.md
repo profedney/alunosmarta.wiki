@@ -147,9 +147,9 @@
 
 ### Wendell
 
-* Ativ 1 - Historia da internet: https://docs.google.com/document/d/1jS1hq1k6fDSAX_A0TR7qVkn7M_OfofminUPZpH1dvZE/edit?usp=sharing
+* Ativ 1 -Historia da internet:https://docs.google.com/document/d/1jS1hq1k6fDSAX_A0TR7qVkn7M_OfofminUPZpH1dvZE/edit?usp=sharing
 * https://nuneszk.github.io/htmll/
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1mT-GsPtRdFEoVSvpnEbtx300SvOgdhW8RtjN4AwL_LI/edit?usp=sharing
 
 
 
