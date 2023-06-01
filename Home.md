@@ -62,7 +62,7 @@
 
 ### Gabriela
 
-* Ativ 1 - file:///C:/Users/GABRIELABALBINOFREIT/Downloads/gab%20repositorio/index.html
+* Ativ 1 - https://atiriasugar.github.io/GAB/
 * Ativ 2 - 
 
 
