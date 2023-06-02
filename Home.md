@@ -135,6 +135,8 @@
 
 * Ativ 1 - https://gamerzinbr259.github.io/historia-internet/
 * Ativ 2 - https://docs.google.com/document/d/1ULUV95sd6KNnZyzrhxXwvooN-L5PDorSBHTo-EfR8Fs/edit?usp=sharing
+* Ativ 3 - https://gamerzinbr259.github.io/historia-internet-responsivo/
+
 
 ### Victória
 
