@@ -127,7 +127,7 @@
 ### Taís
 
 * Ativ 1 - https://tai26006.github.io/histo-da-net/
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1efPd0WMVFuypNS__kGyfUc4Y0u_C9ZQh/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
 
 
 ### Victor
