@@ -45,8 +45,7 @@
 ### Felipe S
 
 * Ativ 1 - https://notehg.github.io/project-INT/ 
-* Ativ 2 - https://docs.google.com/document/d/1VytxiPKJOStjdiHMQBlGVQWeP_mL20vkOrjhFWdlykw/edit?usp=sharing
-
+* Ativ 2 -https://docs.google.com/document/d/1VytxiPKJOStjdiHMQBlGVQWeP_mL20vkOrjhFWdlykw/edit?usp=sharing
 
 ### Fernando
 
