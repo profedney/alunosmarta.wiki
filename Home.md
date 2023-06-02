@@ -101,7 +101,7 @@
 
 * ativ 1 intweb2- https://github.com/coutinhoou/ativ-1-int-web2
 * ativ 2 intweb2- https://coutinhoou.github.io/ativ-1-int-web2/
-* ativ 2 intweb2- 
+* ativ 2 intweb2- https://github.com/coutinhoou/atividade-2
 
 ### Mickael
 
