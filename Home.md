@@ -28,7 +28,9 @@
 ### Eduardo
 
 * Ativ 1 - https://dudunoxus.github.io/Genya/
-* Ativ 2 - https://docs.google.com/document/d/1VY_OYR2vB6-wz9Ty_TCTaTTBfLbblpgYZFUNCXYk3Gk/edit?usp=sharing
+* Ativ 2 - https://docs.google.com/document/d/1VY_OYR2vB6-wz9Ty_TCTaTTBfLbblpgYZFUNCXYk3Gk/edit?usp=sharing 
+* Ativ 4 - instalação de aplicativos 
+* Ativ 5 - https://docs.google.com/document/d/1wVduUYrbeMxVRxgv6_RLI3iIG_qFplmLd4ibYxfzCzs/edit?usp=sharing
 
 
 
@@ -70,6 +72,7 @@
 
 * Ativ 1 - https://atiriasugar.github.io/GAB/
 * Ativ 2 - https://seducsp-my.sharepoint.com/:w:/g/personal/00001096458214sp_aluno_educacao_sp_gov_br/ETfw1QZAckRFknvcouO3U4sBojzfFGZVrJ3oiAEtxJiP2w?e=9aKvsa
+* Ativ 5 - https://docs.google.com/document/d/1wVduUYrbeMxVRxgv6_RLI3iIG_qFplmLd4ibYxfzCzs/edit?usp=sharing
 
 
 
