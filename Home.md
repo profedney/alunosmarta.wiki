@@ -90,7 +90,7 @@
   link do github-https://github.com/kaiqueee777/Atividade-1 link do site-https://kaiqueee777.github.io/Atividade-1/ 
 * Ativ 2 - https://docs.google.com/document/d/1fzc1z7MSEvWOHUjCVRlHMiEbDwy0saLLo1AQYU43Zrg/edit?usp=sharing
 * Ativ 3 - 
-* Ativ 4 - 
+* Ativ 4 - Instalação de Aplicativos
 * Ativ 5 - https://docs.google.com/document/d/1MQtgXpWKuaJErl_X057GqZs1piQpZoGMBAE7xgLWDrU/edit?usp=sharing
  
 ### Lucas
@@ -167,7 +167,7 @@
 * https://nuneszk.github.io/htmll/
 * Ativ 2 - https://docs.google.com/document/d/1mT-GsPtRdFEoVSvpnEbtx300SvOgdhW8RtjN4AwL_LI/edit?usp=sharing
 * Ativ 3 - 
-* Ativ 4 - 
+* Ativ 4 - Instalação de Aplicativos
 * Ativ 5 - https://docs.google.com/document/d/1MQtgXpWKuaJErl_X057GqZs1piQpZoGMBAE7xgLWDrU/edit?usp=sharing
 
 
