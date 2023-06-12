@@ -112,7 +112,8 @@
 
 * ativ 1 intweb2- https://github.com/coutinhoou/ativ-1-int-web2
 * ativ 2 intweb2- https://coutinhoou.github.io/ativ-1-int-web2/
-* ativ 2 intweb2- https://github.com/coutinhoou/atividade-2
+* ativ 3 intweb2- https://github.com/coutinhoou/atividade-2
+* ativ 4 - https://docs.google.com/document/d/1tomO2KsHKLRI02Enl1zmxKggRHY6NTd-RSo4bJ4gt-A/edit
 
 ### Mickael
 
