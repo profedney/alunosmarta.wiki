@@ -56,6 +56,7 @@
 * Ativ 3 -  https://notehg.github.io/int-respo/
 * Ativ 4 - Instalação de Aplicativos
 * Ativ 5 - https://docs.google.com/document/d/1EccxWTd2g1nlsV-Usdo1yVCuMc5xp4MF_ASxMMprEZU/edit?usp=sharing
+* ativ 6 - https://github.com/notehg/Caderno-JS/wiki
 
 ### Fernando
 
