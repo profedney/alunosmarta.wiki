@@ -6,6 +6,7 @@
 * Repositório github:  [github.com/profedney](github.com/profedney)
 * Ativ 1 - Repo: https://github.com/profedney/histnet  Pagina: https://profedney.github.io/histnet/
 * Atvi 2 - Questões: https://docs.google.com/document/d/1umzM8mJuzA6-DXhwddaJCQIK3p7iq7VQyBqtkxi2NN4/edit?usp=sharing
+* Ativ 6 - Tutorial JS : https://github.com/profedney/cadernojs/wiki
 
 
 
