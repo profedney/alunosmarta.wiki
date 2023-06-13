@@ -98,7 +98,8 @@
 * Ativ 3 - 
 * Ativ 4 - Instalação de Aplicativos
 * Ativ 5 - https://docs.google.com/document/d/1MQtgXpWKuaJErl_X057GqZs1piQpZoGMBAE7xgLWDrU/edit?usp=sharing
- 
+* Ativ 6 - https://github.com/kaiqueee777/CadernoJS/wiki
+
 ### Lucas
 
 * Ativ 1 - https://darkmlz.github.io/historia-da-net/
