@@ -171,6 +171,7 @@
 * Ativ 1 - https://viniciuscanat.github.io/atividade1/
 * Ativ 2 - https://docs.google.com/document/d/1i8i6yrpsekzMKo9oT_B95ODM_zmRu5558_Uq3O-seQg/edit?usp=sharing
 * Ativ 5 - https://docs.google.com/document/d/1V51PSrJ0Mxs3w-HQzm8QviNHd0dRZV6SJMN7ITmU7mU/edit?usp=sharing
+* ativ 6 - https://github.com/viniciuscanat/Cadernojs/wiki/Tutorial-Java-script
 
 ### Wendell
 
