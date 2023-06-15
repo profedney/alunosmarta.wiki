@@ -21,6 +21,7 @@
   Repositório : https://github.com/AlissonED/Pesquisa-Internet
 * Ativ 4 - Instalação de programas
 * Ativ 5 - https://docs.google.com/document/d/1IAcTyMvrYG64HmWcsfef90hzAlCBgO6tU2rzTnN0KWc/edit?usp=sharing
+* Ativ 6 - https://github.com/AlissonED/Tutoriais-JS/wiki
 
 ### Christyan
 
