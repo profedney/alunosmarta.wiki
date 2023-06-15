@@ -19,6 +19,8 @@
 * Ativ 2 - https://docs.google.com/document/d/16KrcHroDASknkVBB08mwHgHhho4Ev9d2ufsFFtsWaK4/edit?usp=sharing
 * Ativ 3 - https://alissoned.github.io/Pesquisa-Internet/
   Repositório : https://github.com/AlissonED/Pesquisa-Internet
+* Ativ 4 - Instalação de programas
+* Ativ 5 - https://docs.google.com/document/d/1IAcTyMvrYG64HmWcsfef90hzAlCBgO6tU2rzTnN0KWc/edit?usp=sharing
 
 ### Christyan
 
