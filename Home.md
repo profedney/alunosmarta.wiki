@@ -5,8 +5,14 @@
 * **MODELO TRABALHO ACADEMICO ABNT:** https://docs.google.com/document/d/1umzM8mJuzA6-DXhwddaJCQIK3p7iq7VQyBqtkxi2NN4/edit?usp=sharing
 * Repositório github:  [github.com/profedney](github.com/profedney)
 * Ativ 1 - Repo: https://github.com/profedney/histnet  Pagina: https://profedney.github.io/histnet/
-* Atvi 2 - Questões: https://docs.google.com/document/d/1umzM8mJuzA6-DXhwddaJCQIK3p7iq7VQyBqtkxi2NN4/edit?usp=sharing
+* Ativ 2 - Questões: https://docs.google.com/document/d/1umzM8mJuzA6-DXhwddaJCQIK3p7iq7VQyBqtkxi2NN4/edit?usp=sharing
+* Ativ 3 - CSS Responsivo
+* Ativ 4 - Atividade pratica instalação aplicativos
+* Ativ 5 - Questões: https://drive.google.com/file/d/1nIyCskOM0q-UTe1AnkJfLbf94wFR2dPu/view?usp=sharing
 * Ativ 6 - Tutorial JS : https://github.com/profedney/cadernojs/wiki
+* Ativ 7 - Titorial JS 2 - acender LED
+* Ativ 8 - Game Flex Box Adventure: https://codingfantasy.com/games/flexboxadventure
+
 
 
 
