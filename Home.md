@@ -127,7 +127,7 @@
 
 ### Marcos R
 
-* ativ 1 intweb2- https://github.com/coutinhoou/ativ-1-int-web2
+* ativ 1 intweb2- file:///C:/Users/MARCOSROBERTOCOUTINH/Documents/atividade%201%20-%20css%20responsivo/index.html
 * ativ 2 intweb2- https://coutinhoou.github.io/ativ-1-int-web2/
 * ativ 3 intweb2- https://github.com/coutinhoou/atividade-2
 * ativ 4 - instalações de aplicativo
