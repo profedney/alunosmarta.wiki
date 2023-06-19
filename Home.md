@@ -116,6 +116,8 @@
 * Ativ 3 - https://maninhomarcos.github.io/atv3-responsivo/
 * Ativ 4 - Instalação de Aplicativos
 * Ativ 5 - https://docs.google.com/document/d/1EccxWTd2g1nlsV-Usdo1yVCuMc5xp4MF_ASxMMprEZU/edit?usp=sharing
+* Ativ 6 - https://github.com/maninhomarcos/atividade-6/wiki/Home/_edit
+
 
 ### Marcos R
 
