@@ -12,6 +12,7 @@
 * Ativ 6 - Tutorial JS : https://github.com/profedney/cadernojs/wiki
 * Ativ 7 - Titorial JS 2 - acender LED
 * Ativ 8 - Game Flex Box Adventure: https://codingfantasy.com/games/flexboxadventure
+* Ativ 9 - Questões CSS - https://docs.google.com/document/d/1AjODAXW7ersWyyiAzy3KqG8FZF7Y_CP_BN2MOnSo7i4/edit?usp=sharing
 
 
 
