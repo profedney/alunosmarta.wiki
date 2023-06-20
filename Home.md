@@ -115,7 +115,7 @@
 * Ativ 5 - https://docs.google.com/document/d/1MQtgXpWKuaJErl_X057GqZs1piQpZoGMBAE7xgLWDrU/edit?usp=sharing
 * Ativ 6 - https://github.com/kaiqueee777/CadernoJS/wiki
 * Ativ 7-  https://github.com/kaiqueee777/Caderno.JS2/wiki
-* Ativ 8-  Atividade do Jogo
+* Ativ 8-  Game Flex Box Adventure-Não tenho o link mais vc anotou
 * Ativ 9-
 
 ### Lucas
