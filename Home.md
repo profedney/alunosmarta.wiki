@@ -70,6 +70,8 @@
 * Ativ 4 - Instalação de Aplicativos
 * Ativ 5 - https://docs.google.com/document/d/1EccxWTd2g1nlsV-Usdo1yVCuMc5xp4MF_ASxMMprEZU/edit?usp=sharing
 * ativ 6 - https://github.com/notehg/Caderno-JS/wiki
+* Ativ 7 -
+* Ativ 9 -https://docs.google.com/document/d/1VkIu6CRXB6v8ibPJJq6D-aVAm2w-zf6yPePdt2ZbKwY/edit?usp=sharing
 
 ### Fernando
 
