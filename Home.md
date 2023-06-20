@@ -179,6 +179,8 @@
 * Ativ 4 - Instalação de Aplicativos
 * Ativ 5 - https://docs.google.com/document/d/1EccxWTd2g1nlsV-Usdo1yVCuMc5xp4MF_ASxMMprEZU/edit?usp=sharing
 * Ativ 6 - https://github.com/GamerzinBR259/cadernoJS/wiki
+* Ativ 7 - https://github.com/GamerzinBR259/cadernoJS/wiki
+* Ativ 8 - Flex Box Adventure -  https://codingfantasy.com/games/flexboxadventure
 * Ativ 9 - https://docs.google.com/document/d/1_bSUYj_pCwp1SG7mIPzLONHLz-ouRRCbx7aYRwB1PlM/edit?usp=sharing
 
 ### Victória
