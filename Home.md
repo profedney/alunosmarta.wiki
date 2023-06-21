@@ -54,6 +54,7 @@
 * Ativ 1 - https://jamestyb.github.io/OnlycssandHtml/
 * Github - https://github.com/Jamestyb/OnlycssandHtml.git
 * Ativ 2 - https://docs.google.com/document/d/1kkn3IsGozBuKzZjU6wibvqFDFy9UcmNbEE42TWjEcQw/edit?usp=sharing
+* Ativ 4 - instalação de aplicativos
 * Ativ 5 - https://docs.google.com/document/d/1wPQCb53MHh1X1rtFBwR8dFGBYk8Y5UemxiVxSGLN8fg/edit?usp=sharing
 
 
