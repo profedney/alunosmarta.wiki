@@ -56,6 +56,8 @@
 * Ativ 2 - https://docs.google.com/document/d/1kkn3IsGozBuKzZjU6wibvqFDFy9UcmNbEE42TWjEcQw/edit?usp=sharing
 * Ativ 4 - instalação de aplicativos
 * Ativ 5 - https://docs.google.com/document/d/1wPQCb53MHh1X1rtFBwR8dFGBYk8Y5UemxiVxSGLN8fg/edit?usp=sharing
+* Ativ 7 - https://github.com/Jamestyb/cadernojs.git
+* Ativ 8 - https://codingfantasy.com/games/flexboxadventure/play
 
 
 ### Felipe M
