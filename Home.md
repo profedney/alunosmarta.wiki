@@ -77,6 +77,7 @@
 * ativ 6 - https://github.com/notehg/Caderno-JS/wiki
 * Ativ 7 -https://github.com/notehg/Caderno-JS/wiki/Java-2
 * Ativ 9 -https://docs.google.com/document/d/1VkIu6CRXB6v8ibPJJq6D-aVAm2w-zf6yPePdt2ZbKwY/edit?usp=sharing
+* Ativ 10 - https://gamerzinbr259.github.io/Quiz_Interativo/
 
 ### Fernando
 
@@ -138,6 +139,7 @@
 * Ativ 5 - https://docs.google.com/document/d/1EccxWTd2g1nlsV-Usdo1yVCuMc5xp4MF_ASxMMprEZU/edit?usp=sharing
 * Ativ 6 - https://github.com/maninhomarcos/atividade-6/wiki/Home/_edit
 * Ativ 9 - https://docs.google.com/document/d/1eSwOnxhrbzf58phPHDNT61gBNgKEJSsAQxO9KBxRfX4/edit?usp=sharing
+* Ativ 10 - https://gamerzinbr259.github.io/Quiz_Interativo/
 
 ### Marcos R
 
@@ -188,6 +190,7 @@
 * Ativ 7 - https://github.com/GamerzinBR259/cadernoJS/wiki
 * Ativ 8 - Flex Box Adventure -  https://codingfantasy.com/games/flexboxadventure
 * Ativ 9 - https://docs.google.com/document/d/1_bSUYj_pCwp1SG7mIPzLONHLz-ouRRCbx7aYRwB1PlM/edit?usp=sharing
+* Ativ 10 - https://gamerzinbr259.github.io/Quiz_Interativo/
 
 ### Victória
 
