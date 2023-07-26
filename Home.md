@@ -32,6 +32,8 @@
 * Ativ 7 - https://github.com/AlissonED/Tutoriais-JS/wiki
 * Ativ 8 - Game Flex Box Adventure: https://codingfantasy.com/games/flexboxadventure
 * Ativ 9 - https://docs.google.com/document/d/1147Ld082yzCyfYMuHShyJib2OpprX-zx1bSuI8D2AqE/edit?usp=sharing
+* Ativ 10 - Link: https://alissoned.github.io/Quizes/
+            Repositório: https://github.com/AlissonED/Quizes
 
 ### Christyan
 
