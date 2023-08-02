@@ -84,7 +84,7 @@
 
 ### Lucas
 
-* Ativ 1 - https://darkmlz.github.io/historia-da-net/
+* Ativ 1 -
 * Ativ 2 - 
 
 
