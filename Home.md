@@ -17,10 +17,6 @@
 * Ativ 1 - 
 * Ativ 2 - 
 
-### Christyan
-
-* Ativ 1 - 
-* Ativ 2 - 
 
 
 ### Eduardo
@@ -35,10 +31,7 @@
 * Ativ 1 - 
 * Ativ 2 - 
 
-### Felipe M
 
-* Ativ 1 - 
-* Ativ 2 - 
 
 
 ### Felipe S
@@ -52,11 +45,6 @@
 * Ativ 2 - 
 
 
-
-### Gabriel
-
-* Ativ 1 - 
-* Ativ 2 - 
 
 ### Gabriela
 
@@ -93,10 +81,7 @@
 * Ativ 1 - 
 * Ativ 2 - 
 
-### Marcos R
 
-* Ativ 1 - 
-* Ativ 2 - 
 
 
 ### Mickael
