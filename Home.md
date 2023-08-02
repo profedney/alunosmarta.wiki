@@ -36,7 +36,7 @@
 
 ### Felipe S
 
-* Ativ 1 - 
+* Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)
 * Ativ 2 - 
 
 ### Fernando
@@ -78,7 +78,7 @@
 
 ### Marcos A
 
-* Ativ 1 - 
+* Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)
 * Ativ 2 - 
 
 
@@ -113,7 +113,7 @@
 
 ### Victor
 
-* Ativ 1 - 
+* Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)
 * Ativ 2 - 
 
 ### Victória
