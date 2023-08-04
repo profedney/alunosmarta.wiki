@@ -22,7 +22,7 @@
 * Ativ 1 - Repositório: https://github.com/AlissonED/Quizes
 * Pagina teste: https://profedney.github.io/pagweb/
 * Grupo: Alisson
-* Kanbam:
+* Kanbam:https://trello.com/b/6awN58TJ/projeto-quiz
 
 * Ativ 2 - 
 
