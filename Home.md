@@ -6,7 +6,7 @@
 * Repositório github:  [github.com/profedney](github.com/profedney)
 
 * Ativ 1 - Repositório: https://github.com/profedney/pagweb
-* Pagina teste: https://profedney.github.io/pagweb/
+* Pagina teste: https://alissoned.github.io/Quizes/
 * Grupo: Fulano, beltrano, Ciclano, Edney
 * Kanbam:
 
