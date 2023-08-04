@@ -4,7 +4,12 @@
 ## Repositório Prof. Edney:
 * **MODELO TRABALHO ACADEMICO ABNT:** https://docs.google.com/document/d/1umzM8mJuzA6-DXhwddaJCQIK3p7iq7VQyBqtkxi2NN4/edit?usp=sharing
 * Repositório github:  [github.com/profedney](github.com/profedney)
-* Ativ 1 - 
+
+* Ativ 1 - Repositório:
+* Pagina teste:
+* Grupo: Fulano, beltrano, Ciclano, Edney
+* Kanbam:
+
 * Ativ 2 - 
 
 
