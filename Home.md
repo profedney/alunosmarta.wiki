@@ -46,7 +46,8 @@
 ### Felipe S
 
 * Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)
-* Ativ 2 - 
+* Grupo: Victor, Marcos André, Felipe Soares, Wendel
+
 
 ### Fernando
 
