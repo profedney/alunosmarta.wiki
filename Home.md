@@ -126,7 +126,7 @@
 
 * Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)
 * Ativ 2 - https://gamerzinbr259.github.io/quiz_teste/
-Grupo: Victor, Marcos André, Felipe Soares, Wendel
+* Grupo: Victor, Marcos André, Felipe Soares, Wendel
 
 ### Victória
 
