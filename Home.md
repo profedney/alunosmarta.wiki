@@ -86,12 +86,12 @@
 
 ### Mickael
 
-* Ativ 1 - 
+* Ativ 1 - https://github.com/MICKAELSOUS4/s4s ( galeria)
 * Ativ 2 - 
 
 ### Rafael
 
-* Ativ 1 - https://github.com/MICKAELSOUS4/s4s (galeria)
+* Ativ 1 - 
 * Ativ 2 - 
 
 
