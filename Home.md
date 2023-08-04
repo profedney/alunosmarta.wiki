@@ -77,7 +77,7 @@
 
 ### Lucas
 
-* Ativ 1 -
+* Ativ 1 - file:///C:/Users/RamonFerreiraDosSant/Downloads/index.html
 * Ativ 2 - 
 
 
@@ -102,7 +102,7 @@
 
 ### Ramon
 
-* Ativ 1 - 
+* Ativ 1 - file:///C:/Users/RamonFerreiraDosSant/Downloads/index.html
 * Ativ 2 - 
 
 ### Ruan
@@ -112,7 +112,9 @@
 
 ### Taís
 
-* Ativ 1 - 
+* Ativ 1 -repositório: https://github.com/tai26006/Cal.git
+          site: file:///C:/Users/RamonFerreiraDosSant/Downloads/index.html
+          grupo: Taís, Lucas, Ramom
 * Ativ 2 - 
 
 
