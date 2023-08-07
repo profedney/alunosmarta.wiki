@@ -128,9 +128,11 @@
 
 ### Victor
 
-* Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)
+* Ativ 1 - Repositório: https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)
 * repositório: https://github.com/GamerzinBR259/Quiz_Interativo
-* Grupo: Victor, Marcos André, Felipe Soares, Wendel
+* Pagina teste:
+* Grupo: Victor, Marcos André, Felipe Soares
+* Kanbam:
 * Ativ 2 
 
 
