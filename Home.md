@@ -46,6 +46,7 @@
 ### Felipe S
 
 * Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)
+* Repositório: https://github.com/notehg/quiz-version
 * Grupo: Victor, Marcos André, Felipe Soares, Wendel
 
 
