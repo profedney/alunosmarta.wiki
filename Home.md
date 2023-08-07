@@ -45,9 +45,8 @@
 
 ### Felipe S
 
-* Ativ 1 - Repositório: https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)
-* repositório: https://github.com/GamerzinBR259/Quiz_Interativo
-* Pagina teste:
+* Ativ 1 - Repositório: https://maninhomarcos.github.io/QUIZ/inicio.html
+* Pagina teste: https://gamerzinbr259.github.io/Quiz_Interativo/
 * Grupo: Victor, Marcos André, Felipe Soares
 * Kanbam: https://trello.com/invite/b/VO408IQr/ATTIf9d09eea8057ad6b8c10cf5de941e96f2A1BE4A6/quiz
 
