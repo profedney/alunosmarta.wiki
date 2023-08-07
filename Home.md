@@ -145,7 +145,7 @@
 
 ### Wendell
 
-* Ativ 1 - 
+* Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)
 * Ativ 2 - 
 
 
