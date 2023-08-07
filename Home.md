@@ -89,6 +89,7 @@
 ### Marcos A
 
 * Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)
+* Repositório: https://github.com/maninhomarcos/QUIZ
 * Ativ 2 - 
 
 
