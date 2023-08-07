@@ -91,6 +91,7 @@
 
 * Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)
 * Repositório: https://github.com/maninhomarcos/QUIZ
+* Grupo: Victor, Marcos André, Felipe Soares, Wendel
 * Ativ 2 - 
 
 
@@ -145,7 +146,9 @@
 
 ### Wendell
 
-* Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)
+* Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)]
+* repositório: https://github.com/GamerzinBR259/Quiz_Interativo
+* Grupo: Victor, Marcos André, Felipe Soares, Wendel
 * Ativ 2 - 
 
 
