@@ -30,7 +30,7 @@
 
 ### Eduardo
 
-* Ativ 1 - repositorio: 
+* Ativ 1 - repositorio: https://github.com/Jamestyb/JogoDaMemoria
 * Pagina de teste - https://jamestyb.github.io/JogoDaMemoria/
 * Grupo - Eduardo Marques; Felipe Alexandre e Gabriela Balbino.
 * Kanbam - https://trello.com/invite/b/Q7BGw9GQ/ATTIa404c433ace83226fe4ac8ef9df2bec25D6156CA/jogo-da-memoria .
