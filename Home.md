@@ -120,7 +120,7 @@
 * Ativ 2 - 
 
 ### Ruan
-
+* trabalho ABNT: https://docs.google.com/document/d/16n5U3G9xOhW9KHZndnxxkCqUi7CWLQEgLWG83BbvEIY/edit?usp=sharing
 * Ativ 1 - 
 * Ativ 2 - 
 
