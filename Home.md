@@ -30,8 +30,8 @@
 
 ### Eduardo
 
-* Ativ 1 - repositorio: https://github.com/Jamestyb/JogoDaMemoria
-* Pagina de teste - https://jamestyb.github.io/JogoDaMemoria/
+* Ativ 1 - repositorio: https://github.com/Jamestyb/MemoriaGame.git
+* Pagina de teste - https://jamestyb.github.io/MemoriaGame/
 * Grupo - Eduardo Marques; Felipe Alexandre e Gabriela Balbino.
 * Kanbam - https://trello.com/invite/b/Q7BGw9GQ/ATTIa404c433ace83226fe4ac8ef9df2bec25D6156CA/jogo-da-memoria .
 * Ativ 2 - 
@@ -40,7 +40,10 @@
 
 ### Felipe A
 
-* Ativ 1 - 
+* Ativ 1 - https://github.com/Jamestyb/MemoriaGame.git
+* Pagina de teste - https://jamestyb.github.io/MemoriaGame/
+* Grupo - Eduardo Marques; Felipe Alexandre e Gabriela Balbino.
+* Kanbam - https://trello.com/invite/b/Q7BGw9GQ/ATTIa404c433ace83226fe4ac8ef9df2bec25D6156CA/jogo-da-memoria .
 * Ativ 2 - 
 
 
@@ -64,7 +67,10 @@
 
 ### Gabriela
 
-* Ativ 1 - 
+* Ativ 1 - https://github.com/Jamestyb/MemoriaGame.git
+* Pagina de teste - https://jamestyb.github.io/MemoriaGame/
+* Grupo - Eduardo Marques; Felipe Alexandre e Gabriela Balbino.
+* Kanbam - https://trello.com/invite/b/Q7BGw9GQ/ATTIa404c433ace83226fe4ac8ef9df2bec25D6156CA/jogo-da-memoria .
 * Ativ 2 - 
 
 
