@@ -149,7 +149,7 @@
 
 ### Vinicius
 
-* Ativ 1 - 
+* Ativ 1 - https://viniciuscanat.github.io/Jogo-da-forca/
 * Ativ 2 - 
 
 ### Wendell
