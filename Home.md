@@ -155,7 +155,7 @@
 
 ### Vinicius
 
-* Ativ 1 - https://viniciuscanat.github.io/Jogo-da-forca/
+* Ativ 1 - https://viniciuscanat.github.io/jogodAforca2/
 * Ativ 2 - 
 
 ### Wendell
