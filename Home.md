@@ -147,7 +147,7 @@
 * Grupo: Victor Baccon, Marcos André, Felipe Soares
 * Kanbam: https://trello.com/invite/b/VO408IQr/ATTIf9d09eea8057ad6b8c10cf5de941e96f2A1BE4A6/quiz
 
-* Ativ 2:
+* Ativ 2: https://gamerzinbr259.github.io/Galeria_de_Fotos/
 
 
 ### Victória
