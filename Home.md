@@ -10,7 +10,7 @@
 * Grupo: Fulano, beltrano, Ciclano, Edney
 * Kanbam:
 
-* Ativ 2 - Repositório: 
+* Ativ 2 - Repositório: https://github.com/profedney/galeriafotos
 * Página teste: https://profedney.github.io/galeriafotos/
 
 
