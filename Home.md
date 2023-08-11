@@ -48,7 +48,7 @@
 * Pagina de teste - https://jamestyb.github.io/MemoriaGame/
 * Grupo - Eduardo Marques; Felipe Alexandre e Gabriela Balbino.
 * Kanbam - https://trello.com/invite/b/Q7BGw9GQ/ATTIa404c433ace83226fe4ac8ef9df2bec25D6156CA/jogo-da-memoria .
-* Ativ 2 - 
+* Ativ 2 -  https://notehg.github.io/Galeria_Fotos/
 
 
 
