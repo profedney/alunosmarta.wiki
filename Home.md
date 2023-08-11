@@ -165,7 +165,8 @@
 * Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)]
 * repositório: https://github.com/GamerzinBR259/Quiz_Interativo
 * Grupo: Victor, Marcos André, Felipe Soares, Wendel
-* Ativ 2 - 
+* Ativ 2 - pag de teste: https://nuneszk.github.io/galeriaphoto/
+* Ativ 2 github repositorio: https://github.com/nuneszk/galeriaphoto/settings/pages
 
 
 
