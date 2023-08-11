@@ -26,7 +26,8 @@
 * Grupo: Alisson
 * Kanbam:https://trello.com/b/6awN58TJ/projeto-quiz
 
-* Ativ 2 - 
+* Ativ 2 - Repositório : https://github.com/AlissonED/Galeria_fotos
+           site: https://alissoned.github.io/Galeria_fotos/
 
 
 
