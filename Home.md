@@ -31,6 +31,9 @@
 * Ativ 2 - Repositório : https://github.com/AlissonED/Galeria_fotos
            site: https://alissoned.github.io/Galeria_fotos/
 
+* Ativ 3 - Repositório : https://github.com/AlissonED/galeria/settings/pages
+           Site : https://alissoned.github.io/galeria/
+
 
 
 ### Eduardo
