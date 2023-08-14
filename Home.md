@@ -157,10 +157,10 @@
 * Kanbam: https://trello.com/invite/b/VO408IQr/ATTIf9d09eea8057ad6b8c10cf5de941e96f2A1BE4A6/quiz
 
 * Ativ 2 - Repositório: https://github.com/GamerzinBR259/Galeria_de_Fotos
-* Página teste: https://gamerzinbr259.github.io/Galeria_de_Fotos/
+  Página teste: https://gamerzinbr259.github.io/Galeria_de_Fotos/
 
 * Ativ 3 - Repositório: https://github.com/GamerzinBR259/Nova_Galeria
- * Página teste: https://gamerzinbr259.github.io/Nova_Galeria/
+  Página teste: https://gamerzinbr259.github.io/Nova_Galeria/
 
 ### Victória
 
