@@ -117,7 +117,7 @@
 * Ativ 2: https://github.com/maninhomarcos/galeriadefotos
 * pg teste: https://maninhomarcos.github.io/galeriadefotos/
 
-* Ativ 3: 
+* Ativ 3: https://github.com/maninhomarcos/cr7
 * pg teste: https://maninhomarcos.github.io/cr7/
 
 
