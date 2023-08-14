@@ -162,8 +162,8 @@
 * Ativ 2 - Repositório: https://github.com/GamerzinBR259/Galeria_de_Fotos
   Página teste: https://gamerzinbr259.github.io/Galeria_de_Fotos/
 
-* Ativ 3 - Repositório: https://github.com/GamerzinBR259/Nova_Galeria
-  Página teste: https://gamerzinbr259.github.io/Nova_Galeria/
+* Ativ 3 - Repositório: https://github.com/GamerzinBR259/Galeria_Ultimate
+  Página teste: https://gamerzinbr259.github.io/Galeria_Ultimate/
 
 ### Victória
 
