@@ -65,7 +65,8 @@
 * Grupo: Victor Baccon, Marcos André, Felipe Soares
 * Kanbam: https://trello.com/invite/b/VO408IQr/ATTIf9d09eea8057ad6b8c10cf5de941e96f2A1BE4A6/quiz
 
-* Ativ 2: https://notehg.github.io/flexbox/
+* Ativ 2:https://notehg.github.io/Galeria_Fotos/
+* Ativ 3: https://notehg.github.io/flexbox/
 
 ### Fernando
 
