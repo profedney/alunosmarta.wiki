@@ -14,6 +14,7 @@
 * Página teste: https://profedney.github.io/galeriafotos/
 
 * Ativ 3 https://github.com/profedney/galeriafotos
+* ATiv 4 : FlexBox Froggy game
 
 
 
@@ -33,6 +34,7 @@
 
 * Ativ 3 - Repositório : https://github.com/AlissonED/galeria/settings/pages
            Site : https://alissoned.github.io/galeria/
+* Ativ 4 - Ok Completou atividade.
 
 
 
@@ -44,6 +46,7 @@
 * Kanbam - https://trello.com/invite/b/Q7BGw9GQ/ATTIa404c433ace83226fe4ac8ef9df2bec25D6156CA/jogo-da-memoria .
 * Ativ 2 - Repositorio - https://github.com/Dudunoxus/NoxusTest
 * Site - https://dudunoxus.github.io/NoxusTest/
+* Ativ 4 - Ok Completou atividade.
 
 
 
@@ -54,6 +57,7 @@
 * Grupo - Eduardo Marques; Felipe Alexandre e Gabriela Balbino.
 * Kanbam - https://trello.com/invite/b/Q7BGw9GQ/ATTIa404c433ace83226fe4ac8ef9df2bec25D6156CA/jogo-da-memoria .
 * Ativ 2 -  https://notehg.github.io/Galeria_Fotos/
+* Ativ 4 - Ok Completou atividade.
 
 
 
@@ -67,11 +71,13 @@
 
 * Ativ 2:https://notehg.github.io/Galeria_Fotos/
 * Ativ 3: https://notehg.github.io/flexbox/
+* Ativ 4 - Ok Completou atividade.
 
 ### Fernando
 
 * Ativ 1 - 
 * Ativ 2 - 
+* Ativ 4 - Ok Completou atividade.
 
 
 
@@ -82,6 +88,7 @@
 * Grupo - Eduardo Marques; Felipe Alexandre e Gabriela Balbino.
 * Kanbam - https://trello.com/invite/b/Q7BGw9GQ/ATTIa404c433ace83226fe4ac8ef9df2bec25D6156CA/jogo-da-memoria .
 * Ativ 2 - 
+* Ativ 4 - Ok Completou atividade.
 
 
 
@@ -89,6 +96,7 @@
 
 * Ativ 1 - 
 * Ativ 2 - 
+* Ativ 4 - Ok Completou atividade.
 
 
 ### João
@@ -120,6 +128,7 @@
 
 * Ativ 3: https://github.com/maninhomarcos/cr7
 * pg teste: https://maninhomarcos.github.io/cr7/
+* Ativ 4 - Ok Completou atividade.
 
 
 
@@ -128,11 +137,13 @@
 
 * Ativ 1 - https://github.com/MICKAELSOUS4/s4s ( galeria)
 * Ativ 2 - 
+* Ativ 4 - Ok Completou atividade.
 
 ### Rafael
 
 * Ativ 1 - 
 * Ativ 2 - 
+* Ativ 4 - Ok Completou atividade.
 
 
 ### Ramon
@@ -151,6 +162,7 @@
           site:  https://tai26006.github.io/Cal/ (calculadora)
           grupo: Taís, Lucas, Ramom
 * Ativ 2 - 
+* Ativ 4 - Ok Completou atividade.
 
 
 ### Victor
@@ -165,6 +177,7 @@
 
 * Ativ 3 - Repositório: https://github.com/GamerzinBR259/Galeria_Ultimate
   Página teste: https://gamerzinbr259.github.io/Galeria_Ultimate/
+* Ativ 4 - Ok Completou atividade.
 
 ### Victória
 
