@@ -107,7 +107,9 @@
 
 ### Kaique
 
-* Ativ 1 - 
+* Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)]
+* repositório: https://github.com/GamerzinBR259/Quiz_Interativo
+* Grupo: Victor, Marcos André, Felipe Soares, Wendel,Kaique
 * Ativ 2 - 
 
 ### Lucas
