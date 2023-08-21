@@ -112,6 +112,8 @@
 * Grupo: Victor, Marcos André, Felipe Soares, Wendel,Kaique
 * Ativ 2 - Repositorio - https://github.com/kaiqueee777/galeria
 * Site -https://kaiqueee777.github.io/galeria/
+* Ativ 3 -
+* Ativ 4 -Ok Completou atividade.
 
 ### Lucas
 
