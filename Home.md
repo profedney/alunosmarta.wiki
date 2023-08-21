@@ -111,7 +111,7 @@
 * repositório: https://github.com/GamerzinBR259/Quiz_Interativo
 * Grupo: Victor, Marcos André, Felipe Soares, Wendel,Kaique
 * Ativ 2 - Repositorio - https://kaiqueee777.github.io/galeria/
-* Site - 
+* Site -https://kaiqueee777.github.io/galeria/
 
 ### Lucas
 
