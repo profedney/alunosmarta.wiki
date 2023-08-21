@@ -60,6 +60,8 @@
 * Grupo - Eduardo Marques; Felipe Alexandre e Gabriela Balbino.
 * Kanbam - https://trello.com/invite/b/Q7BGw9GQ/ATTIa404c433ace83226fe4ac8ef9df2bec25D6156CA/jogo-da-memoria .
 * Ativ 2 -  https://notehg.github.io/Galeria_Fotos/
+* Ativ 3 - https://jamestyb.github.io/Galeria_de_fotos/
+  Repositorio: https://github.com/Jamestyb/Galeria_de_fotos.git
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
 
