@@ -198,6 +198,10 @@
 * Grupo: Victor, Marcos André, Felipe Soares, Wendel
 * Ativ 2 - pag de teste: https://nuneszk.github.io/galeriaphoto/
 * Ativ 2 github repositorio: https://github.com/nuneszk/galeriaphoto
+* Ativ 3 repositorio - https://github.com/nuneszk/galeria3/settings/pages
+* Ativ 3 pagina de test -https://nuneszk.github.io/galeria3/
+* Ativ 4 - Ok Completou atividade.
+
 
 
 
