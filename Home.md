@@ -15,6 +15,7 @@
 
 * Ativ 3 https://github.com/profedney/galeriafotos
 * ATiv 4 : FlexBox Froggy game
+* Ativ 5 - Seminário - participou do seminário OK
 
 
 
@@ -35,6 +36,7 @@
 * Ativ 3 - Repositório : https://github.com/AlissonED/galeria/settings/pages
            Site : https://alissoned.github.io/galeria/
 * Ativ 4 - Ok Completou atividade.
+* Ativ 5 - Seminário - participou do seminário OK
 
 
 
@@ -47,6 +49,7 @@
 * Ativ 2 - Repositorio - https://github.com/Dudunoxus/NoxusTest
 * Site - https://dudunoxus.github.io/NoxusTest/
 * Ativ 4 - Ok Completou atividade.
+* Ativ 5 - Seminário - participou do seminário OK
 
 
 
@@ -58,6 +61,7 @@
 * Kanbam - https://trello.com/invite/b/Q7BGw9GQ/ATTIa404c433ace83226fe4ac8ef9df2bec25D6156CA/jogo-da-memoria .
 * Ativ 2 -  https://notehg.github.io/Galeria_Fotos/
 * Ativ 4 - Ok Completou atividade.
+* Ativ 5 - Seminário - participou do seminário OK
 
 
 
@@ -72,12 +76,14 @@
 * Ativ 2:https://notehg.github.io/Galeria_Fotos/
 * Ativ 3: https://notehg.github.io/flexbox/
 * Ativ 4 - Ok Completou atividade.
+* Ativ 5 - Seminário - participou do seminário OK
 
 ### Fernando
 
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 4 - Ok Completou atividade.
+* Ativ 5 - Seminário - participou do seminário OK
 
 
 
@@ -89,6 +95,7 @@
 * Kanbam - https://trello.com/invite/b/Q7BGw9GQ/ATTIa404c433ace83226fe4ac8ef9df2bec25D6156CA/jogo-da-memoria .
 * Ativ 2 - 
 * Ativ 4 - Ok Completou atividade.
+* Ativ 5 - Seminário - participou do seminário OK
 
 
 
@@ -97,6 +104,7 @@
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 4 - Ok Completou atividade.
+* Ativ 5 - Seminário - participou do seminário OK
 
 
 ### João
@@ -114,11 +122,13 @@
 * Site -https://kaiqueee777.github.io/galeria/
 * Ativ 3 -
 * Ativ 4 -Ok Completou atividade.
+* Ativ 5 - Seminário - participou do seminário OK
 
 ### Lucas
 
 * Ativ 1 -  https://tai26006.github.io/Cal/ (calculadora)
 * Ativ 2 - 
+* Ativ 5 - Seminário - participou do seminário OK
 
 
 ### Marcos A
@@ -134,6 +144,7 @@
 * Ativ 3: https://github.com/maninhomarcos/cr7
 * pg teste: https://maninhomarcos.github.io/cr7/
 * Ativ 4 - Ok Completou atividade.
+* Ativ 5 - Seminário - participou do seminário OK
 
 
 
@@ -143,6 +154,7 @@
 * Ativ 1 - https://github.com/MICKAELSOUS4/s4s ( galeria)
 * Ativ 2 - 
 * Ativ 4 - Ok Completou atividade.
+* Ativ 5 - Seminário - participou do seminário OK
 
 ### Rafael
 
@@ -155,11 +167,13 @@
 
 * Ativ 1 -  https://tai26006.github.io/Cal/ (calculadora)
 * Ativ 2 - 
+* Ativ 5 - Seminário - participou do seminário OK
 
 ### Ruan
 * trabalho ABNT- https://docs.google.com/document/d/16n5U3G9xOhW9KHZndnxxkCqUi7CWLQEgLWG83BbvEIY/edit?usp=sharing
 * Ativ 1 - 
 * Ativ 2 - 
+* Ativ 5 - Seminário - participou do seminário OK
 
 ### Taís
 
@@ -168,6 +182,7 @@
           grupo: Taís, Lucas, Ramom
 * Ativ 2 - 
 * Ativ 4 - Ok Completou atividade.
+* Ativ 5 - Seminário - participou do seminário OK
 
 
 ### Victor
@@ -183,6 +198,7 @@
 * Ativ 3 - Repositório: https://github.com/GamerzinBR259/Galeria_Ultimate
   Página teste: https://gamerzinbr259.github.io/Galeria_Ultimate/
 * Ativ 4 - Ok Completou atividade.
+* Ativ 5 - Seminário - participou do seminário OK
 
 ### Victória
 
@@ -193,6 +209,7 @@
 
 * Ativ 1 - https://viniciuscanat.github.io/jogodAforca2/
 * Ativ 2 - 
+* Ativ 5 - Seminário - participou do seminário OK
 
 ### Wendell
 
@@ -204,6 +221,7 @@
 * Ativ 3 repositorio - https://github.com/nuneszk/galeria3/settings/pages
 * Ativ 3 pagina de test -https://nuneszk.github.io/galeria3/
 * Ativ 4 - Ok Completou atividade.
+* Ativ 5 - Seminário - participou do seminário OK
 
 
 
