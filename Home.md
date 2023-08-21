@@ -110,7 +110,8 @@
 * Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)]
 * repositório: https://github.com/GamerzinBR259/Quiz_Interativo
 * Grupo: Victor, Marcos André, Felipe Soares, Wendel,Kaique
-* Ativ 2 - 
+* Ativ 2 - Repositorio - https://kaiqueee777.github.io/galeria/
+* Site - file:///C:/Users/WENDELLNUNESLOPESDEA/Desktop/Nova%20pasta/index.html
 
 ### Lucas
 
