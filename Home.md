@@ -16,6 +16,7 @@
 * Ativ 3 https://github.com/profedney/galeriafotos
 * ATiv 4 : FlexBox Froggy game
 * Ativ 5 - Seminário - participou do seminário OK
+* Ativ 6 - Questões
 
 
 
