@@ -81,6 +81,8 @@
 * Ativ 3: https://notehg.github.io/flexbox/
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
+* Ativ 6 - Questões -
+* Ativ 7 - apresentação -
 
 ### Fernando
 
@@ -151,8 +153,8 @@
 * pg teste: https://maninhomarcos.github.io/cr7/
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
-* Ativ 6 - questões - https://docs.google.com/document/d/1Xh8atf0XvnDLQgXL8_RYHkAV6O6rOhTj2QZ_V07vapQ/edit?usp=sharing
-
+* Ativ 6 - Questões - https://docs.google.com/document/d/1Xh8atf0XvnDLQgXL8_RYHkAV6O6rOhTj2QZ_V07vapQ/edit?usp=sharing
+* Ativ 7 - Apresentação -
 
 
 ### Mickael
@@ -206,7 +208,7 @@
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 6 - Questões sobre o Banco de Dados - https://docs.google.com/document/d/1-nMdzAv7kG34NqVXweQzto34Dd5l6k_8qL2PHnxu6io/edit?usp=sharing
-
+* Ativ 7 - Apresentação -
 
 ### Victória
 
