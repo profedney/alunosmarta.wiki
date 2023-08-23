@@ -149,7 +149,7 @@
 * pg teste: https://maninhomarcos.github.io/cr7/
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
-
+* Ativ 6 - questões - https://docs.google.com/document/d/1Xh8atf0XvnDLQgXL8_RYHkAV6O6rOhTj2QZ_V07vapQ/edit?usp=sharing
 
 
 
