@@ -39,7 +39,7 @@
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 6 - https://docs.google.com/document/d/1o2T_lZrX7vonc-Odn3FAk7ry6YB3DUfw_O2hTx_DJH8/edit
-
+* Ativ 7 - https://docs.google.com/presentation/d/12sPHOCKJKiDnD8SjwJ0N5sGNeG53bti7tOp7v5zkpns/edit?usp=sharing
 
 
 ### Eduardo
