@@ -127,6 +127,8 @@
 * Ativ 3 -
 * Ativ 4 -Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
+* Ativ 6 - https://docs.google.com/document/d/1KdG4aB8Ic7AO2F1FGktpW72cu6Fvjxb_4Cd4hAStJ7s/edit?usp=sharing
+
 
 ### Lucas
 
