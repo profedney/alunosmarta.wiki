@@ -203,6 +203,8 @@
   Página teste: https://gamerzinbr259.github.io/Galeria_Ultimate/
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
+* Ativ 6 - Questões sobre o Banco de Dados - https://docs.google.com/document/d/1-nMdzAv7kG34NqVXweQzto34Dd5l6k_8qL2PHnxu6io/edit?usp=sharing
+
 
 ### Victória
 
