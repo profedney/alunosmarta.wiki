@@ -82,7 +82,7 @@
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 6 - Questões -
-* Ativ 7 - apresentação -
+* Ativ 7 - apresentação -https://1drv.ms/p/s!Ajn3uw-eH_mkhRjeic9FiYecg1Dr?e=ojgtBX
 
 ### Fernando
 
@@ -156,7 +156,7 @@
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 6 - Questões - https://docs.google.com/document/d/1Xh8atf0XvnDLQgXL8_RYHkAV6O6rOhTj2QZ_V07vapQ/edit?usp=sharing
-* Ativ 7 - Apresentação -
+* Ativ 7 - Apresentação -https://1drv.ms/p/s!Ajn3uw-eH_mkhRjeic9FiYecg1Dr?e=ojgtBX
 
 
 ### Mickael
@@ -172,7 +172,7 @@
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 4 - Ok Completou atividade.
-
+https://1drv.ms/p/s!Ajn3uw-eH_mkhRjeic9FiYecg1Dr?e=ojgtBX
 
 ### Ramon
 
@@ -212,7 +212,7 @@
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 6 - Questões sobre o Banco de Dados - https://docs.google.com/document/d/1-nMdzAv7kG34NqVXweQzto34Dd5l6k_8qL2PHnxu6io/edit?usp=sharing
-* Ativ 7 - Apresentação -
+* Ativ 7 - Apresentação -https://1drv.ms/p/s!Ajn3uw-eH_mkhRjeic9FiYecg1Dr?e=ojgtBX
 
 ### Victória
 
