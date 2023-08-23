@@ -90,7 +90,7 @@
 * Ativ 2 - 
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
-
+* Ativ 7 - apresentação: https://docs.google.com/presentation/d/1e5gWCZs3_WDXwPq5uzUDWublJaOEM_hjD6kFYCE9w3k/edit?usp=sharing
 
 
 ### Gabriela
@@ -185,6 +185,7 @@ https://1drv.ms/p/s!Ajn3uw-eH_mkhRjeic9FiYecg1Dr?e=ojgtBX
 * Ativ 1 - 
 * Ativ 2 - 
 * Ativ 5 - Seminário - participou do seminário OK
+* Ativ 7 - apresentação: https://docs.google.com/presentation/d/1e5gWCZs3_WDXwPq5uzUDWublJaOEM_hjD6kFYCE9w3k/edit?usp=sharing
 
 ### Taís
 
@@ -224,6 +225,7 @@ https://1drv.ms/p/s!Ajn3uw-eH_mkhRjeic9FiYecg1Dr?e=ojgtBX
 * Ativ 1 - https://viniciuscanat.github.io/jogodAforca2/
 * Ativ 2 - 
 * Ativ 5 - Seminário - participou do seminário OK
+* Ativ 7 - apresentação: https://docs.google.com/presentation/d/1e5gWCZs3_WDXwPq5uzUDWublJaOEM_hjD6kFYCE9w3k/edit?usp=sharing
 
 ### Wendell
 
