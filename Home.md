@@ -111,6 +111,7 @@
 * Ativ 2 - 
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
+* Ativ 6 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EdQ_iHz2yJtFvkOc8xl_P1oBEcif9ln66rDLrouro3Y3_g?e=wczyvY
 
 
 ### João
@@ -137,6 +138,7 @@
 * Ativ 1 -  https://tai26006.github.io/Cal/ (calculadora)
 * Ativ 2 - 
 * Ativ 5 - Seminário - participou do seminário OK
+* Ativ 6 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EdQ_iHz2yJtFvkOc8xl_P1oBEcif9ln66rDLrouro3Y3_g?e=wczyvY
 
 
 ### Marcos A
@@ -163,6 +165,7 @@
 * Ativ 2 - 
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
+* Ativ 6 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EdQ_iHz2yJtFvkOc8xl_P1oBEcif9ln66rDLrouro3Y3_g?e=wczyvY
 
 ### Rafael
 
@@ -191,6 +194,7 @@
 * Ativ 2 - 
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
+* Ativ 6 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EdQ_iHz2yJtFvkOc8xl_P1oBEcif9ln66rDLrouro3Y3_g?e=wczyvY
 
 
 ### Victor
@@ -233,7 +237,7 @@
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 6 - https://docs.google.com/document/d/1wOxR3I2xa9a3nLRsaxvFLzWtUUcWfkqu5HvVUHFoFE0/edit?usp=sharing
-* Ativ 7 - 
+* Ativ 7 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EdQ_iHz2yJtFvkOc8xl_P1oBEcif9ln66rDLrouro3Y3_g?e=wczyvY
 
 
 
