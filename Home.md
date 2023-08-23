@@ -231,6 +231,7 @@
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 6 - https://docs.google.com/document/d/1wOxR3I2xa9a3nLRsaxvFLzWtUUcWfkqu5HvVUHFoFE0/edit?usp=sharing
+* Ativ 7 - 
 
 
 
