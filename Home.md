@@ -170,13 +170,13 @@
 ### Rafael
 
 * Ativ 1 - Repositório: https://github.com/viniciuscanat/jogodAforca2
-*Página teste: https://viniciuscanat.github.io/jogodAforca2/
+* Página teste: https://viniciuscanat.github.io/jogodAforca2/
 
 * Ativ 2 - Repositório:https://github.com/Zhunteer2/Galeria-fotos1
-*Página teste: https://zhunteer2.github.io/Galeria-fotos1/
+* Página teste: https://zhunteer2.github.io/Galeria-fotos1/
 
 * Ativ 3 - Repositório: https://zhunteer2.github.io/Galeria-fotos/
-*Página teste: https://zhunteer2.github.io/Galeria-fotos/
+* Página teste: https://zhunteer2.github.io/Galeria-fotos/
 
 * Ativ 4 - Ok Completou atividade.
 
