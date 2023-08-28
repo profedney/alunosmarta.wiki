@@ -169,7 +169,8 @@
 
 ### Rafael
 
-* Ativ 1 - https://viniciuscanat.github.io/jogodAforca2/
+* Ativ 1 - REPOSITÓRIO:https://github.com/viniciuscanat/jogodAforca2
+           PÁG TESTE: https://viniciuscanat.github.io/jogodAforca2/
 
 * Ativ 2 - https://github.com/Zhunteer2/Galeria-fotos
 
