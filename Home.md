@@ -170,11 +170,18 @@
 ### Rafael
 
 * Ativ 1 - https://viniciuscanat.github.io/jogodAforca2/
-* Ativ 2 -
+
+* Ativ 2 - https://github.com/Zhunteer2/Galeria-fotos
+
 * Ativ 3 - https://zhunteer2.github.io/Galeria-fotos/
+
 * Ativ 4 - Ok Completou atividade.
-* Ativ 5 - https://1drv.ms/p/s!Ajn3uw-eH_mkhRjeic9FiYecg1Dr?e=ojgtBX
+* Ativ 5 - Seminário - participou do seminário OK
+* Ativ 5 - 
+
 * Ativ 7 - apresentação: https://docs.google.com/presentation/d/1e5gWCZs3_WDXwPq5uzUDWublJaOEM_hjD6kFYCE9w3k/edit?usp=sharing
+
+
 ### Ramon
 
 * Ativ 1 -  https://tai26006.github.io/Cal/ (calculadora)
