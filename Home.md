@@ -170,13 +170,13 @@
 ### Rafael
 
 * Ativ 1 - REPOSITÓRIO: https://github.com/viniciuscanat/jogodAforca2
-           PÁG TESTE: https://viniciuscanat.github.io/jogodAforca2/
+-PÁG TESTE: https://viniciuscanat.github.io/jogodAforca2/
 
 * Ativ 2 - REPOSITÓRIO:https://github.com/Zhunteer2/Galeria-fotos1
-           PÁG TESTE: https://zhunteer2.github.io/Galeria-fotos1/
+-PÁG TESTE: https://zhunteer2.github.io/Galeria-fotos1/
 
 * Ativ 3 - REPOSITÓRIO: https://zhunteer2.github.io/Galeria-fotos/
-           PÁG TESTE: https://zhunteer2.github.io/Galeria-fotos/
+-PÁG TESTE: https://zhunteer2.github.io/Galeria-fotos/
 
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
