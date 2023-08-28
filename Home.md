@@ -169,22 +169,22 @@
 
 ### Rafael
 
-* Ativ 1 - Repositório: https://github.com/viniciuscanat/jogodAforca2
-* Página teste: https://viniciuscanat.github.io/jogodAforca2/
+*  Ativ 1 - Repositório: https://github.com/viniciuscanat/jogodAforca2
+*  Página teste: https://viniciuscanat.github.io/jogodAforca2/
 
-* Ativ 2 - Repositório:https://github.com/Zhunteer2/Galeria-fotos1
-* Página teste: https://zhunteer2.github.io/Galeria-fotos1/
+*  Ativ 2 - Repositório:https://github.com/Zhunteer2/Galeria-fotos1
+*  Página teste: https://zhunteer2.github.io/Galeria-fotos1/
 
-* Ativ 3 - Repositório: https://zhunteer2.github.io/Galeria-fotos/
-* Página teste: https://zhunteer2.github.io/Galeria-fotos/
+*  Ativ 3 - Repositório: https://zhunteer2.github.io/Galeria-fotos/
+*  Página teste: https://zhunteer2.github.io/Galeria-fotos/
 
-* Ativ 4 - Ok Completou atividade.
+*  Ativ 4 - Ok Completou atividade.
 
-* Ativ 5 - Seminário - participou do seminário OK
+*  Ativ 5 - Seminário - participou do seminário OK
 
-* Ativ 6 - 
+*  Ativ 6 - 
 
-* Ativ 7 - apresentação: https://docs.google.com/presentation/d/1e5gWCZs3_WDXwPq5uzUDWublJaOEM_hjD6kFYCE9w3k/edit?usp=sharing
+*  Ativ 7 - apresentação: https://docs.google.com/presentation/d/1e5gWCZs3_WDXwPq5uzUDWublJaOEM_hjD6kFYCE9w3k/edit?usp=sharing
 
 
 ### Ramon
