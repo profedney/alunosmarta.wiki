@@ -184,7 +184,7 @@
 
 *  Ativ 6 - 
 
-*  Ativ 7 - apresentação: https://docs.google.com/presentation/d/1e5gWCZs3_WDXwPq5uzUDWublJaOEM_hjD6kFYCE9w3k/edit?usp=sharing
+*  Ativ 7 - apresentação: https://1drv.ms/p/s!Ajn3uw-eH_mkhRjeic9FiYecg1Dr?e=ojgtBX
 
 
 ### Ramon
