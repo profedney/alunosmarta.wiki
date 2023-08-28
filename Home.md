@@ -167,7 +167,7 @@
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 6 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EdQ_iHz2yJtFvkOc8xl_P1oBEcif9ln66rDLrouro3Y3_g?e=wczyvY
 
-**### Rafael**
+**Rafael P.**
 
 *  Ativ 1 - Repositório: https://github.com/viniciuscanat/jogodAforca2
 *  Página teste: https: https://viniciuscanat.github.io/jogodAforca2/
