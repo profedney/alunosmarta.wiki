@@ -193,7 +193,7 @@
 * Ativ 1 -  https://tai26006.github.io/Cal/ (calculadora)
 * Ativ 2 - 
 * Ativ 5 - Seminário - participou do seminário OK
-
+* https://docs.google.com/document/d/1rRhi1hdL-WDpRu-T1sVCiaZis29egP0Q5acqL62-6L4/edit
 ### Ruan
 * trabalho ABNT- https://docs.google.com/document/d/16n5U3G9xOhW9KHZndnxxkCqUi7CWLQEgLWG83BbvEIY/edit?usp=sharing
 * Ativ 1 - 
