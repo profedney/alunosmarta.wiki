@@ -198,10 +198,10 @@
 ### Ruan
 * trabalho ABNT- https://docs.google.com/document/d/16n5U3G9xOhW9KHZndnxxkCqUi7CWLQEgLWG83BbvEIY/edit?usp=sharing
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - Galeria: https://sraneb.github.io/galeriatop/
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 7 - apresentação: https://docs.google.com/presentation/d/1e5gWCZs3_WDXwPq5uzUDWublJaOEM_hjD6kFYCE9w3k/edit?usp=sharing
-* Ativ * -  Resenha: https://docs.google.com/document/d/149NgjNpHPVPFUbbCRZ6BBxvfZsyxogwbq7f73fAY97c/edit?usp=sharing
+* Ativ 8 -  Resenha: https://docs.google.com/document/d/149NgjNpHPVPFUbbCRZ6BBxvfZsyxogwbq7f73fAY97c/edit?usp=sharing
 ### Taís
 
 * Ativ 1 -repositório: https://github.com/tai26006/Cal.git
