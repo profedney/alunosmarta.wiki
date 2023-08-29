@@ -93,6 +93,7 @@
 * Ativ 2 - 
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
+* Ativ 6 - https://seducsp-my.sharepoint.com/:w:/g/personal/00001086080890sp_aluno_educacao_sp_gov_br/ETWoWPIXkI1Au0zFD_dp6YYBwNa4YWCpSRGcVzM-UcF3Jg?e=gRE0Ud
 * Ativ 7 - apresentação: https://docs.google.com/presentation/d/1e5gWCZs3_WDXwPq5uzUDWublJaOEM_hjD6kFYCE9w3k/edit?usp=sharing
 
 
