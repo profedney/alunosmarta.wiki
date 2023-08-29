@@ -190,6 +190,7 @@
 
 *  Ativ 7 - apresentação: https://1drv.ms/p/s!Ajn3uw-eH_mkhRjeic9FiYecg1Dr?e=ojgtBX
 
+*  Ativ 8 - Resenha https://docs.google.com/document/d/1aGvJqr6SvSL6vER4gKk872fR2jj5HWfw/edit?usp=sharing&ouid=103190613914232211888&rtpof=true&sd=true
 
 ### Ramon
 
