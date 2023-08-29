@@ -242,6 +242,7 @@
 
 * Ativ 1 - https://viniciuscanat.github.io/jogodAforca2/
 * Ativ 2 - site:https://viniciuscanat.github.io/Galeria-online/ repositório:https://github.com/viniciuscanat/Galeria-online
+* Ativ 3 - site:https://viniciuscanat.github.io/Galeria-online/ repositório:https://github.com/viniciuscanat/Galeria-online
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 7 - apresentação: https://docs.google.com/presentation/d/1e5gWCZs3_WDXwPq5uzUDWublJaOEM_hjD6kFYCE9w3k/edit?usp=sharing
 
