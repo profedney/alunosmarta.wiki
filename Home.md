@@ -53,6 +53,7 @@
 * Site - https://dudunoxus.github.io/NoxusTest/
 * Ativ 4 - Ok Completou atividade.
 * Ativ 5 - Seminário - participou do seminário OK
+* Ativ 8 - https://docs.google.com/document/d/19vohsJIgpSFp0LI0K5wqI8FJiSFmhfy8yuXNPPYLMqI/edit?usp=sharing
 
 
 
