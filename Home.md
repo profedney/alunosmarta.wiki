@@ -40,7 +40,7 @@
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 6 - https://docs.google.com/document/d/1o2T_lZrX7vonc-Odn3FAk7ry6YB3DUfw_O2hTx_DJH8/edit
 * Ativ 7 - https://docs.google.com/presentation/d/12sPHOCKJKiDnD8SjwJ0N5sGNeG53bti7tOp7v5zkpns/edit?usp=sharing
-*Ativ - Link : https://docs.google.com/document/d/1Q1HIRqbQFhrBx8hzce-y5cwz848T0ouu4WMcNPyDCAc/edit?usp=sharing
+* Ativ 8 - Link : https://docs.google.com/document/d/1Q1HIRqbQFhrBx8hzce-y5cwz848T0ouu4WMcNPyDCAc/edit?usp=sharing
 
 
 ### Eduardo
