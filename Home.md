@@ -157,7 +157,7 @@
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 6 - Questões - https://docs.google.com/document/d/1Xh8atf0XvnDLQgXL8_RYHkAV6O6rOhTj2QZ_V07vapQ/edit?usp=sharing
 * Ativ 7 - Apresentação -https://1drv.ms/p/s!Ajn3uw-eH_mkhRjeic9FiYecg1Dr?e=ojgtBX
-
+* Ativ 8 - Resenha - https://docs.google.com/document/d/1nmn9VCxvXp-b9_t5fLJdrm3Pm7Vc3xU6zP76eCUTGuw/edit?usp=sharing
 
 ### Mickael
 
