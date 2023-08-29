@@ -228,7 +228,7 @@
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 6 - Questões sobre o Banco de Dados - https://docs.google.com/document/d/1-nMdzAv7kG34NqVXweQzto34Dd5l6k_8qL2PHnxu6io/edit?usp=sharing
 * Ativ 7 - Apresentação -https://1drv.ms/p/s!Ajn3uw-eH_mkhRjeic9FiYecg1Dr?e=ojgtBX
-* Resenha sobre a série Mr. Robot : https://docs.google.com/document/d/1sjPd5otklGeWyMM7Rzjji44ss-L7M9yytmNyhrW1tn0/edit?usp=sharing
+* Ativ 8 - Resenha sobre a série Mr. Robot : https://docs.google.com/document/d/1sjPd5otklGeWyMM7Rzjji44ss-L7M9yytmNyhrW1tn0/edit?usp=sharing
 
 ### Victória
 
