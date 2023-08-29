@@ -85,6 +85,7 @@
 * Ativ 5 - Seminário - participou do seminário OK
 * Ativ 6 - Questões -https://1drv.ms/w/s!Ajn3uw-eH_mkhRChY-RYDiKqVWA-?e=l92Iue
 * Ativ 7 - apresentação -https://1drv.ms/p/s!Ajn3uw-eH_mkhRjeic9FiYecg1Dr?e=ojgtBX
+* Atvi 8 - https://1drv.ms/w/s!Ajn3uw-eH_mkhSdT3v_ptcCFYLcR?e=WXfMcP
 
 ### Fernando
 
