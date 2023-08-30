@@ -5,10 +5,11 @@
 * **MODELO TRABALHO ACADEMICO ABNT:** https://docs.google.com/document/d/1umzM8mJuzA6-DXhwddaJCQIK3p7iq7VQyBqtkxi2NN4/edit?usp=sharing
 * Repositório github:  [github.com/profedney](github.com/profedney)
 
-* Ativ 1 - Repositório: https://github.com/profedney/pagweb
-* Pagina teste: https://alissoned.github.io/Quizes/
-* Grupo: Fulano, beltrano, Ciclano, Edney
-* Kanbam:
+* Ativ 1 - Re
+* Ativ 2 -
+* Ativ 3 - 
+* Ativ 4 -  
+
 
 * Ativ 2 - Repositório: https://github.com/profedney/galeriafotos
 * Página teste: https://profedney.github.io/galeriafotos/
