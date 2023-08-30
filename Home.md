@@ -154,8 +154,10 @@
 
 ### Victória
 
-* Ativ 1 - 
-* Ativ 2 - 
+* Ativ 1 - Escalonamento Privilégios
+* Ativ 2 -
+* Ativ 3 - 
+* Ativ 4 -  
 
 ### Vinicius
 
@@ -166,18 +168,10 @@
 
 ### Wendell
 
-* Ativ 1 - https://maninhomarcos.github.io/QUIZ/inicio.html (quiz)]
-* repositório: https://github.com/GamerzinBR259/Quiz_Interativo
-* Grupo: Victor, Marcos André, Felipe Soares, Wendel
-* Ativ 2 - pag de teste: https://nuneszk.github.io/galeriaphoto/
-* Ativ 2 github repositorio: https://github.com/nuneszk/galeriaphoto
-* Ativ 3 repositorio - https://github.com/nuneszk/galeria3/settings/pages
-* Ativ 3 pagina de test -https://nuneszk.github.io/galeria3/
-* Ativ 4 - Ok Completou atividade.
-* Ativ 5 - Seminário - participou do seminário OK
-* Ativ 6 - https://docs.google.com/document/d/1wOxR3I2xa9a3nLRsaxvFLzWtUUcWfkqu5HvVUHFoFE0/edit?usp=sharing
-* Ativ 7 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EdQ_iHz2yJtFvkOc8xl_P1oBEcif9ln66rDLrouro3Y3_g?e=wczyvY
-
+* Ativ 1 - Escalonamento Privilégios
+* Ativ 2 -
+* Ativ 3 - 
+* Ativ 4 -  
 
 
 
