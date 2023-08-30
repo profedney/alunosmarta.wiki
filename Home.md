@@ -168,7 +168,7 @@
 
 ### Wendell
 
-* Ativ 1 - Escalonamento Privilégios
+* Ativ 1 - Escalonamento Privilégios - https://docs.google.com/document/d/1U5kdiJokkz0vj_6XREPfwemN9U0NrHdiadHqCTHRqtA/edit?usp=sharing
 * Ativ 2 -
 * Ativ 3 - 
 * Ativ 4 -  
