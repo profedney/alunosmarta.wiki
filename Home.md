@@ -148,7 +148,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 
 ### Victor
 
-* Ativ 1 - Escalonamento Privilégios
+* Ativ 1 - Escalonamento Privilégios: https://docs.google.com/document/d/1wLnXqRICbXttQKf1TNy22KWqz5W76aY-U1D_yrqFqm4/edit?usp=sharing
 * Ativ 2 -
 * Ativ 3 - 
 * Ativ 4 -  
