@@ -6,7 +6,7 @@
 * Repositório github:  [github.com/profedney](github.com/profedney)
 
 * Ativ 1 - Escalonamento Privilégios
-* Ativ 2 -
+* Ativ 2 - https://github.com/AlissonED/Caderno_Kotlin-Java/wiki/Tutorial-Kotlin
 * Ativ 3 - 
 * Ativ 4 -  
 
