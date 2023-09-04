@@ -6,8 +6,8 @@
 * Repositório github:  [github.com/profedney](github.com/profedney)
 
 * Ativ 1 - Escalonamento Privilégios
-* Ativ 2 - Kotlin - Olá mundo e variáveis
-* Ativ 3 - Java - Olá Mundo e variáveis
+* Ativ 2 - Kotlin - Olá mundo e variáveis - https://github.com/profedney/cadernojava
+* Ativ 3 - Java - Olá Mundo e variáveis - https://github.com/profedney/cadernojava
 * Ativ 4 -  
 
 
