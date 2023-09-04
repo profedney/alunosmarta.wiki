@@ -103,7 +103,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 
 * Ativ 1 - Escalonamento Privilégios: https://docs.google.com/document/d/1exf8fr3i31YKeRvAxqLU-G6YLCmIVdV39keYpAvezLM/edit?usp=sharing
 * Ativ 2 - Olá Mundo em variáveis kotlin: https://github.com/maninhomarcos/cadernoKotlin_java
-* Ativ 3 - Olá mundo em Java: https://github.com/maninhomarcos/cadernoKotlin_java/wiki/ol%C3%A1_mundo_java#ol%C3%A1-mundo-com-java
+* Ativ 3 - Olá Mundo com Java: https://github.com/maninhomarcos/cadernoKotlin_java/wiki/ol%C3%A1_mundo_java
 * Ativ 4 -  
 
 
