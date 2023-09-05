@@ -39,7 +39,7 @@
 
 ### Felipe A
 
-* Ativ 1 - Escalonamento Privilégios
+* Ativ 1 - Escalonamento Privilégios - ok
 * Ativ 2 -
 * Ativ 3 - 
 * Ativ 4 -  TCC - OK
