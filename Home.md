@@ -8,7 +8,8 @@
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 - Kotlin - Olá mundo e variáveis - https://github.com/profedney/cadernojava
 * Ativ 3 - Java - Olá Mundo e variáveis - https://github.com/profedney/cadernojava
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 
 
@@ -23,7 +24,8 @@
 * Ativ 1 - Escalonamento Privilégios : https://docs.google.com/document/d/1m5Qk1Y6dnLgLg-KcBpNGMDft3B-BX9ZhOFrANHq1RoA/edit?usp=sharing
 * Ativ 2 - https://github.com/AlissonED/Caderno_Kotlin-Java/wiki/Caderno-De-Tutoriais
 * Ativ 3 - https://github.com/AlissonED/Caderno_Kotlin-Java/wiki/Tutorial-Java
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 
 ### Eduardo
@@ -31,7 +33,8 @@
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 
 ### Felipe A
@@ -39,7 +42,8 @@
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 -  
 
 
 
@@ -50,21 +54,24 @@
 Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 2 - Olá Mundo em variáveis kotlin:https://github.com/notehg/caderno-kotlin_Java/wiki/Hello-Word-and-var
 * Ativ 3 - Olá Mundo em variáveis java:https://github.com/notehg/caderno-kotlin_Java/wiki/Hello-Word-and-var%E2%80%90%E2%80%90Java
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 ### Fernando
 
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 ### Gabriela
 
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 
 
@@ -73,7 +80,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 -  
+
 
 
 ### João
@@ -89,7 +96,8 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 1 - Escalonamento Privilégios-https://docs.google.com/document/d/1a-JRphczffPnFOrwqMc7joTSVl99667zjxLybQn7PZs/edit?usp=sharing
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 ### Lucas
 
@@ -104,7 +112,8 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 1 - Escalonamento Privilégios: https://docs.google.com/document/d/1exf8fr3i31YKeRvAxqLU-G6YLCmIVdV39keYpAvezLM/edit?usp=sharing
 * Ativ 2 - Olá Mundo em variáveis kotlin: https://github.com/maninhomarcos/cadernoKotlin_java
 * Ativ 3 - Olá Mundo com Java: https://github.com/maninhomarcos/cadernoKotlin_java/wiki/ol%C3%A1_mundo_java
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 
 ### Mickael
@@ -112,21 +121,24 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 **Rafael P.**
 
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 ### Ramon
 
 * Ativ 1 - Escalonamento Privilégioshttps:[//docs.google.com/document/d/1M6h1I-aoSRFMPiNhgYQn8n-VQqpP8l12sJ5KCENBDm0/edit?usp=sharing](https://docs.google.com/document/d/1M6h1I-aoSRFMPiNhgYQn8n-VQqpP8l12sJ5KCENBDm0/edit)
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 
 ### Ruan
@@ -135,7 +147,8 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 
 ### Taís
@@ -143,7 +156,8 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 
 ### Victor
@@ -151,7 +165,8 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 1 - Escalonamento Privilégios: https://docs.google.com/document/d/1wLnXqRICbXttQKf1TNy22KWqz5W76aY-U1D_yrqFqm4/edit?usp=sharing
 * Ativ 2 - Kotlin - Olá Mundo em variavéis : https://github.com/GamerzinBR259/CadernoKotlin_Java/wiki
 * Ativ 3 - Java - Olá Mundo e variáveis : https://github.com/GamerzinBR259/CadernoKotlin_Java/wiki/JAVA
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 ### Victória
 
@@ -165,14 +180,16 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 ### Wendell
 
 * Ativ 1 - Escalonamento Privilégios: https://docs.google.com/document/d/1U5kdiJokkz0vj_6XREPfwemN9U0NrHdiadHqCTHRqtA/edit?usp=sharing
 * Ativ 2 - Olá Mundo em variáveis kotlin e Java: https://github.com/nuneszk/cadernoKotlin-java/wiki
 * Ativ 3 - Olá Mundo em variáveis em Kotlin e Java: https://github.com/nuneszk/cadernoKotlin-java/wiki
-* Ativ 4 -  
+* Ativ 4 -  TCC - OK
+* Ativ 5 - 
 
 
 
