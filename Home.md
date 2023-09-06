@@ -153,7 +153,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 
 ### Taís
 
-* Ativ 1 - Escalonamento Privilégios
+* Ativ 1 - Escalonamento Privilégios- https://docs.google.com/document/d/1f5IN_kqza_GQVuduzq0Q2kEEKmOEBZ7OXAwwxkMHuU4/edit?usp=sharing
 * Ativ 2 -
 * Ativ 3 - 
 * Ativ 4 -  TCC - OK
