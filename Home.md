@@ -25,8 +25,7 @@
 * Ativ 2 - https://github.com/AlissonED/Caderno_Kotlin-Java/wiki/Caderno-De-Tutoriais
 * Ativ 3 - https://github.com/AlissonED/Caderno_Kotlin-Java/wiki/Tutorial-Java
 * Ativ 4 -  TCC - OK
-* Ativ 5 - 
-
+* Ativ 5 - Android ola mundo - ok
 
 ### Eduardo
 
@@ -55,8 +54,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 2 - Olá Mundo em variáveis kotlin:https://github.com/notehg/caderno-kotlin_Java/wiki/Hello-Word-and-var
 * Ativ 3 - Olá Mundo em variáveis java:https://github.com/notehg/caderno-kotlin_Java/wiki/Hello-Word-and-var%E2%80%90%E2%80%90Java
 * Ativ 4 -  TCC - OK
-* Ativ 5 - 
-
+* Ativ 5 - Android ola mundo - ok
 ### Fernando
 
 * Ativ 1 - Escalonamento Privilégios
@@ -97,8 +95,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 2 -
 * Ativ 3 - 
 * Ativ 4 -  TCC - OK
-* Ativ 5 - 
-
+* Ativ 5 - Android ola mundo - ok
 ### Lucas
 
 * Ativ 1 - Escalonamento Privilégios
@@ -113,8 +110,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 2 - Olá Mundo em variáveis kotlin: https://github.com/maninhomarcos/cadernoKotlin_java
 * Ativ 3 - Olá Mundo com Java: https://github.com/maninhomarcos/cadernoKotlin_java/wiki/ol%C3%A1_mundo_java
 * Ativ 4 -  TCC - OK
-* Ativ 5 - 
-
+* Ativ 5 - Android ola mundo - ok
 
 ### Mickael
 
@@ -166,7 +162,8 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 2 - Kotlin - Olá Mundo em variavéis : https://github.com/GamerzinBR259/CadernoKotlin_Java/wiki
 * Ativ 3 - Java - Olá Mundo e variáveis : https://github.com/GamerzinBR259/CadernoKotlin_Java/wiki/JAVA
 * Ativ 4 -  TCC - OK
-* Ativ 5 - 
+* Ativ 5 - Android ola mundo - ok
+
 
 ### Victória
 
