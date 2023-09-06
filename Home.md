@@ -30,7 +30,7 @@
 
 ### Eduardo
 
-* Ativ 1 - Escalonamento Privilégios
+* Ativ 1 - Escalonamento Privilégios - https://docs.google.com/document/d/19vohsJIgpSFp0LI0K5wqI8FJiSFmhfy8yuXNPPYLMqI/edit?usp=sharing
 * Ativ 2 -
 * Ativ 3 - 
 * Ativ 4 -  TCC - OK
