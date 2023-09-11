@@ -56,6 +56,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 3 - Olá Mundo em variáveis java:https://github.com/notehg/caderno-kotlin_Java/wiki/Hello-Word-and-var%E2%80%90%E2%80%90Java
 * Ativ 4 -  TCC - OK
 * Ativ 5 - Android ola mundo - ok
+* Ativ 6 - https://1drv.ms/w/s!Ajn3uw-eH_mkhWZaALdIPlEo7Rjs?e=AeQ5rc
 ### Fernando
 
 * Ativ 1 - Escalonamento Privilégios
