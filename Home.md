@@ -161,12 +161,12 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 
 ### Victor
 
-* Ativ 1 - Escalonamento Privilégios: https://docs.google.com/document/d/1wLnXqRICbXttQKf1TNy22KWqz5W76aY-U1D_yrqFqm4/edit?usp=sharing
+* Ativ 1 - Escalonamento Privilégios : https://docs.google.com/document/d/1wLnXqRICbXttQKf1TNy22KWqz5W76aY-U1D_yrqFqm4/edit?usp=sharing
 * Ativ 2 - Kotlin - Olá Mundo em variavéis : https://github.com/GamerzinBR259/CadernoKotlin_Java/wiki
 * Ativ 3 - Java - Olá Mundo e variáveis : https://github.com/GamerzinBR259/CadernoKotlin_Java/wiki/JAVA
 * Ativ 4 -  TCC - OK
 * Ativ 5 - Android ola mundo - ok
-
+* Ativ 6 - Arquitetura de Sistema : https://docs.google.com/document/d/11PP17fW14JBuAqRWTZPj_7ttWlpaG4FtBUjNEcwHlHI/edit?usp=sharing
 
 ### Victória
 
