@@ -112,6 +112,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 3 - Olá Mundo com Java: https://github.com/maninhomarcos/cadernoKotlin_java/wiki/ol%C3%A1_mundo_java
 * Ativ 4 -  TCC - OK
 * Ativ 5 - Android ola mundo - ok
+* Ativ 6 - Arquitetura de sistema: https://docs.google.com/document/d/1Yskr2Q7EQCKg3NHjZ2ql-QgUgrN_B2nOG3bIrfmeqnM/edit?usp=sharing
 
 ### Mickael
 
