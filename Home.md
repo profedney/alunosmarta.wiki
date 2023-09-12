@@ -36,7 +36,7 @@
 * Ativ 2 -
 * Ativ 3 - 
 * Ativ 4 -  TCC - OK
-* Ativ 5 - 
+* Ativ 5 - Android ola mundo - OK 
 
 
 ### Felipe A
