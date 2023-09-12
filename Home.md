@@ -204,7 +204,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 3 - Olá Mundo em variáveis em Kotlin e Java: https://github.com/nuneszk/cadernoKotlin-java/wiki
 * Ativ 4 -  TCC - OK
 * Ativ 5 - Android ola mundo - ok
-* Ativ 6 - 
+* Ativ 6 - https://docs.google.com/document/d/1_iDnV9DzxTQ8cx5icqh3P86FaHQ6cnPajXHx590B2D4/edit?usp=sharing
 * Ativ 7 - https://github.com/nuneszk/atividade7-kotlin/wiki
 
 
