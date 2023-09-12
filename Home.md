@@ -157,7 +157,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 3 - 
 * Ativ 4 -  TCC - OK
 * Ativ 5 - 
-* Ativ 6 -
+* Ativ 6 - https://docs.google.com/document/d/1LzPhN3EtP6ygVCGj-HdBU5YE86AUIdN4eq88pYtKOLQ/edit?usp=sharing
 * Ativ 7 - https://github.com/sraneb/kottlin/wiki
 
 ### Taís
