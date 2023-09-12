@@ -99,6 +99,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 3 - 
 * Ativ 4 -  TCC - OK
 * Ativ 5 - Android ola mundo - ok
+* Ativ 6 - https://docs.google.com/document/d/1tZHpk0LlbyZsBAKZaLnL0e7nUWzf-gMTzo4g4QCUirg/edit?usp=sharing
 ### Lucas
 
 * Ativ 1 - Escalonamento Privilégios
