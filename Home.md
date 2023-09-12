@@ -178,6 +178,8 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 4 -  TCC - OK
 * Ativ 5 - Android ola mundo - ok
 * Ativ 6 - Arquitetura de Sistema : https://docs.google.com/document/d/11PP17fW14JBuAqRWTZPj_7ttWlpaG4FtBUjNEcwHlHI/edit?usp=sharing
+* Ativ 7 - Somador Kotlin : https://github.com/GamerzinBR259/CadernoKotlin_Java/wiki#calculadora-kotlin
+
 
 ### Victória
 
