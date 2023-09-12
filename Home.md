@@ -29,7 +29,7 @@
 * Ativ 4 -  TCC - OK
 * Ativ 5 - Android ola mundo - ok
 * Ativ 6 - https://docs.google.com/document/d/1UMEHsDSevfrM2jNOr1E0XZ_oQaWSOb4cSrvmmGuqyc4/edit?usp=sharing
-* Ativ 7 - * Ativ 7 - programa somador kotlin - https://github.com/AlissonED/Caderno_Kotlin-Java/wiki/Tutorial-Kotlin
+* Ativ 7 - programa somador kotlin - https://github.com/AlissonED/Caderno_Kotlin-Java/wiki/Tutorial-Kotlin
 
 ### Eduardo
 
