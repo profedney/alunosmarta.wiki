@@ -10,7 +10,9 @@
 * Ativ 3 - Java - Olá Mundo e variáveis - https://github.com/profedney/cadernojava
 * Ativ 4 -  TCC - OK
 * Ativ 5 - Android ola mundo - https://www.youtube.com/watch?v=YDhG8sCskxI
-
+* Ativ 6 - Questões
+* Ativ 7 - programa somador kotlin
+ 
 
 
 
