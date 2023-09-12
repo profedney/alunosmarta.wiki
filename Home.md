@@ -116,6 +116,8 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 4 -  TCC - OK
 * Ativ 5 - Android ola mundo - ok
 * Ativ 6 - Arquitetura de sistema: https://docs.google.com/document/d/1Yskr2Q7EQCKg3NHjZ2ql-QgUgrN_B2nOG3bIrfmeqnM/edit?usp=sharing
+* Ativ 7 - Calculadora kotlin: https://github.com/maninhomarcos/cadernoKotlin_java/wiki/calculadora_kotlin
+
 
 ### Mickael
 
