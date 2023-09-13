@@ -173,6 +173,8 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 4 -  TCC - OK
 * Ativ 5 - 
 * Ativ 6 - https://docs.google.com/document/d/1R10jnmwroNaN4-4VLUqMSDl55f34iukPbqQLwkvnQuQ/edit?usp=sharing
+* Ativ 7 -
+* Ativ 8 - https://docs.google.com/document/d/1LuhHJxWU7gjMsHX8sT-6HbfwAx-F9LKSUtnVgre3yhU/edit?usp=sharing
 
 
 ### Victor
