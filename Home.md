@@ -30,6 +30,7 @@
 * Ativ 5 - Android ola mundo - ok
 * Ativ 6 - https://docs.google.com/document/d/1UMEHsDSevfrM2jNOr1E0XZ_oQaWSOb4cSrvmmGuqyc4/edit?usp=sharing
 * Ativ 7 - programa somador kotlin - https://github.com/AlissonED/Caderno_Kotlin-Java/wiki/Tutorial-Kotlin
+* Ativ 8 - https://docs.google.com/document/d/1pXNhoqnACUeBnL8h7_qUL-vJnOng5D5EOvP0nWMXEnY/edit?usp=sharing
 
 ### Eduardo
 
