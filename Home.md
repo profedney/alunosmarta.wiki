@@ -114,7 +114,12 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 -  
+* Ativ 4 - 
+* Ativ 5 -
+* Ativ 6 - 
+* Ativ 7 -
+* Ativ 8 - https://docs.google.com/document/d/1LuhHJxWU7gjMsHX8sT-6HbfwAx-F9LKSUtnVgre3yhU/edit?usp=sharing 
+ 
 
 
 ### Marcos A
