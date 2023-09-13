@@ -209,6 +209,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 5 - Android ola mundo - ok
 * Ativ 6 - https://docs.google.com/document/d/1_iDnV9DzxTQ8cx5icqh3P86FaHQ6cnPajXHx590B2D4/edit?usp=sharing
 * Ativ 7 - https://github.com/nuneszk/atividade7-kotlin/wiki
+* Ativ 8 - https://docs.google.com/document/d/1rSyCFDdxDugYKhNiLKwYFcOQxNCKlhPvOGLVrdfAoB4/edit?usp=sharing
 
 
 
