@@ -65,6 +65,8 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 5 - Android ola mundo - ok
 * Ativ 6 - https://1drv.ms/w/s!Ajn3uw-eH_mkhWZaALdIPlEo7Rjs?e=AeQ5rc
 * Ativ 7 - https://github.com/notehg/caderno-kotlin_Java/wiki/Soma-Kotlin
+* Ativ 8 - https://1drv.ms/w/s!Ajn3uw-eH_mkhW8rLEj-hln3yUi_?e=y3wEaV
+
 ### Fernando
 
 * Ativ 1 - Escalonamento Privilégios
