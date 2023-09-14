@@ -166,7 +166,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 4 -  TCC - OK
 * Ativ 5 - 
 * Ativ 6 - https://docs.google.com/document/d/1M2MM6uc-_O8LhByrqXlUv1Hcas02zzV_EUobmaBDSCY/edit
-
+* Atvi 8 - https://docs.google.com/document/d/1ym793eC3BRwm0dPDl4Quy7uwPb86PLK9uP91FbuVrwo/edit?usp=sharing
 ### Ruan
 
 
