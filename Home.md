@@ -178,27 +178,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 5 - 
 * Ativ 6 - https://docs.google.com/document/d/1LzPhN3EtP6ygVCGj-HdBU5YE86AUIdN4eq88pYtKOLQ/edit?usp=sharing
 * Ativ 7 - https://github.com/sraneb/kottlin/wiki
-* Ativ * - Introdução:Essa é uma atividade referente ao episódio 3 da série Mr.robot
-
-O que é honeypot? 
-R é uma ferramenta de segurança de computador projetada para detectar, desviar e, em alguns casos, enganar tentativas de acesso não autorizado a sistemas de computador ou redes.
-O que é SQL injection
-R:Injeção de SQL é um tipo de vulnerabilidade de segurança de aplicação que ocorre quando um invasor tenta inserir ou "injetar" código SQL malicioso em uma consulta. Isso acontece principalmente porque a aplicação não processa a entrada do usuário corretamente.
-
-O que é debug?
-R:"Debugging" ou "Depuração" (em português)refere-se ao processo de identificação, isolamento e correção de problemas ou “erros” em um programa de computador. É uma parte essencial do ciclo de vida de desenvolvimento de software.
-O que engenharia social?
-R: A engenharia social é a arte de manipular as pessoas para que revelem informações confidenciais.
-Como aparece honeypot no contexto da série Mr Robot?
-R: Na série, mencionam um honeypot ao planejar uma invasão a um sistema de uma empresa chamada Steel Mountain. 
-Qual o paralelo que o protagonista(Eliot)faz entre debug e sua vida, ele foi hackeado?
-R: Eles fazem uma comparação com a vida do protagonista, que procura encontrar os problemas e falhas em sua vida
-
-7.       Qual a motivação de Mr Robot em agredir Eliot?
-R: O motivo de Mr. Robot agredir Eliot está relacionada ao objetivo de um grupo de hackers, que está prestes a fazer um grande ataque hacker que depende da habilidade de Eliot
-8.       Qual o elo mais fraco em segurança da informação?
-R: O elo humano
-
+* Ativ 8 - https://docs.google.com/document/d/1inJwllaUJ58m9DKePQhPQJa6MTJOmG6lnjuE8nnGkds/edit?usp=sharing
 
 ### Taís
 
