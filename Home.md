@@ -113,7 +113,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 4 -  TCC - OK
 * Ativ 5 - Android ola mundo - ok
 * Ativ 6 - https://docs.google.com/document/d/1tZHpk0LlbyZsBAKZaLnL0e7nUWzf-gMTzo4g4QCUirg/edit?usp=sharing
-* Ativ 7 - 
+* Ativ 7 - https://github.com/kaiqueee777/ca/wiki
 * Ativ 8 - https://docs.google.com/document/d/1S151BG47nYUxg9mUImGIgDNmy8qaKKkrA29FvjDce7A/edit?usp=sharing
 ### Lucas
 
