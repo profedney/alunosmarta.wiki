@@ -139,6 +139,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 6 - Arquitetura de sistema: https://docs.google.com/document/d/1Yskr2Q7EQCKg3NHjZ2ql-QgUgrN_B2nOG3bIrfmeqnM/edit?usp=sharing
 * Ativ 7 - Calculadora kotlin: https://github.com/maninhomarcos/cadernoKotlin_java/wiki/calculadora_kotlin
 * Ativ 8 - Questões: https://docs.google.com/document/d/1qPkw8ga2UxoQ9Zvw8AQv0syftuFABSqnVsZB6_OArT8/edit?usp=sharing
+* Ativ 9 - Persistência dados mobile: https://docs.google.com/document/d/1OxHpL7sEngnDLwXrpNsOYeyIvuRd3_x-r5Pj0O5mMJg/edit?usp=sharing
 
 
 ### Mickael
