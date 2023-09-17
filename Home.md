@@ -217,7 +217,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 
 ### Vinicius
 
-* Ativ 1 - Escalonamento Privilégios
+* Ativ 1 - Escalonamento Privilégios:https://docs.google.com/document/d/1onUkiq8km1jl36TWjwWGirlpjAI-s0V6Pd6DekaL-3I/edit?usp=sharing
 * Ativ 2 -https://github.com/viniciuscanat/atividade-2/wiki
 * Ativ 3 - 
 * Ativ 4 -  TCC - OK
