@@ -48,7 +48,7 @@
 ### Felipe A
 
 * Ativ 1 - Escalonamento Privilégios - ok
-* Ativ 2 -
+* Ativ 2 - https://github.com/Jamestyb/Caderno_kotlin_java/wiki/Kotlin
 * Ativ 3 - https://github.com/Jamestyb/Caderno_kotlin_java/wiki/Caderno-java-e-kotlin
 * Ativ 4 -  TCC - OK
 * Ativ 5 -  
