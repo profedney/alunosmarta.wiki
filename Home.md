@@ -51,7 +51,7 @@
 * Ativ 2 - https://github.com/Jamestyb/Caderno_kotlin_java/wiki/Kotlin
 * Ativ 3 - https://github.com/Jamestyb/Caderno_kotlin_java/wiki/Caderno-java-e-kotlin
 * Ativ 4 -  TCC - OK
-* Ativ 5 -  
+* Ativ 5 -  Android ola mundo - ok
 * Ativ 6 - https://docs.google.com/document/d/1WeiJtXWVqSIyU-0KvbB592JCktfp0M3b7YkKzxPT5uA/edit?usp=drivesdk
 * Ativ 8 - https://docs.google.com/document/d/19rdOWIh0zzFKHEg3btnMfBfPd9WYC05dvPShoDZgO4g/edit?usp=drivesdk
 
