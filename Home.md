@@ -160,7 +160,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 - Hello World https://github.com/Zhunteer2/Caderno_kotlin_e_java/wiki
-* Ativ 3 - 
+* Ativ 3 - https://github.com/Zhunteer2/Caderno_kotlin_e_java/wiki
 * Ativ 4 -  TCC - OK
 * Ativ 5 - 
 
