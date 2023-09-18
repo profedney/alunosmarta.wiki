@@ -216,6 +216,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 7 - Somador Kotlin : https://github.com/GamerzinBR259/CadernoKotlin_Java/wiki#calculadora-kotlin
 * Ativ 8 - https://docs.google.com/document/d/1NxXviDEZpeLrYM49pf_cW6wMPYVO52Qng0UnnfI-rSM/edit?usp=sharing
 * Ativ 9 - Persistência dados mobile: https://docs.google.com/document/d/10XlEX0MdeDSYrveB8VrB6rConRNhO4H-nWAgpAuk-G0/edit?usp=sharing
+* Ativ 10 - Dias da semana em Kotlin: https://github.com/GamerzinBR259/CadernoKotlin_Java/wiki/Dia-da-Semana-Kotlin
 
 
 ### Victória
