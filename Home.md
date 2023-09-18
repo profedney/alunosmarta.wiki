@@ -12,9 +12,9 @@
 * Ativ 5 - Android ola mundo - https://www.youtube.com/watch?v=YDhG8sCskxI
 * Ativ 6 - Questões
 * Ativ 7 - programa somador kotlin - https://github.com/profedney/cadernojava/blob/main/soma.kt
-* Ativ 8 - Questões
-* Ativ 9 - 
-* Ativ 10 -
+* Ativ 8 - Questões Info Seg
+* Ativ 9 - Questões SQLite
+* Ativ 10 - Kotlin If Else When - 
  
 
 
@@ -243,7 +243,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 6 - https://docs.google.com/document/d/1_iDnV9DzxTQ8cx5icqh3P86FaHQ6cnPajXHx590B2D4/edit?usp=sharing
 * Ativ 7 - https://github.com/nuneszk/atividade7-kotlin/wiki
 * Ativ 8 - https://docs.google.com/document/d/1rSyCFDdxDugYKhNiLKwYFcOQxNCKlhPvOGLVrdfAoB4/edit?usp=sharing
-* ativ 9 - https://docs.google.com/document/d/1in_5_Iw7tqWI3vSEgJmt8vxUPSwfEgKOPFCkz8z8sZA/edit?usp=sharing
+* ativ 9 -
 * Ativ 10 - https://github.com/nuneszk/ativ-10/wiki
 
 
