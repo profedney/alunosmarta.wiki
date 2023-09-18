@@ -175,7 +175,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 
 
 * Ativ 1 - Escalonamento Privilégios link: https://docs.google.com/document/d/1TwmlahrGzDKZdfEkeqRGukFhvGi6Qf3Z6xm24ZY0Y8A/edit?usp=sharing 
-* Ativ 2 -
+* Ativ 2 - https://github.com/sraneb/caderno/wiki
 * Ativ 3 - 
 * Ativ 4 -  TCC - OK
 * Ativ 5 - 
