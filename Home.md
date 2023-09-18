@@ -49,8 +49,7 @@
 * Ativ 7 - https://github.com/Dudunoxus/calculadoraKotlin/wiki
 * Ativ 8 - https://docs.google.com/document/d/1mezhqKw-FqIW5HeUdQXKCJdGDbFJJNIUydWJiZGKdSM/edit?usp=sharing
 * Ativ 9 -
-* Ativ 10 - https://github.com/Dudunoxus/DiaDaSemanaKotlin.wiki.git
-
+* Ativ 10 - https://github.com/Dudunoxus/DiaDaSemanaKotlin/wiki/Dia-Semanal
 
 ### Felipe A
 
