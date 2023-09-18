@@ -14,8 +14,8 @@
 * Ativ 7 - programa somador kotlin - https://github.com/profedney/cadernojava/blob/main/soma.kt
 * Ativ 8 - Questões Info Seg
 * Ativ 9 - Questões SQLite
-* Ativ 10 - Kotlin If Else When - https://github.com/profedney/cadernojava/blob/main/qualdiadasemana.kt
-*
+* Ativ 10 - Kotlin If Else When - código: https://github.com/profedney/cadernojava/blob/main/qualdiadasemana.kt caderno kotlin: 
+
  
 
 
