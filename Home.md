@@ -77,6 +77,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 7 - https://github.com/notehg/caderno-kotlin_Java/wiki/Soma-Kotlin
 * Ativ 8 - https://1drv.ms/w/s!Ajn3uw-eH_mkhW8rLEj-hln3yUi_?e=y3wEaV
 * Ativ 9 - https://1drv.ms/w/s!Ajn3uw-eH_mkhXMLzjgU-wzAsE0f?e=lfzV0C
+* Ativ 10 - https://github.com/notehg/caderno-kotlin_Java/wiki/days-of-the-week
 
 ### Fernando
 
