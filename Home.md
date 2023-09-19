@@ -70,7 +70,7 @@
 
 * Ativ 1 - Escalonamento Privilégios
 Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
-* Ativ 2 - Olá Mundo em variáveis kotlin:https://github.com/notehg/caderno-kotlin_Java/wiki/Hello-Word-and-var
+* Ativ 2 - Olá Mundo em variáveis kotlin:https://github.com/notehg/caderno-kotlin_Java/wiki/Kotlin
 * Ativ 3 - Olá Mundo em variáveis java:https://github.com/notehg/caderno-kotlin_Java/wiki/Hello-Word-and-var%E2%80%90%E2%80%90Java
 * Ativ 4 -  TCC - OK
 * Ativ 5 - Android ola mundo - ok
