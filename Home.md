@@ -37,6 +37,7 @@
 * Ativ 8 - https://docs.google.com/document/d/1pXNhoqnACUeBnL8h7_qUL-vJnOng5D5EOvP0nWMXEnY/edit?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/1U0LBj9dsvxok5j-jCz_yfo4zF9nnw6OYZ-jRj6QTALk/edit?usp=sharing
 * Ativ 10 - https://github.com/AlissonED/Caderno_Kotlin-Java/wiki/Tutorial-Kotlin
+*Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 
 ### Eduardo
 
@@ -50,7 +51,7 @@
 * Ativ 8 - https://docs.google.com/document/d/1mezhqKw-FqIW5HeUdQXKCJdGDbFJJNIUydWJiZGKdSM/edit?usp=sharing
 * Ativ 9 -
 * Ativ 10 - https://github.com/Dudunoxus/DiaDaSemanaKotlin/wiki/Dia-Semanal
-
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 ### Felipe A
 
 * Ativ 1 - Escalonamento Privilégios - ok
@@ -63,6 +64,7 @@
 * Ativ 8 - https://docs.google.com/document/d/19rdOWIh0zzFKHEg3btnMfBfPd9WYC05dvPShoDZgO4g/edit?usp=drivesdk
 * Ativ 9 - https://docs.google.com/document/d/115K4GKEuxLdU-o2EgbLnOt-ZyOg31vydY0CZeLQT3oI/edit?usp=sharing
 * Ativ 10 - https://github.com/Jamestyb/Caderno_kotlin_java/wiki/Atividade-10
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 
 
 
@@ -78,6 +80,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 8 - https://1drv.ms/w/s!Ajn3uw-eH_mkhW8rLEj-hln3yUi_?e=y3wEaV
 * Ativ 9 - https://1drv.ms/w/s!Ajn3uw-eH_mkhXMLzjgU-wzAsE0f?e=lfzV0C
 * Ativ 10 - https://github.com/notehg/caderno-kotlin_Java/wiki/days-of-the-week
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 
 ### Fernando
 
@@ -98,6 +101,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 6 - https://seducsp-my.sharepoint.com/:w:/g/personal/00001096458214sp_aluno_educacao_sp_gov_br/EW5cC2Y2sEpEqj12Fr7Tf30BqEBj-EKLzh4-Plk2jBhZ8w?e=xr3jYT
 * Ativ 7 - https://github.com/Atiriasugar/atv7-kotlin.wiki.git
 * Ativ 10 - https://github.com/Atiriasugar/DiaDaSemanaKotlin/wiki
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 
 
 
@@ -106,6 +110,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 -
 * Ativ 3 - 
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 
 
 
@@ -129,6 +134,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 8 - https://docs.google.com/document/d/1S151BG47nYUxg9mUImGIgDNmy8qaKKkrA29FvjDce7A/edit?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/17D2CIfGcgX4gM94A0MSd1V0NQZpEOV61i9csJEQq5_g/edit?usp=sharing
 * Ativ 10- https://github.com/kaiqueee777/atv.10/wiki
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 
 ### Lucas
 
@@ -140,7 +146,10 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 6 - 
 * Ativ 7 -
 * Ativ 8 - https://docs.google.com/document/d/1LuhHJxWU7gjMsHX8sT-6HbfwAx-F9LKSUtnVgre3yhU/edit?usp=sharing 
- 
+* Ativ 9 -
+* Ativ 10 -
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+
 
 
 ### Marcos A
@@ -155,6 +164,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 8 - Questões: https://docs.google.com/document/d/1qPkw8ga2UxoQ9Zvw8AQv0syftuFABSqnVsZB6_OArT8/edit?usp=sharing
 * Ativ 9 - Persistência dados mobile: https://docs.google.com/document/d/1OxHpL7sEngnDLwXrpNsOYeyIvuRd3_x-r5Pj0O5mMJg/edit?usp=sharing
 * Ativ 10 - Dias da semana com kotlin: https://github.com/maninhomarcos/cadernoKotlin_java/wiki/dias-da-semana-com-kotlin
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 
 
 ### Mickael
@@ -167,6 +177,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 6 - 
 * Ativ 7 - 
 * Ativ 8 - https://docs.google.com/document/d/1LmF6z6jyreOfIOEd0LgC1sKcEkudRXuLslyIDalBMrc/edit?usp=sharing
+* Ativ 9 -
+* Ativ 10 -
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 
 **Rafael P.**
 
@@ -175,6 +188,12 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 3 - https://github.com/Zhunteer2/Caderno_kotlin_e_java/wiki
 * Ativ 4 -  TCC - OK
 * Ativ 5 - 
+* Ativ 6 -
+* Ativ 7 -
+* Ativ 8 -
+* Ativ 9 -
+* Ativ 10 -
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 
 ### Ramon
 
@@ -185,6 +204,10 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 5 - 
 * Ativ 6 - https://docs.google.com/document/d/1M2MM6uc-_O8LhByrqXlUv1Hcas02zzV_EUobmaBDSCY/edit
 * Atvi 8 - https://docs.google.com/document/d/1ym793eC3BRwm0dPDl4Quy7uwPb86PLK9uP91FbuVrwo/edit?usp=sharing
+* Ativ 9 -
+* Ativ 10 -
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+
 ### Ruan
 
 
@@ -209,6 +232,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 6 - https://docs.google.com/document/d/1R10jnmwroNaN4-4VLUqMSDl55f34iukPbqQLwkvnQuQ/edit?usp=sharing
 * Ativ 7 -
 * Ativ 8 - https://docs.google.com/document/d/1C2QxxuaAx2WkbTrB9CRIM_u-yE3F_VMI6yJH6RtbCTU/edit?usp=sharing
+* Ativ 9 -
+* Ativ 10 -
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 
 
 ### Victor
@@ -256,6 +282,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 8 - https://docs.google.com/document/d/1rSyCFDdxDugYKhNiLKwYFcOQxNCKlhPvOGLVrdfAoB4/edit?usp=sharing
 * ativ 9 -
 * Ativ 10 - https://github.com/nuneszk/ativ-10/wiki
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 
 
 
