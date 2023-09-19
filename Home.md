@@ -15,7 +15,7 @@
 * Ativ 8 - Questões Info Seg
 * Ativ 9 - Questões SQLite
 * Ativ 10 - Kotlin If Else When - código: https://github.com/profedney/cadernojava/blob/main/qualdiadasemana.kt caderno kotlin: https://github.com/profedney/cadernojava/wiki 
-
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
  
 
 
