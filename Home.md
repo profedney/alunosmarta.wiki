@@ -16,6 +16,7 @@
 * Ativ 9 - Questões SQLite
 * Ativ 10 - Kotlin If Else When - código: https://github.com/profedney/cadernojava/blob/main/qualdiadasemana.kt caderno kotlin: https://github.com/profedney/cadernojava/wiki 
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista
  
 
 
@@ -37,7 +38,8 @@
 * Ativ 8 - https://docs.google.com/document/d/1pXNhoqnACUeBnL8h7_qUL-vJnOng5D5EOvP0nWMXEnY/edit?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/1U0LBj9dsvxok5j-jCz_yfo4zF9nnw6OYZ-jRj6QTALk/edit?usp=sharing
 * Ativ 10 - https://github.com/AlissonED/Caderno_Kotlin-Java/wiki/Tutorial-Kotlin
-*Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
 
 ### Eduardo
 
@@ -52,6 +54,9 @@
 * Ativ 9 -
 * Ativ 10 - https://github.com/Dudunoxus/DiaDaSemanaKotlin/wiki/Dia-Semanal
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 ### Felipe A
 
 * Ativ 1 - Escalonamento Privilégios - ok
@@ -65,6 +70,9 @@
 * Ativ 9 - https://docs.google.com/document/d/115K4GKEuxLdU-o2EgbLnOt-ZyOg31vydY0CZeLQT3oI/edit?usp=sharing
 * Ativ 10 - https://github.com/Jamestyb/Caderno_kotlin_java/wiki/Atividade-10
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 
 
 
@@ -81,6 +89,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 9 - https://1drv.ms/w/s!Ajn3uw-eH_mkhXMLzjgU-wzAsE0f?e=lfzV0C
 * Ativ 10 - https://github.com/notehg/caderno-kotlin_Java/wiki/days-of-the-week
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 
 ### Fernando
 
@@ -94,6 +105,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * ATIV 8 - https://seducsp-my.sharepoint.com/:w:/g/personal/00001086080890sp_aluno_educacao_sp_gov_br/ES_LJJ1pV0RIg64uVc9m7sgBc8S-k9w90uB6giuXMTqrcg?e=iQjtka
 * Ativ 9 -
 * Ativ 10 - https://github.com/xX4KZXx/li-o-da-semana-l-/wiki
+* Ativ 12 - Prova Paulista - ok
+
+
 
 ### Gabriela
 
@@ -106,6 +120,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 7 - https://github.com/Atiriasugar/atv7-kotlin.wiki.git
 * Ativ 10 - https://github.com/Atiriasugar/DiaDaSemanaKotlin/wiki
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 
 
 
@@ -115,6 +132,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 2 -
 * Ativ 3 - 
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 
 
 
@@ -139,6 +159,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 9 - https://docs.google.com/document/d/17D2CIfGcgX4gM94A0MSd1V0NQZpEOV61i9csJEQq5_g/edit?usp=sharing
 * Ativ 10- https://github.com/kaiqueee777/atv.10/wiki
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 
 ### Lucas
 
@@ -153,6 +176,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 9 -
 * Ativ 10 -
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 
 
 
@@ -169,6 +195,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 9 - Persistência dados mobile: https://docs.google.com/document/d/1OxHpL7sEngnDLwXrpNsOYeyIvuRd3_x-r5Pj0O5mMJg/edit?usp=sharing
 * Ativ 10 - Dias da semana com kotlin: https://github.com/maninhomarcos/cadernoKotlin_java/wiki/dias-da-semana-com-kotlin
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 
 
 ### Mickael
@@ -184,6 +213,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 9 -
 * Ativ 10 -
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 
 **Rafael P.**
 
@@ -198,6 +230,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 9 -
 * Ativ 10 -
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 
 ### Ramon
 
@@ -211,6 +246,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 9 -
 * Ativ 10 -
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 
 ### Ruan
 
@@ -225,6 +263,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 8 - https://docs.google.com/document/d/1inJwllaUJ58m9DKePQhPQJa6MTJOmG6lnjuE8nnGkds/edit?usp=sharing
 * Ativ 9- https://docs.google.com/document/d/1qJtu_xF9DJNfVGJBwoX9yTZyfKCFaSyJOpqpHKFeBFQ/edit?usp=sharing
 * Ativ 10 - https://github.com/sraneb/caderno/wiki/Tutorial:-Determinando-o-Dia-da-Semana-em-Kotlin
+* Ativ 12 - Prova Paulista - ok
+
+
 
 ### Taís
 
@@ -239,6 +280,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 9 -
 * Ativ 10 -
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 
 
 ### Victor
@@ -254,6 +298,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 9 - Persistência dados mobile: https://docs.google.com/document/d/10XlEX0MdeDSYrveB8VrB6rConRNhO4H-nWAgpAuk-G0/edit?usp=sharing
 * Ativ 10 - Dias da semana em Kotlin: https://github.com/GamerzinBR259/CadernoKotlin_Java/wiki/Dia-da-Semana-Kotlin
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 
 ### Victória
 
@@ -273,6 +320,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 8 - https://docs.google.com/document/d/1ARvJYebWxAhLD99mBd3PICxH8C8jgEMux6huzcLtjz4/edit?usp=sharing
 * Ativ 9 - https://docs.google.com/document/d/1P6PmOTk1zom2-7plnixoTzsD7_jAPSDlxgU-wloldRs/edit
 * Ativ 10- https://github.com/viniciuscanat/atividade-nova/wiki
+* Ativ 12 - Prova Paulista - ok
+
+
 
 ### Wendell
 
@@ -287,6 +337,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * ativ 9 - https://docs.google.com/document/d/1in_5_Iw7tqWI3vSEgJmt8vxUPSwfEgKOPFCkz8z8sZA/edit?usp=sharing
 * Ativ 10 - https://github.com/nuneszk/ativ-10/wiki
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
+* Ativ 12 - Prova Paulista - ok
+
+
 
 
 
