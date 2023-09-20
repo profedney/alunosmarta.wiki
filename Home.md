@@ -85,7 +85,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 ### Fernando
 
 * Ativ 1 - Escalonamento Privilégios
-* Ativ 2 -
+* Ativ 2 - https://github.com/xX4KZXx/ola-mundo-/wiki
 * Ativ 3 - 
 * Ativ 4 -  TCC - OK
 * Ativ 5 -  Android ola mundo - ok
