@@ -90,7 +90,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 4 -  TCC - OK
 * Ativ 5 -  Android ola mundo - ok
 * Ativ 6 - https://seducsp-my.sharepoint.com/:w:/g/personal/00001086080890sp_aluno_educacao_sp_gov_br/Ec5qZAuKTdhNvwI-IXxWvPkBtYCHQEvNcLK2A60eoBUWkg?e=0MIEYO
+* Ativ 7 - 
 * ATIV 8 - https://seducsp-my.sharepoint.com/:w:/g/personal/00001086080890sp_aluno_educacao_sp_gov_br/ES_LJJ1pV0RIg64uVc9m7sgBc8S-k9w90uB6giuXMTqrcg?e=iQjtka
+* Ativ 9 - 
 
 ### Gabriela
 
