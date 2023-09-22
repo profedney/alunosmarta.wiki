@@ -134,6 +134,9 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 4 - TCC - OK
 * ativ 5 - 
 * ativ 6 -https://docs.google.com/document/d/1u-PsFRkGL7WfJQSG5chF3KqjeIi9VzqDr8juA08Y3UM/edit?usp=sharing
+* ativ 8 -https://docs.google.com/document/d/144Ou-Pld6xLib3aPGrPnxACFxyOzA5uFhUVpPAh4Cok/edit?usp=sharing
+* ativ 9 - 
+* ativ 10 -
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
 
