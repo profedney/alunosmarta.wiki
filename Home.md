@@ -131,6 +131,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 1 - Escalonamento Privilégios
 * Ativ 2 -
 * Ativ 3 - 
+* Ativ 4 - TCC - OK
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
 
