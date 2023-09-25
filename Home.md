@@ -232,7 +232,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 5 - 
 * Ativ 6 -https://drive.google.com/file/d/18-TnOGVvyg99Hs5qbZOkRyLNw96-ud4i/view?usp=sharing
 * Ativ 7 -
-* Ativ 8 -
+* Ativ 8 -https://docs.google.com/document/d/1BSYFDl80Q2GhMl5OpwenS9nwF6aHX3xd/edit?usp=sharing&ouid=105231362367950669673&rtpof=true&sd=true
 * Ativ 9 -
 * Ativ 10 -
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
