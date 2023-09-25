@@ -324,7 +324,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
 * Ativ 13 - Prova Paulista 2 - ok
-
+* Ativ 14 - Questões Sobre Sensores: https://docs.google.com/document/d/1i1pSocxlRM2dh-_LVTRTRdM4ULgf7zCJ-AtVoaaWc3E/edit?usp=sharing
 
 
 ### Victória
