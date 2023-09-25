@@ -17,6 +17,8 @@
 * Ativ 10 - Kotlin If Else When - código: https://github.com/profedney/cadernojava/blob/main/qualdiadasemana.kt caderno kotlin: https://github.com/profedney/cadernojava/wiki 
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista
+* Ativ 13 - Prova Paulista 2 - ok
+* Ativ 14 - Questões portal sequencial 
  
 
 
@@ -40,6 +42,7 @@
 * Ativ 10 - https://github.com/AlissonED/Caderno_Kotlin-Java/wiki/Tutorial-Kotlin
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 ### Eduardo
 
@@ -55,6 +58,7 @@
 * Ativ 10 - https://github.com/Dudunoxus/DiaDaSemanaKotlin/wiki/Dia-Semanal
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 ### Felipe A
@@ -71,6 +75,7 @@
 * Ativ 10 - https://github.com/Jamestyb/Caderno_kotlin_java/wiki/Atividade-10
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -90,6 +95,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 10 - https://github.com/notehg/caderno-kotlin_Java/wiki/days-of-the-week
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -106,6 +112,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 9 -
 * Ativ 10 - https://github.com/xX4KZXx/li-o-da-semana-l-/wiki
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -121,6 +128,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 10 - https://github.com/Atiriasugar/DiaDaSemanaKotlin/wiki
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -139,6 +147,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * ativ 10 -
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -166,6 +175,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 10- https://github.com/kaiqueee777/atv.10/wiki
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -183,6 +193,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 10 -
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -202,6 +213,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 10 - Dias da semana com kotlin: https://github.com/maninhomarcos/cadernoKotlin_java/wiki/dias-da-semana-com-kotlin
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -220,6 +232,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 10 -
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -237,6 +250,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 10 -
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -253,6 +267,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 10 -https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -270,6 +285,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 9- https://docs.google.com/document/d/1qJtu_xF9DJNfVGJBwoX9yTZyfKCFaSyJOpqpHKFeBFQ/edit?usp=sharing
 * Ativ 10 - https://github.com/sraneb/caderno/wiki/Tutorial:-Determinando-o-Dia-da-Semana-em-Kotlin
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -287,6 +303,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 10 -
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -305,6 +322,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 10 - Dias da semana em Kotlin: https://github.com/GamerzinBR259/CadernoKotlin_Java/wiki/Dia-da-Semana-Kotlin
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -327,6 +345,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 9 - https://docs.google.com/document/d/1P6PmOTk1zom2-7plnixoTzsD7_jAPSDlxgU-wloldRs/edit
 * Ativ 10- https://github.com/viniciuscanat/atividade-nova/wiki
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
@@ -344,6 +363,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 10 - https://github.com/nuneszk/ativ-10/wiki
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
+* Ativ 13 - Prova Paulista 2 - ok
 
 
 
