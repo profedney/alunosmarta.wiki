@@ -184,7 +184,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 ### Lucas
 
 * Ativ 1 - Escalonamento Privilégios-https://docs.google.com/document/d/1vrITOXXLhcg-hc2xEC9KXk5F5h4aZbS_CGR3iw0VnNg/edit?usp=sharing
-* Ativ 2 -
+* Ativ 2 - https://docs.google.com/document/d/18UAchDUN9kLmYNxOwh06MzwUFl3hI_OFOi0_rP1tTrY/edit?usp=sharing
 * Ativ 3 - 
 * Ativ 4 - TCC- OK
 * Ativ 5 -
