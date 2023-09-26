@@ -226,7 +226,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 2 -Olá Mundo em variáveis kotlin:https://docs.google.com/document/d/1tOXWKeKNW4AHG5xyEiKCDaRiEsjEoq2HsgIic30QbhM/edit?https://docs.google.com/document/d/1tOXWKeKNW4AHG5xyEiKCDaRiEsjEoq2HsgIic30QbhM/edit?usp=sharing
 * Ativ 3 - -Olá Mundo em variáveis Java:https://docs.google.com/document/d/1tOXWKeKNW4AHG5xyEiKCDaRiEsjEoq2HsgIic30QbhM/edit?https://docs.google.com/document/d/1tOXWKeKNW4AHG5xyEiKCDaRiEsjEoq2HsgIic30QbhM/edit?usp=sharing
 * Ativ 4 -  TCC - OK
-* Ativ 5 - 
+* Ativ 5 - Android ola mundo- ok
 * Ativ 6 - 
 * Ativ 7 - 
 * Ativ 8 - https://docs.google.com/document/d/1LmF6z6jyreOfIOEd0LgC1sKcEkudRXuLslyIDalBMrc/edit?usp=sharing
