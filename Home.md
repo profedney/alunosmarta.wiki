@@ -132,7 +132,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
 * Ativ 13 - Prova Paulista 2 - ok
-
+* Ativ 14 - Sequencial - https://seducsp-my.sharepoint.com/:w:/g/personal/00001096458214sp_aluno_educacao_sp_gov_br/ETSpnkIK8WdMgp1adcpKZqABy56PmNPpitjWTagbym7LWA?e=rxSERk
 
 
 
