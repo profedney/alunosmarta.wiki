@@ -186,7 +186,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 1 - Escalonamento Privilégios-https://docs.google.com/document/d/1vrITOXXLhcg-hc2xEC9KXk5F5h4aZbS_CGR3iw0VnNg/edit?usp=sharing
 * Ativ 2 -
 * Ativ 3 - 
-* Ativ 4 - 
+* Ativ 4 - TCC- OK
 * Ativ 5 -
 * Ativ 6 - https://docs.google.com/document/d/1ZRSMIXQpZM3xn6zrKLkbBnJ7ntZrSMKs4z4G1Rc_tu4/edit?usp=sharing
 * Ativ 7 -
