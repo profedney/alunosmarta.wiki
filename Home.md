@@ -272,6 +272,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
 * Ativ 13 - Prova Paulista 2 - ok
+* ATIV 14 - https://docs.google.com/document/d/19lFoy04VYxF1vUDsZeXN3E2yBKvl9QIicxDwE2Mzv-A/edit?usp=sharing
 
 
 
