@@ -220,6 +220,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 12 - Prova Paulista - ok
 * Ativ 13 - Prova Paulista 2 - ok
 * Ativ 14 - Sensores: https://docs.google.com/document/d/1X9pxpTG_iO3iCY6xfm0tsZJCXhJMbJr_9HQtSCQ2la4/edit?usp=sharing
+* Ativ 15 - Variáveis: https://github.com/maninhomarcos/cadernoKotlin_java/wiki/fun%C3%A7%C3%B5es_kotlin
 
 
 
