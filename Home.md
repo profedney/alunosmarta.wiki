@@ -139,7 +139,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 ### Izabella
 
 * Ativ 1 - Escalonamento Privilégios https://docs.google.com/document/d/1ZO5-D9dhktfFc6ZxxakZcNF3shnRUN-ztSkzv9adl5s/edit?usp=sharing
-* Ativ 2 -
+* Ativ 2 - https://docs.google.com/document/d/1dOFyWJq8nCqI83UeJ64JxJYNE75opOoiI5Jr4dvH3dE/edit?usp=sharing
 * Ativ 3 - https://docs.google.com/document/d/1qWNb1TF3QgaZ-4RCBwxBsosTM6rwEMy80D6aWs6DTiU/edit?usp=sharing
 * Ativ 4 - TCC - OK
 * ativ 5 - 
