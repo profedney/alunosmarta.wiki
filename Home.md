@@ -60,6 +60,8 @@
 * Ativ 11 - https://docs.google.com/document/d/1FKRqzHugI8qWlVcN1aFasy1o9gE-wiP9M24epk56XT4/edit?usp=sharing
 * Ativ 12 - Prova Paulista - ok
 * Ativ 13 - Prova Paulista 2 - ok
+* Ativ 14 - 
+* Ativ 15 - https://github.com/Dudunoxus/RetornosKotlin/wiki
 
 
 ### Felipe A
