@@ -99,6 +99,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 12 - Prova Paulista - ok
 * Ativ 13 - Prova Paulista 2 - ok
 * Ativ 14 - https://1drv.ms/w/s!Ajn3uw-eH_mkiGy3WGrYFTrufGfX?e=lzZyen
+* Ativ 15 - https://github.com/notehg/caderno-kotlin_Java/wiki/fun%C3%A7%C3%B5es-Kotlin
 
 
 
