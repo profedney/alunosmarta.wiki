@@ -240,7 +240,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 
 **Rafael P.**
 
-* Ativ 1 - Escalonamento Privilégios
+* Ativ 1 - https://docs.google.com/document/d/16y3NxHPxzaQ7jLLRzGaSy7N757fop672/edit?usp=sharing&ouid=103190613914232211888&rtpof=true&sd=true
 * Ativ 2 - Hello World https://github.com/Zhunteer2/Caderno_kotlin_e_java/wiki
 * Ativ 3 - https://github.com/Zhunteer2/Caderno_kotlin_e_java/wiki
 * Ativ 4 -  TCC - OK
