@@ -335,7 +335,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 12 - Prova Paulista - ok
 * Ativ 13 - Prova Paulista 2 - ok
 * Ativ 14 - Questões Sobre Sensores: https://docs.google.com/document/d/1i1pSocxlRM2dh-_LVTRTRdM4ULgf7zCJ-AtVoaaWc3E/edit?usp=sharing
-
+* Ativ 15 - Funções Kotlin : https://github.com/GamerzinBR259/CadernoKotlin_Java/wiki/Fun%C3%A7%C3%B5es-Kotlin
 
 ### Victória
 
