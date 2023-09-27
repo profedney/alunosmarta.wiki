@@ -19,7 +19,7 @@
 * Ativ 12 - Prova Paulista
 * Ativ 13 - Prova Paulista 2 - ok
 * Ativ 14 - Questões Sensores
-* Ativ 15 - 
+* Ativ 15 - Funções Kotlin
  
 
 
