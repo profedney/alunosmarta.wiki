@@ -185,7 +185,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 12 - Prova Paulista - ok
 * Ativ 13 - Prova Paulista 2 - ok
 * Ativ 14 - https://docs.google.com/document/d/1TqRpJrnj1P684s4aICygEqZCh_I2XCZ9vHYRkJtf7cs/edit?usp=sharing
-
+* Ativ 16 - Arduino: https://1drv.ms/w/s!Ajn3uw-eH_mkiHAFYCHehNWdGgZ2?e=vAjUcb
 
 
 
