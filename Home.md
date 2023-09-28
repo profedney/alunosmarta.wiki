@@ -104,7 +104,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 13 - Prova Paulista 2 - ok
 * Ativ 14 - https://1drv.ms/w/s!Ajn3uw-eH_mkiGy3WGrYFTrufGfX?e=lzZyen
 * Ativ 15 - https://github.com/notehg/caderno-kotlin_Java/wiki/fun%C3%A7%C3%B5es-Kotlin
-
+* Ativ 16 - Arduino: https://1drv.ms/w/s!Ajn3uw-eH_mkiHAFYCHehNWdGgZ2?e=vAjUcb
 
 
 ### Fernando
@@ -226,7 +226,7 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 13 - Prova Paulista 2 - ok
 * Ativ 14 - Sensores: https://docs.google.com/document/d/1X9pxpTG_iO3iCY6xfm0tsZJCXhJMbJr_9HQtSCQ2la4/edit?usp=sharing
 * Ativ 15 - Variáveis: https://github.com/maninhomarcos/cadernoKotlin_java/wiki/fun%C3%A7%C3%B5es_kotlin
-
+* Ativ 16 - Arduino: https://1drv.ms/w/s!Ajn3uw-eH_mkiHAFYCHehNWdGgZ2?e=vAjUcb
 
 
 ### Mickael
@@ -337,6 +337,16 @@ Link:https://1drv.ms/w/s!Ajn3uw-eH_mkhT4L-SSbn7Svx0xR
 * Ativ 13 - Prova Paulista 2 - ok
 * Ativ 14 - Questões Sobre Sensores: https://docs.google.com/document/d/1i1pSocxlRM2dh-_LVTRTRdM4ULgf7zCJ-AtVoaaWc3E/edit?usp=sharing
 * Ativ 15 - Funções Kotlin : https://github.com/GamerzinBR259/CadernoKotlin_Java/wiki/Fun%C3%A7%C3%B5es-Kotlin
+* Ativ 16 - Arduino: https://1drv.ms/w/s!Ajn3uw-eH_mkiHAFYCHehNWdGgZ2?e=vAjUcb
+
+
+
+
+
+
+
+
+
 
 ### Victória
 
