@@ -48,7 +48,7 @@
 * Ativ 15 - https://github.com/AlissonED/Caderno_Kotlin-Java/wiki/Tutorial-Kotlin
 * Ativ Arduino - Repositório : https://github.com/AlissonED/Sistema_de_botoes 
 
-          Documentação : https://docs.google.com/document/d/1wmZGe0gqug0NXJdGtU-kXmqhMq1BTdRJKsC87HLPk-8/edit?usp=sharing
+Documentação : https://docs.google.com/document/d/1wmZGe0gqug0NXJdGtU-kXmqhMq1BTdRJKsC87HLPk-8/edit?usp=sharing
 
 ### Eduardo
 
