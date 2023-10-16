@@ -37,8 +37,8 @@
 
 ### Felipe S
 
-* Ativ 1 - https://1drv.ms/w/s!Ajn3uw-eH_mkihOXFnbnaQMVbr9_?e=Z47Inb
-* Ativ 2 - 
+* Ativ 1 - 
+* Ativ 2 - https://1drv.ms/w/s!Ajn3uw-eH_mkihOXFnbnaQMVbr9_?e=Z47Inb
 * Ativ 3 - 
 
 
@@ -91,8 +91,8 @@
 
 ### Marcos A
 
-* Ativ 1 - https://docs.google.com/document/d/1vUXmnMVVsJzhTkc0JFYOPZMAHofAWv1jDsHxa2ZbOJA/edit?usp=sharing
-* Ativ 2 - 
+* Ativ 1 - 
+* Ativ 2 - https://docs.google.com/document/d/1vUXmnMVVsJzhTkc0JFYOPZMAHofAWv1jDsHxa2ZbOJA/edit?usp=sharing
 * Ativ 3 - 
 
 
