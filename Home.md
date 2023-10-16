@@ -138,7 +138,7 @@
 ### Victor
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - Questões Sobre Segurança da Informação: https://docs.google.com/document/d/1VH9VpRJc5_OoQQb343eWdq8PtwA94rNqrox2GW78WUA/edit?usp=sharing
 * Ativ 3 - 
 
 
