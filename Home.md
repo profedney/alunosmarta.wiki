@@ -16,7 +16,7 @@
 ### Alisson
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1MBOmtDx6xb-i-3mbu8b0KWV8ZAhRShFqHqNvKbQ-CN8/edit?usp=sharing
 * Ativ 3 - 
 
 
