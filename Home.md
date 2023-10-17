@@ -75,7 +75,7 @@
 ### Kaique
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 -https://docs.google.com/document/d/19oMFwTKg0g3GCLFFC-g-6bqmcJPp6eWXLqoN7GC6uOY/edit?usp=sharing
 * Ativ 3 - 
 
 
