@@ -114,7 +114,7 @@
 ### Ramon
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1j1egvwjApZZm1ccH_iVynrzHGSEmJpGtOieuzB4961Q/edit?usp=sharing
 * Ativ 3 - 
 
 
