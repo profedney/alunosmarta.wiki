@@ -98,8 +98,8 @@
 
 ### Mickael
 
-* Ativ 1 - https://seducsp-my.sharepoint.com/:w:/g/personal/00001090950949sp_aluno_educacao_sp_gov_br/EWajmU16WzhOgKZ9DnkojVYBO-XM_sQKH84PzDE0-gDYRA?e=jBbzJB
-* Ativ 2 - 
+* Ativ 1 - 
+* Ativ 2 -  https://seducsp-my.sharepoint.com/:w:/g/personal/00001090950949sp_aluno_educacao_sp_gov_br/EWajmU16WzhOgKZ9DnkojVYBO-XM_sQKH84PzDE0-gDYRA?e=jBbzJB
 * Ativ 3 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EaiE19gJ7m1JoCaB-C1FOtcBfhEVV5cZKLlDpBtY1i9meQ?e=g2yVxp
 
 
