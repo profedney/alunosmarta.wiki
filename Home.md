@@ -160,6 +160,6 @@
 ### Wendell
 
 * Ativ 1 - 
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1VQ_umFNjnJgFjTMylgVRuM9VWvQl0teIpAH_uAzEktc/edit?usp=sharing
 * Ativ 3 - 
 
