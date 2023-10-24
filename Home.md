@@ -139,7 +139,7 @@
 
 * Ativ 1 - 
 * Ativ 2 - Questões Sobre Segurança da Informação: https://docs.google.com/document/d/1VH9VpRJc5_OoQQb343eWdq8PtwA94rNqrox2GW78WUA/edit?usp=sharing
-* Ativ 3 - 
+* Ativ 3 - Questões Sobre Segurança da Informação: https://docs.google.com/document/d/1JrFcRZrP_J4hlsZ0KJ_js5zbzqyYNrwMx72ocbpGQMQ/edit?usp=sharing
 
 
 ### Victória
