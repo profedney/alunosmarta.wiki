@@ -62,8 +62,9 @@
 ### Izabella
 
 * Ativ 1 - 
-* Ativ 2 - 
-* Ativ 3 - 
+* Ativ 2 - https://docs.google.com/document/d/1eg_hc1kVfVkx7rUxCpS7FPfqxKZCPNSYdDPGy5BP-Mw/edit?usp=sharing
+* Ativ 3 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EaiE19gJ7m1JoCaB-C1FOtcBfhEVV5cZKLlDpBtY1i9meQ?e=g2yVxp
+
 
 
 ### João
