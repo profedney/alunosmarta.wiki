@@ -96,6 +96,7 @@
 * Ativ 1 - 
 * Ativ 2 - https://docs.google.com/document/d/1vUXmnMVVsJzhTkc0JFYOPZMAHofAWv1jDsHxa2ZbOJA/edit?usp=sharing
 * Ativ 3 - https://docs.google.com/document/d/166U2OKTNDy1C63AuzqLg5KxDPyfyXaEVWD6w4Y0hOp0/edit?usp=sharing
+* Ativ 4 - https://docs.google.com/document/d/1L0tp0vuv4OaS7qktz4RxgmLtVsB8ui33/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
 
 
 ### Mickael
