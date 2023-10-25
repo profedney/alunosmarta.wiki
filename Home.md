@@ -76,7 +76,7 @@
 
 * Ativ 1 - 
 * Ativ 2 -https://docs.google.com/document/d/19oMFwTKg0g3GCLFFC-g-6bqmcJPp6eWXLqoN7GC6uOY/edit?usp=sharing
-* Ativ 3 - 
+* Ativ 3 -https://docs.google.com/document/d/175TEJyCbZNCBtgI8xKBCOFEbFG_vxj7T5C090MPJkOU/edit?usp=sharing
 
 
 
