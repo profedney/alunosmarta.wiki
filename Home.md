@@ -18,7 +18,7 @@
 * Ativ 1 - 
 * Ativ 2 - https://docs.google.com/document/d/1MBOmtDx6xb-i-3mbu8b0KWV8ZAhRShFqHqNvKbQ-CN8/edit?usp=sharing
 * Ativ 3 - https://docs.google.com/document/d/1t_qEe7G4j5dHV-aDYIOBHB8HpIPbgkq2o3kIRjXFq14/edit?usp=sharing
-
+* Ativ 4 - https://docs.google.com/document/d/1AnRq04vcNXIxI9DZeiMtbu1Lt5M35Pzg/edit?usp=drive_link&ouid=100899174816354374246&rtpof=true&sd=true
 
 ### Eduardo
 
