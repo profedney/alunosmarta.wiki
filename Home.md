@@ -5,7 +5,7 @@
 * **MODELO TRABALHO ACADEMICO ABNT:** https://docs.google.com/document/d/1umzM8mJuzA6-DXhwddaJCQIK3p7iq7VQyBqtkxi2NN4/edit?usp=sharing
 * Repositório github:  [github.com/profedney](github.com/profedney)
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - 
 * Ativ 3 - 
 
@@ -15,21 +15,21 @@
 
 ### Alisson
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - https://docs.google.com/document/d/1MBOmtDx6xb-i-3mbu8b0KWV8ZAhRShFqHqNvKbQ-CN8/edit?usp=sharing
 * Ativ 3 - https://docs.google.com/document/d/1t_qEe7G4j5dHV-aDYIOBHB8HpIPbgkq2o3kIRjXFq14/edit?usp=sharing
 * Ativ 4 - https://docs.google.com/document/d/1AnRq04vcNXIxI9DZeiMtbu1Lt5M35Pzg/edit?usp=drive_link&ouid=100899174816354374246&rtpof=true&sd=true
 
 ### Eduardo
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - 
 * Ativ 3 - https://docs.google.com/document/d/1v0U23HUjHwiPAq4hBIqAb0OCcsCRvveHVqKckqD7tYA/edit?usp=sharing
 
 
 ### Felipe A
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - 
 * Ativ 3 - 
 
@@ -37,7 +37,7 @@
 
 ### Felipe S
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - https://1drv.ms/w/s!Ajn3uw-eH_mkihOXFnbnaQMVbr9_?e=Z47Inb
 * Ativ 3 - https://1drv.ms/w/s!Ajn3uw-eH_mkiiNPcso7M5-PPvca?e=Lt96D2
 * Ativ 4 - https://1drv.ms/w/s!Ajn3uw-eH_mkiidD1J0unkOpu2kc?e=uSjCWV
@@ -45,7 +45,7 @@
 
 ### Fernando
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - 
 * Ativ 3 - 
 
@@ -53,7 +53,7 @@
 
 ### Gabriela
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - 
 * Ativ 3 - 
 
@@ -76,7 +76,7 @@
 
 ### Kaique
 
-* Ativ 1 -Ok
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 -https://docs.google.com/document/d/19oMFwTKg0g3GCLFFC-g-6bqmcJPp6eWXLqoN7GC6uOY/edit?usp=sharing
 * Ativ 3 -https://docs.google.com/document/d/175TEJyCbZNCBtgI8xKBCOFEbFG_vxj7T5C090MPJkOU/edit?usp=sharing
 * Ativ 4 -https://docs.google.com/document/d/1Ou_CzR1YZ__81EXwnnVtIzlqO8Abjt3_1AbXRpcOHJI/edit?usp=sharing
@@ -85,7 +85,7 @@
 
 ### Lucas
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - 
 * Ativ 3 - 
 
@@ -94,7 +94,7 @@
 
 ### Marcos A
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - https://docs.google.com/document/d/1vUXmnMVVsJzhTkc0JFYOPZMAHofAWv1jDsHxa2ZbOJA/edit?usp=sharing
 * Ativ 3 - https://docs.google.com/document/d/166U2OKTNDy1C63AuzqLg5KxDPyfyXaEVWD6w4Y0hOp0/edit?usp=sharing
 * Ativ 4 - https://docs.google.com/document/d/1L0tp0vuv4OaS7qktz4RxgmLtVsB8ui33/edit?usp=sharing&ouid=109291118717307514655&rtpof=true&sd=true
@@ -102,7 +102,7 @@
 
 ### Mickael
 
-* Ativ 1 - ok
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 -  https://seducsp-my.sharepoint.com/:w:/g/personal/00001090950949sp_aluno_educacao_sp_gov_br/EWajmU16WzhOgKZ9DnkojVYBO-XM_sQKH84PzDE0-gDYRA?e=jBbzJB
 * Ativ 3 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EaiE19gJ7m1JoCaB-C1FOtcBfhEVV5cZKLlDpBtY1i9meQ?e=g2yVxp
 
@@ -117,7 +117,7 @@
 
 ### Ramon
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - https://docs.google.com/document/d/1j1egvwjApZZm1ccH_iVynrzHGSEmJpGtOieuzB4961Q/edit?usp=sharing
 * Ativ 3 - 
 
@@ -126,7 +126,7 @@
 ### Ruan
 
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - 
 * Ativ 3 - 
 
@@ -134,14 +134,14 @@
 
 ### Taís
 
-* Ativ 1 - ok
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - https://docs.google.com/document/d/1Ny47BnhJo5U_W2JcgHUf11LQWoDG3Gk7DwQAyAMKHj0/edit?usp=drivesdk
 * Ativ 3 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EaiE19gJ7m1JoCaB-C1FOtcBfhEVV5cZKLlDpBtY1i9meQ?e=g2yVxp
 
 
 ### Victor
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK 
 * Ativ 2 - Questões Sobre Segurança da Informação: https://docs.google.com/document/d/1VH9VpRJc5_OoQQb343eWdq8PtwA94rNqrox2GW78WUA/edit?usp=sharing
 * Ativ 3 - Questões Sobre Segurança da Informação: https://docs.google.com/document/d/1JrFcRZrP_J4hlsZ0KJ_js5zbzqyYNrwMx72ocbpGQMQ/edit?usp=sharing
 * Ativ 4 - Estudo Dirigido: https://docs.google.com/document/d/1nhZAc3jrm2yNr8RcTmjpus-oqphoMlrXsGccH86QRFI/edit?usp=sharing
@@ -155,7 +155,7 @@
 
 ### Vinicius
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - 
 * Ativ 3 - i
 
