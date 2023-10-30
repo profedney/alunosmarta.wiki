@@ -146,6 +146,8 @@
 * Ativ 2 - Questões Sobre Segurança da Informação: https://docs.google.com/document/d/1VH9VpRJc5_OoQQb343eWdq8PtwA94rNqrox2GW78WUA/edit?usp=sharing
 * Ativ 3 - Questões Sobre Segurança da Informação: https://docs.google.com/document/d/1JrFcRZrP_J4hlsZ0KJ_js5zbzqyYNrwMx72ocbpGQMQ/edit?usp=sharing
 * Ativ 4 - Estudo Dirigido: https://docs.google.com/document/d/1nhZAc3jrm2yNr8RcTmjpus-oqphoMlrXsGccH86QRFI/edit?usp=sharing
+* Ativ 5 - https://docs.google.com/document/d/1pHYgsTYFfz73FZqrh2MQw4PRDqKdhVpSVEi9SR8tJjM/edit?usp=sharing
+
 
 ### Victória
 
