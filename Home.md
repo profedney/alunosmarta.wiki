@@ -109,7 +109,7 @@
 
 ### Rafael
 
-* Ativ 1 - 
+* Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - 
 * Ativ 3 - 
 
