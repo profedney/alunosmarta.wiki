@@ -33,7 +33,7 @@
 ### Felipe A
 
 * Ativ 1 - Montagem prática alimentando protoboard - OK
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1Xl6c1LYGmkMEFP5JbLQNVQt05ayPW3wXASpGcZ_rvzw/edit?usp=sharing
 * Ativ 3 - 
 
 
