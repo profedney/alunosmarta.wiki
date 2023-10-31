@@ -94,7 +94,7 @@
 * Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - https://docs.google.com/document/d/1lBqwCnhWBaZ4ETOW-3BalpGn0U-XZHB75BQ39_9uM48/edit?usp=sharing
 * Ativ 3 - https://docs.google.com/document/d/1iwDdrIdhFVFKIZKHRLXqVloVBVtYa4uKftORzJWfkVw/edit?usp=sharing
-
+* Ativ 4 - https://docs.google.com/document/d/1NdXI7W6xBPPFDKszKDYk5kP5vE5T9wXUGt29-to4E78/edit?usp=sharing
 
 
 
@@ -144,7 +144,7 @@
 * Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - https://docs.google.com/document/d/1Ny47BnhJo5U_W2JcgHUf11LQWoDG3Gk7DwQAyAMKHj0/edit?usp=drivesdk
 * Ativ 3 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EaiE19gJ7m1JoCaB-C1FOtcBfhEVV5cZKLlDpBtY1i9meQ?e=g2yVxp
-
+* Ativ 4 - https://docs.google.com/document/d/1yKp4XsE-9pa2by-32gf48Veo_lKjhhRAB6oxxOtDMLg/edit?usp=sharing
 
 ### Victor
 
