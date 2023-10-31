@@ -90,7 +90,7 @@
 ### Lucas
 
 * Ativ 1 - Montagem prática alimentando protoboard - OK
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1lBqwCnhWBaZ4ETOW-3BalpGn0U-XZHB75BQ39_9uM48/edit?usp=sharing
 * Ativ 3 - 
 
 
