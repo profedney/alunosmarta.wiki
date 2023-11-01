@@ -116,11 +116,11 @@
 
 ### Rafael
 
-* Ativ 1 - Montagem prática alimentando protoboard - OK
-* Ativ 2 - https://docs.google.com/document/d/1ysXWcMoOVGMRlR84YglePydkiwNWGf3k/edit?usp=drive_link&ouid=105231362367950669673&rtpof=true&sd=true
-* Ativ 3 - https://docs.google.com/document/d/14SswpsiLWo4Xg1TFaT3ejxu7m5P4Glvu/edit?usp=drive_link&ouid=105231362367950669673&rtpof=true&sd=true
-* Ativ 4 - https://docs.google.com/document/d/11CdzeGOz_GNYtZ2TTOJp7yk-9ITiWWhk/edit?usp=drive_link&ouid=105231362367950669673&rtpof=true&sd=true
-* Ativ 5 - https://docs.google.com/document/d/1bLaEp7h7Xn85jdVhX64gwRAeh8K6jpkr/edit?usp=drive_link&ouid=105231362367950669673&rtpof=true&sd=true
+* Ativ 1 -Montagem prática alimentando protoboard - OK
+* Ativ 2 -https://docs.google.com/document/d/1ysXWcMoOVGMRlR84YglePydkiwNWGf3k/edit?usp=drive_link&ouid=105231362367950669673&rtpof=true&sd=true
+* Ativ 3 -https://docs.google.com/document/d/14SswpsiLWo4Xg1TFaT3ejxu7m5P4Glvu/edit?usp=drive_link&ouid=105231362367950669673&rtpof=true&sd=true
+* Ativ 4 -https://docs.google.com/document/d/11CdzeGOz_GNYtZ2TTOJp7yk-9ITiWWhk/edit?usp=drive_link&ouid=105231362367950669673&rtpof=true&sd=true
+* Ativ 5 -https://docs.google.com/document/d/1bLaEp7h7Xn85jdVhX64gwRAeh8K6jpkr/edit?usp=drive_link&ouid=105231362367950669673&rtpof=true&sd=true
 
 ### Ramon
 
