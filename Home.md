@@ -61,6 +61,8 @@
 * Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - 
 * Ativ 3 - https://docs.google.com/document/d/1Rt2D6xvP49VZVwiEZRHl_L0lUsR8vawgKahL9-rUdcQ/edit?usp=sharing
+* Ativ 4 - 
+* Ativ 5 - https://seducsp-my.sharepoint.com/:w:/g/personal/00001096458214sp_aluno_educacao_sp_gov_br/ERSSvnfA4mpJjdyIUW18gogB_XjVMnPCUj3tRikaworfwA?e=GcPfE7
 
 
 
