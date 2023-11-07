@@ -170,6 +170,7 @@
 * Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - 
 * Ativ 3 - i
+* Ativ 4 - https://docs.google.com/document/d/1PyLhKDQlxOig2MIKDLL8SlKH3evs8EolPATr3CYg5bw/edit?usp=sharing
 * Ativ 5 - https://docs.google.com/document/d/1elIykdGEq1ceZ1-i-Gycp1FfAwnxOALgJDfB4LosZPQ/edit?usp=sharing
 
 
