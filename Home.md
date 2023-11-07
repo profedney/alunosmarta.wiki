@@ -53,7 +53,7 @@
 * Ativ 1 - Montagem prática alimentando protoboard - OK
 * Ativ 2 - 
 * Ativ 3 - 
-
+* Ativ 4 - https://docs.google.com/document/d/1_o22rYR2QjoAQPfc1IVb8-qfZaTVyc-h-1zwGx7_i-o/edit?usp=sharing
 
 
 ### Gabriela
