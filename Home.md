@@ -21,56 +21,46 @@
 
 ### Eduardo
 
-* Ativ 1 - Montagem prática alimentando protoboard - OK
+* Ativ 1 - 
 * Ativ 2 - 
-* Ativ 3 - https://docs.google.com/document/d/1v0U23HUjHwiPAq4hBIqAb0OCcsCRvveHVqKckqD7tYA/edit?usp=sharing
-* Ativ 4 - https://docs.google.com/document/d/1-inPyCqRRg3MXK0aRfPubHPYQPakPuptBs9CweYXS0E/edit?usp=sharing
-* Ativ 5 - https://docs.google.com/document/d/1O2cruD6DmZU5maUI20oqTB2rEmtHRDpjg-L_iOv5SMY/edit?usp=sharing
+* Ativ 3 - 
 
 
 ### Felipe A
 
-* Ativ 1 - Montagem prática alimentando protoboard - OK
-* Ativ 2 - https://docs.google.com/document/d/1Xl6c1LYGmkMEFP5JbLQNVQt05ayPW3wXASpGcZ_rvzw/edit?usp=sharing
-* Ativ 3 - https://docs.google.com/document/d/1E85XkmM87-BKhwol6tWy63jDDXqOJxYrvj6MZZAxaCw/edit?usp=sharing
-* Ativ 4 - https://docs.google.com/document/d/1PjYt5LcB53eLxkTdViZvRkGvoMjl-_na2TSW1vthpjs/edit?usp=sharing
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
 
 
 
 ### Felipe S
 
-* Ativ 1 - Montagem prática alimentando protoboard - OK
-* Ativ 2 - https://1drv.ms/w/s!Ajn3uw-eH_mkihOXFnbnaQMVbr9_?e=Z47Inb
-* Ativ 3 - https://1drv.ms/w/s!Ajn3uw-eH_mkiiNPcso7M5-PPvca?e=Lt96D2
-* Ativ 4 - https://1drv.ms/w/s!Ajn3uw-eH_mkiidD1J0unkOpu2kc?e=uSjCWV
-* Ativ 5 - https://seducsp-my.sharepoint.com/:w:/g/personal/00001092269460sp_aluno_educacao_sp_gov_br/Ea-T0tqmD35HgoFFS_qcR4YBdBGrkKKDKExdAJZVgtrU6g?e=hsNR8D
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
 
 
 ### Fernando
 
-* Ativ 1 - Montagem prática alimentando protoboard - OK
+* Ativ 1 - 
 * Ativ 2 - 
-* Ativ 3 - https://docs.google.com/document/d/1htDZbozqFQMH89hMcVB2AtdGRdmKfRZJcUN0mA5fxDo/edit?usp=sharing
-* Ativ 4 - https://docs.google.com/document/d/1_o22rYR2QjoAQPfc1IVb8-qfZaTVyc-h-1zwGx7_i-o/edit?usp=sharing
+* Ativ 3 - 
 
 
 ### Gabriela
 
-* Ativ 1 - Montagem prática alimentando protoboard - OK
+* Ativ 1 - 
 * Ativ 2 - 
-* Ativ 3 - https://docs.google.com/document/d/1Rt2D6xvP49VZVwiEZRHl_L0lUsR8vawgKahL9-rUdcQ/edit?usp=sharing
-* Ativ 4 - 
-* Ativ 5 - https://seducsp-my.sharepoint.com/:w:/g/personal/00001096458214sp_aluno_educacao_sp_gov_br/ERSSvnfA4mpJjdyIUW18gogB_XjVMnPCUj3tRikaworfwA?e=GcPfE7
+* Ativ 3 - 
 
 
 
 ### Izabella
 
 * Ativ 1 - 
-* Ativ 2 - https://docs.google.com/document/d/1eg_hc1kVfVkx7rUxCpS7FPfqxKZCPNSYdDPGy5BP-Mw/edit?usp=sharing
-* Ativ 3 - https://seducsp-my.sharepoint.com/:p:/g/personal/00001126634360sp_aluno_educacao_sp_gov_br/EaiE19gJ7m1JoCaB-C1FOtcBfhEVV5cZKLlDpBtY1i9meQ?e=g2yVxp
-* Ativ 4 -https://docs.google.com/document/d/1Ixbvw4kno3wI5aL3MoIYtKOymT-atPZOe1dUIdiHbqo/edit?usp=sharing
-* Ativ 5 - https://docs.google.com/document/d/1cB3gXy2VOqi8sN7l5LNiZCvMvagaJQHL_nS0hMGCXIk/edit?usp=sharing
+* Ativ 2 - 
+* Ativ 3 - 
 
 
 
@@ -84,20 +74,17 @@
 
 ### Kaique
 
-* Ativ 1 - Montagem prática alimentando protoboard - OK
-* Ativ 2 -https://docs.google.com/document/d/19oMFwTKg0g3GCLFFC-g-6bqmcJPp6eWXLqoN7GC6uOY/edit?usp=sharing
-* Ativ 3 -https://docs.google.com/document/d/175TEJyCbZNCBtgI8xKBCOFEbFG_vxj7T5C090MPJkOU/edit?usp=sharing
-* Ativ 4 -https://docs.google.com/document/d/1Ou_CzR1YZ__81EXwnnVtIzlqO8Abjt3_1AbXRpcOHJI/edit?usp=sharing
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
 
 
 
 ### Lucas
 
-* Ativ 1 - Montagem prática alimentando protoboard - OK
-* Ativ 2 - https://docs.google.com/document/d/1lBqwCnhWBaZ4ETOW-3BalpGn0U-XZHB75BQ39_9uM48/edit?usp=sharing
-* Ativ 3 - https://docs.google.com/document/d/1iwDdrIdhFVFKIZKHRLXqVloVBVtYa4uKftORzJWfkVw/edit?usp=sharing
-* Ativ 4 - https://docs.google.com/document/d/1NdXI7W6xBPPFDKszKDYk5kP5vE5T9wXUGt29-to4E78/edit?usp=sharing
-* Ativ 5 - https://docs.google.com/document/d/1rz8apTrkr15pVz3wn5hsjpMvgmu8hDAUNgOuyp9qcMk/edit?usp=sharing
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
 
 
 ### Marcos A
