@@ -64,14 +64,6 @@
 
 
 
-
-### João
-
-* Ativ 1 - 
-* Ativ 2 - 
-* Ativ 3 -   
-
-
 ### Kaique
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
