@@ -5,21 +5,19 @@
 * **MODELO TRABALHO ACADEMICO ABNT:** https://docs.google.com/document/d/1umzM8mJuzA6-DXhwddaJCQIK3p7iq7VQyBqtkxi2NN4/edit?usp=sharing
 * Repositório github:  [github.com/profedney](github.com/profedney)
 
-* Ativ 1 - Montagem prática alimentando protoboard - OK
+* Ativ 1 - 
 * Ativ 2 - 
 * Ativ 3 - 
 
 
 
-## Atividade alunos Segurança informação
+## Atividade alunos Projetos
 
 ### Alisson
 
-* Ativ 1 - Montagem prática alimentando protoboard - OK
-* Ativ 2 - https://docs.google.com/document/d/1MBOmtDx6xb-i-3mbu8b0KWV8ZAhRShFqHqNvKbQ-CN8/edit?usp=sharing
-* Ativ 3 - https://docs.google.com/document/d/1t_qEe7G4j5dHV-aDYIOBHB8HpIPbgkq2o3kIRjXFq14/edit?usp=sharing
-* Ativ 4 - https://docs.google.com/document/d/1AnRq04vcNXIxI9DZeiMtbu1Lt5M35Pzg/edit?usp=drive_link&ouid=100899174816354374246&rtpof=true&sd=true
-* Ativ 5 - https://docs.google.com/document/d/1wc4m_899q4cVxA3uQYK1lBiCoZK9e-UZp456ZnHJJHU/edit?usp=sharing
+* Ativ 1 - 
+* Ativ 2 - 
+* Ativ 3 - 
 
 ### Eduardo
 
