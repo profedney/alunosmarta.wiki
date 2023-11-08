@@ -5,7 +5,7 @@
 * **MODELO TRABALHO ACADEMICO ABNT:** https://docs.google.com/document/d/1umzM8mJuzA6-DXhwddaJCQIK3p7iq7VQyBqtkxi2NN4/edit?usp=sharing
 * Repositório github:  [github.com/profedney](github.com/profedney)
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
@@ -15,20 +15,20 @@
 
 ### Alisson
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
 ### Eduardo
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
 
 ### Felipe A
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
@@ -36,21 +36,21 @@
 
 ### Felipe S
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
 
 ### Fernando
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
 
 ### Gabriela
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
@@ -58,7 +58,7 @@
 
 ### Izabella
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
@@ -74,7 +74,7 @@
 
 ### Kaique
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
@@ -82,51 +82,51 @@
 
 ### Lucas
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
 
 ### Marcos A
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
 ### Mickael
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
 ### Rafael
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
 ### Ramon
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
 ### Ruan
 
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
 ### Taís
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
 ### Victor
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
@@ -140,13 +140,13 @@
 
 ### Vinicius
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
 
 
 ### Wendell
 
-* Ativ 1 - 
+* Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
