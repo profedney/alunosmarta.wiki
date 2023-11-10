@@ -16,7 +16,7 @@
 ### Alisson
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1KI-WSIlF4HgqmVXXQEMQrhQ6O9q5fuF5DoYWyjA9zsQ/edit?usp=sharing
 * Ativ 3 - 
 
 ### Eduardo
@@ -75,7 +75,7 @@
 ### Lucas
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1KI-WSIlF4HgqmVXXQEMQrhQ6O9q5fuF5DoYWyjA9zsQ/edit?usp=sharing
 * Ativ 3 - 
 
 
@@ -88,7 +88,7 @@
 ### Mickael
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1KI-WSIlF4HgqmVXXQEMQrhQ6O9q5fuF5DoYWyjA9zsQ/edit?usp=sharing
 * Ativ 3 - 
 
 ### Rafael
@@ -113,13 +113,13 @@
 ### Taís
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1KI-WSIlF4HgqmVXXQEMQrhQ6O9q5fuF5DoYWyjA9zsQ/edit?usp=sharing
 * Ativ 3 - 
 
 ### Victor
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/1KI-WSIlF4HgqmVXXQEMQrhQ6O9q5fuF5DoYWyjA9zsQ/edit?usp=sharing
 * Ativ 3 - 
 
 
