@@ -67,7 +67,7 @@
 ### Kaique
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://github.com/maninhomarcos/Arduino/wiki/Arduino-na-fechadura
 * Ativ 3 - 
 
 
