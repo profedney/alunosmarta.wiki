@@ -37,7 +37,7 @@
 ### Felipe S
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://github.com/maninhomarcos/Arduino/wiki/Arduino-na-fechadura
 * Ativ 3 - 
 
 
@@ -82,7 +82,7 @@
 ### Marcos A
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://github.com/maninhomarcos/Arduino/wiki/Arduino-na-fechadura
 * Ativ 3 - 
 
 ### Mickael
@@ -94,7 +94,7 @@
 ### Rafael
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://github.com/maninhomarcos/Arduino/wiki/Arduino-na-fechadura
 * Ativ 3 - 
 
 ### Ramon
@@ -140,5 +140,5 @@
 ### Wendell
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://github.com/maninhomarcos/Arduino/wiki/Arduino-na-fechadura
 * Ativ 3 - 
