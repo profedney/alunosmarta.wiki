@@ -22,14 +22,14 @@
 ### Eduardo
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://github.com/Jamestyb/TaskForceProject_1/wiki
 * Ativ 3 - 
 
 
 ### Felipe A
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://github.com/Jamestyb/TaskForceProject_1/wiki
 * Ativ 3 - 
 
 
@@ -51,7 +51,7 @@
 ### Gabriela
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://github.com/Jamestyb/TaskForceProject_1/wiki
 * Ativ 3 - 
 
 
@@ -100,7 +100,7 @@
 ### Ramon
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://github.com/Jamestyb/TaskForceProject_1/wiki
 * Ativ 3 - 
 
 ### Ruan
