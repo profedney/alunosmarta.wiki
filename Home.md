@@ -38,7 +38,7 @@
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - https://github.com/maninhomarcos/Arduino/wiki/Arduino-na-fechadura
-* Ativ 3 - 
+* Ativ 3 - https://1drv.ms/w/s!Ajn3uw-eH_mkij9N-utGKN4ub4bc?e=beUfLb
 
 
 ### Fernando
