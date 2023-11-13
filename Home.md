@@ -83,7 +83,7 @@
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - https://github.com/maninhomarcos/Arduino/wiki/Arduino-na-fechadura
-* Ativ 3 - https://docs.google.com/document/d/1UfhrsRsrDwVSG20zvb_-FAFGDFuevE5EQ2MKK0xe2Ms/edit?usp=sharing
+* Ativ 3 - Métodos de pesquisa: https://docs.google.com/document/d/1UfhrsRsrDwVSG20zvb_-FAFGDFuevE5EQ2MKK0xe2Ms/edit?usp=sharing
 
 ### Mickael
 
