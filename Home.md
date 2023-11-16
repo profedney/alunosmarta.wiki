@@ -101,7 +101,7 @@
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - https://github.com/Jamestyb/TaskForceProject_1/wiki
-* Ativ 3 - 
+* Ativ 3 - https://docs.google.com/document/d/1hlN9hn0kIIeanFbPkU9Z0KXYzNwjR2kemBVj9XHRQ8Q/edit?usp=sharing
 
 ### Ruan
 
