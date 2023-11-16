@@ -108,7 +108,7 @@
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
-* Ativ 3 - 
+* Ativ 3 - https://docs.google.com/document/d/1mZtMfZRPoi_hciUqBfefMxsJ8owKryDAhUW9oAcPzEA/edit?usp=sharing
 
 ### Taís
 
