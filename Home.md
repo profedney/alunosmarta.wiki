@@ -114,7 +114,7 @@
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - https://docs.google.com/document/d/1KI-WSIlF4HgqmVXXQEMQrhQ6O9q5fuF5DoYWyjA9zsQ/edit?usp=sharing
-* Ativ 3 - 
+* Ativ 3 - https://docs.google.com/document/d/1uxM-ZMa34VwAx60UiB4Ov-29fmsPQuMFEysO3gUU6BQ/edit?usp=drivesdk
 
 ### Victor
 
