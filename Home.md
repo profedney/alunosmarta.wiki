@@ -79,7 +79,8 @@
 * Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - https://docs.google.com/document/d/1KI-WSIlF4HgqmVXXQEMQrhQ6O9q5fuF5DoYWyjA9zsQ/edit?usp=sharing
 * Ativ 3 - 
-
+* Ativ 4 -
+* Ativ 5 - https://docs.google.com/document/d/169YZoSDu0WX6LrR6CguJ-6xOTWodlvJubw7avBFeV84/edit?usp=sharing
 
 ### Marcos A
 
@@ -117,6 +118,8 @@
 * Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - https://docs.google.com/document/d/1KI-WSIlF4HgqmVXXQEMQrhQ6O9q5fuF5DoYWyjA9zsQ/edit?usp=sharing
 * Ativ 3 - https://docs.google.com/document/d/1uxM-ZMa34VwAx60UiB4Ov-29fmsPQuMFEysO3gUU6BQ/edit?usp=drivesdk
+* Ativ 4 - 
+* Ativ 5 - https://docs.google.com/document/d/1wqai-8Vcs0Bm6aA_WPGnoy9M0h8mD7IePYVdfl9EYu8/edit?usp=sharing
 
 ### Victor
 
