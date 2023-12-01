@@ -42,6 +42,7 @@
 * Ativ 2 - https://github.com/maninhomarcos/Arduino/wiki/Arduino-na-fechadura
 * Ativ 3 - https://1drv.ms/w/s!Ajn3uw-eH_mkij9N-utGKN4ub4bc?e=beUfLb
 * Ativ 4 - https://docs.google.com/document/d/1xkCfK4uL3DuIFO9ILkfZCxont4847AYK/edit?usp=drive_link&ouid=115720433445392560450&rtpof=true&sd=true
+*  Ativ 5 - https://docs.google.com/document/d/1iPG4mR64Qsb8ZVXd2SbTGaoPpTuMdc36/edit?usp=sharing&ouid=108964722207244929334&rtpof=true&sd=true
 
 
 ### Fernando
