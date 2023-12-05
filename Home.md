@@ -48,7 +48,7 @@
 ### Fernando
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/176rw27MuOOh5CTlgHQyYB2x3dP61WL5YGiGtI-l_4hQ/edit?usp=sharing
 * Ativ 3 - 
 
 
@@ -112,7 +112,7 @@
 
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/176rw27MuOOh5CTlgHQyYB2x3dP61WL5YGiGtI-l_4hQ/edit?usp=sharing
 * Ativ 3 - https://docs.google.com/document/d/1mZtMfZRPoi_hciUqBfefMxsJ8owKryDAhUW9oAcPzEA/edit?usp=sharing
 
 ### Taís
@@ -141,7 +141,7 @@
 ### Vinicius
 
 * Ativ 1 - Escolha equipe e tema projeto - ok
-* Ativ 2 - 
+* Ativ 2 - https://docs.google.com/document/d/176rw27MuOOh5CTlgHQyYB2x3dP61WL5YGiGtI-l_4hQ/edit?usp=sharing
 * Ativ 3 - 
 * Ativ 4 - https://docs.google.com/document/d/1MLqz9x4yZ33PnKI3xYsnJ4cDWT_PfLLF/edit?usp=sharing&ouid=118134439026105731904&rtpof=true&sd=true
 * Ativ 5 - https://docs.google.com/document/d/1wr9PCYEHYuggS8EngyP7xPm0aXqt6RCe/edit?usp=sharing&ouid=118134439026105731904&rtpof=true&sd=true
