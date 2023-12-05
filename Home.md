@@ -143,6 +143,7 @@
 * Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - 
 * Ativ 3 - 
+* Ativ 4 - https://docs.google.com/document/d/1MLqz9x4yZ33PnKI3xYsnJ4cDWT_PfLLF/edit
 
 
 ### Wendell
