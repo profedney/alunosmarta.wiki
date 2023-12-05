@@ -114,6 +114,8 @@
 * Ativ 1 - Escolha equipe e tema projeto - ok
 * Ativ 2 - https://docs.google.com/document/d/176rw27MuOOh5CTlgHQyYB2x3dP61WL5YGiGtI-l_4hQ/edit?usp=sharing
 * Ativ 3 - https://docs.google.com/document/d/1mZtMfZRPoi_hciUqBfefMxsJ8owKryDAhUW9oAcPzEA/edit?usp=sharing
+* Ativ 4 - https://docs.google.com/document/d/1AbCrPlu7Jhm47jeudf4jQy4Sq50KDm_jrD0tWWx8-js/edit?usp=sharing
+* Ativ 5 - https://docs.google.com/document/d/1YNvZtk7BnrjAKO3PUW815eCVuf4A6Vi3lqIHFC8_Pxk/edit?usp=sharing
 
 ### Taís
 
